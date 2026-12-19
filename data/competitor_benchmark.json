@@ -1,0 +1,179 @@
+{
+  "generated_by": "Crawl4AI 0.9.5 (CacheMode.BYPASS, public pages only, anti-bot blocks respected)",
+  "generated_at": "2026-12-20",
+  "sources_crawled": 18,
+  "sources_ok": 16,
+  "note": "Only public titles, descriptions, headings, and observed capabilities are recorded. No copyrighted text or private pricing.",
+  "competitors": [
+    {
+      "name": "elevate-qcs/iso-14001-2026-requirements",
+      "category": "GitHub Open-Source Schema",
+      "region": "Global (EN)",
+      "url": "https://github.com/elevate-qcs/iso-14001-2026-requirements",
+      "highlights": "Machine-readable ISO 14001:2026 requirements (CSV + JSON: who, when, evidence to keep).",
+      "gap_vs_ems_nexus": "Static data schema only; no browser GAP app, no risk/GHG calculators, no MCP server."
+    },
+    {
+      "name": "Rmilburn1980/ehs-dashboard",
+      "category": "GitHub Open-Source App",
+      "region": "Global (EN)",
+      "url": "https://github.com/Rmilburn1980/ehs-dashboard",
+      "highlights": "EHS readiness dashboard with ISO 14001:2026 self-assessment and POPMAR view.",
+      "gap_vs_ems_nexus": "No TR/FR/DE multilingual UI, no Excel action plan, no local MCP server."
+    },
+    {
+      "name": "FilipposChemEng/ISO-Navigator-platform",
+      "category": "GitHub Open-Source App",
+      "region": "Global (EN)",
+      "url": "https://github.com/FilipposChemEng/ISO-Navigator-platform",
+      "highlights": "AI-powered compliance journey compass for ISO 9001/14001/45001 from gap analysis to certification.",
+      "gap_vs_ems_nexus": "Multi-standard SaaS-style flow; no browser-only zero-server mode or stdio MCP server."
+    },
+    {
+      "name": "edpauce/iso-agents",
+      "category": "GitHub MCP Server",
+      "region": "Global (EN)",
+      "url": "https://github.com/edpauce/iso-agents",
+      "highlights": "MCP server drafting Annex SL ISO documents clause by clause (.docx fidelity; Clause 4 focus).",
+      "gap_vs_ems_nexus": "Document drafting focus; no interactive web GAP dashboard, risk matrix, or TR/EU waste/GHG tools."
+    },
+    {
+      "name": "SafetyMP/Autonomous-EHS-Management",
+      "category": "GitHub Self-Hosted EHS",
+      "region": "Global (EN)",
+      "url": "https://github.com/SafetyMP/Autonomous-EHS-Management",
+      "highlights": "Incident follow-up, corrective actions (CAPA), audits across shifts, Apache-2.0 style self-hosted EHS.",
+      "gap_vs_ems_nexus": "Heavy operational EHS suite; not a zero-server multilingual ISO 14001:2026 GAP workstation."
+    },
+    {
+      "name": "CevreApp",
+      "category": "Commercial SaaS",
+      "region": "Türkiye (TR)",
+      "url": "https://www.cevreapp.com/",
+      "highlights": "Facility, document, visit, waste, task management, UÇBS transfer, EKT/AFR/İTR reporting for environmental consultancies.",
+      "gap_vs_ems_nexus": "Closed commercial cloud SaaS; no open-source GAP tool, no local MCP server."
+    },
+    {
+      "name": "Orange Leaves Academy",
+      "category": "Consulting & Training",
+      "region": "Türkiye (TR)",
+      "url": "https://orangeleaves.com.tr/",
+      "highlights": "Management systems consulting, ISO 14001 gap analysis services, and lean training in Türkiye.",
+      "gap_vs_ems_nexus": "Service-based consulting; not an open-source self-assessment or MCP software tool."
+    },
+    {
+      "name": "TDC Sécurité",
+      "category": "Commercial HSE Software",
+      "region": "France (FR)",
+      "url": "https://www.tdc-securite.fr/",
+      "highlights": "French HSE software covering risk assessment (EvRP, Document Unique), chemical risk, and environmental analysis.",
+      "gap_vs_ems_nexus": "Commercial French suite; no open-source ISO 14001:2026 browser app or MCP integration."
+    },
+    {
+      "name": "BlueKanGo",
+      "category": "Commercial QHSE/RSE SaaS",
+      "region": "France / EU (FR)",
+      "url": "https://www.bluekango.com/fr/",
+      "highlights": "Unified QHSE, ESG/RSE reporting, compliance, and risk management SaaS platform.",
+      "gap_vs_ems_nexus": "Enterprise SaaS; no zero-server browser GAP app, no open-source license, no local MCP server."
+    },
+    {
+      "name": "Quentic",
+      "category": "Commercial EHS/Sustainability SaaS",
+      "region": "Germany / EU (DE)",
+      "url": "https://www.quentic.de/",
+      "highlights": "AI-assisted HSE & sustainability software for compliance, tasks, stakeholders, and enterprise reporting.",
+      "gap_vs_ems_nexus": "Enterprise commercial platform; no free browser-local GAP tool or local stdio MCP."
+    },
+    {
+      "name": "DQS Global",
+      "category": "Certification Body",
+      "region": "Germany / Global (DE)",
+      "url": "https://www.dqsglobal.com/de-de/zertifizieren/iso-14001-zertifizierung",
+      "highlights": "Accredited ISO 14001 certification audits, transition guidance, and auditor services.",
+      "gap_vs_ems_nexus": "Certification body (cannot consult/sell software GAP tool); complementary to ems-nexus preparation."
+    },
+    {
+      "name": "LRQA",
+      "category": "Certification & Training Body",
+      "region": "Global (EN)",
+      "url": "https://www.lrqa.com/en/iso-14001/",
+      "highlights": "ISO 14001:2026 certification, training, and transition guidance.",
+      "gap_vs_ems_nexus": "Certification/training provider; static downloadable checklist rather than interactive open-source app + MCP."
+    },
+    {
+      "name": "Glocal Insight",
+      "category": "ISO Consulting & Free Templates",
+      "region": "US / Global (EN)",
+      "url": "https://glocalinsight.com/",
+      "highlights": "Senior ISO consulting plus free downloadable internal audit toolkits and ISO 14001:2026 Excel workbooks (highlights 6.1.4 & 6.3).",
+      "gap_vs_ems_nexus": "Static Excel/PDF downloads; no live radar charts, multi-company local web app, or MCP server."
+    },
+    {
+      "name": "Manglai",
+      "category": "Commercial Sustainability SaaS",
+      "region": "EU / Spain (ES/EN)",
+      "url": "https://www.manglai.io/",
+      "highlights": "AI-assisted sustainability platform (carbon footprint, environmental impact modules).",
+      "gap_vs_ems_nexus": "Commercial cloud SaaS; not an open-source local-first ISO 14001:2026 GAP + MCP toolkit."
+    }
+  ],
+  "targeted_keywords": {
+    "en": [
+      "ISO 14001:2026 gap analysis tool",
+      "ISO 14001:2026 transition checklist",
+      "ISO 14001:2026 self-assessment",
+      "environmental management system (EMS) software",
+      "ISO 14001 clause 6.3 planning of changes",
+      "ISO 14001 clause 6.1.4 risks and opportunities",
+      "ISO 14001 climate change biodiversity",
+      "ISO 14001 life cycle perspective",
+      "open-source EHS compliance tool",
+      "ISO 14001 MCP server",
+      "FastMCP sustainability audit",
+      "CSRD VSME CBAM Scope 1-3"
+    ],
+    "tr": [
+      "ISO 14001:2026 geçiş süreci",
+      "TS EN ISO 14001:2026 boşluk analizi",
+      "ISO 14001 gap analizi aracı",
+      "çevre yönetim sistemi yazılımı",
+      "çevre danışmanlık yazılımı",
+      "çevre boyut etki risk analizi",
+      "L tipi 5x5 risk matrisi Kinney",
+      "atık takibi EÇBS MoTAT 2.0",
+      "iklim değişikliği madde 4.1 4.2",
+      "değişiklik yönetimi madde 6.3",
+      "TSRS SKDM karbon ayak izi",
+      "açık kaynak ÇYS EYS MCP sunucusu"
+    ],
+    "fr": [
+      "analyse d'écart ISO 14001:2026",
+      "auto-évaluation ISO 14001:2026",
+      "logiciel SME environnement",
+      "système de management environnemental",
+      "analyse environnementale ISO 14001",
+      "transition ISO 14001 2015 vers 2026",
+      "changement climatique et biodiversité ISO 14001",
+      "perspective de cycle de vie",
+      "planification des changements clause 6.3",
+      "logiciel QHSE RSE open source",
+      "émissions Scope 1 2 3 CSRD VSME MACF",
+      "serveur MCP conformité environnementale"
+    ],
+    "de": [
+      "ISO 14001:2026 Gap-Analyse Tool",
+      "DIN EN ISO 14001:2026 Übergangsfrist",
+      "Umweltmanagementsystem Software UMS",
+      "ISO 14001 Selbstbewertung Checkliste",
+      "Umweltaspekte Lebenswegbetrachtung",
+      "Klimawandel Biodiversität ISO 14001",
+      "Änderungsmanagement Kapitel 6.3",
+      "Lieferketten Kapitel 8.1",
+      "HSE Nachhaltigkeit Software Open Source",
+      "Risikomatrix 5x5 Kinney Umwelt",
+      "CSRD VSME CBAM Scope 1-3",
+      "lokaler MCP-Server Umweltmanagement"
+    ]
+  }
+}

@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>ems-nexus · ISO 14001:2026 Geçiş Boşluk Analizi, Yerel MCP Sunucusu ve ÇYS Aracı</title>
-  <meta name="description" content="Ücretsiz ve açık kaynaklı TS EN ISO 14001:2026 Çevre Yönetim Sistemi (ÇYS/EYS) geçiş aracı. Tarayıcıda ağırlıklı boşluk analizi, L Tipi 5×5 ve Kinney risk hesaplayıcı, Kapsam 1–3 CO2e tahmini ve yerel Python MCP sunucusu (Apache-2.0).">
-  <meta name="keywords" content="ISO 14001:2026, TS EN ISO 14001:2026, Çevre Yönetim Sistemi, ÇYS, EYS, geçiş süreci, boşluk analizi, gap analizi, iklim değişikliği, yaşam döngüsü, madde 6.3 değişiklik yönetimi, 5x5 risk matrisi, Kinney risk, EÇBS, MoTAT 2.0, TSRS, SKDM, CBAM, CSRD, MCP sunucusu, açık kaynak">
+  <title>ISO 14001:2026 GAP Analizi ve Öz Değerlendirme Aracı | Ücretsiz ÇYS Web Uygulaması ve Yerel MCP</title>
+  <meta name="description" content="Ücretsiz ve açık kaynaklı TS EN ISO 14001:2026 Çevre Yönetim Sistemi (ÇYS/EYS) GAP analizi ve kontrol listesi web uygulaması (Madde 4–10, 36 gereklilik). Firma/Danışman Modu, radar grafik, aksiyon planı, Excel (.xlsx)/PDF çıktısı, 5×5 ve Kinney risk matrisi, Kapsam 1–3 CO2e ve ALP Terminal/Antigravity için yerel Python MCP sunucusu.">
+  <meta name="keywords" content="ISO 14001:2026 geçiş süreci, TS EN ISO 14001:2026 boşluk analizi, ISO 14001 gap analizi aracı, çevre yönetim sistemi yazılımı, çevre danışmanlık yazılımı, çevre boyut etki risk analizi, L tipi 5x5 risk matrisi Kinney, atık takibi EÇBS MoTAT 2.0, iklim değişikliği madde 4.1 4.2, değişiklik yönetimi madde 6.3, TSRS SKDM karbon ayak izi, açık kaynak ÇYS EYS MCP sunucusu">
   <meta name="author" content="netizen4-bit2">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <link rel="canonical" href="https://netizen4-bit2.github.io/iso-14001-2026/tr/">
@@ -15,211 +15,306 @@
   <link rel="alternate" hreflang="de" href="https://netizen4-bit2.github.io/iso-14001-2026/de/">
   <link rel="alternate" hreflang="x-default" href="https://netizen4-bit2.github.io/iso-14001-2026/">
   <link rel="alternate" type="text/plain" href="../llms.txt" title="LLM Context">
-
-  <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ems-nexus">
   <meta property="og:url" content="https://netizen4-bit2.github.io/iso-14001-2026/tr/">
-  <meta property="og:title" content="ems-nexus — Açık Kaynak ISO 14001:2026 Boşluk Analizi ve Yerel MCP Aracı">
-  <meta property="og:description" content="ISO 14001:2015&#x27;ten 2026&#x27;ya geçiş için ağırlıklı gap analizi, 5×5 &amp; Kinney risk aracı, 10 yerel MCP aracı ve sunucusuz tarayıcı gizliliği (TR/EN/FR/DE).">
+  <meta property="og:title" content="ems-nexus — Ücretsiz ISO 14001:2026 GAP Analizi Web Uygulaması ve Yerel MCP Sunucusu">
+  <meta property="og:description" content="Madde 4–10 (36 gereklilik), Firma ve Danışman Modu, radar grafik, otomatik aksiyon planı, Excel (.xlsx), 5×5 &amp; Kinney risk ve ALP Terminal / Antigravity uyumlu yerel MCP sunucusu.">
   <meta property="og:locale" content="tr_TR">
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:locale:alternate" content="fr_FR">
   <meta property="og:locale:alternate" content="de_DE">
-
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="ems-nexus — Açık Kaynak ISO 14001:2026 Boşluk Analizi ve Yerel MCP Aracı">
-  <meta name="twitter:description" content="ISO 14001:2015&#x27;ten 2026&#x27;ya geçiş için ağırlıklı gap analizi, 5×5 &amp; Kinney risk aracı, 10 yerel MCP aracı ve sunucusuz tarayıcı gizliliği (TR/EN/FR/DE).">
-
+  <meta name="twitter:title" content="ems-nexus — Ücretsiz ISO 14001:2026 GAP Analizi Web Uygulaması ve Yerel MCP Sunucusu">
+  <meta name="twitter:description" content="Madde 4–10 (36 gereklilik), Firma ve Danışman Modu, radar grafik, otomatik aksiyon planı, Excel (.xlsx), 5×5 &amp; Kinney risk ve ALP Terminal / Antigravity uyumlu yerel MCP sunucusu.">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "ems-nexus — ISO 14001:2026 GAP Analysis & Local MCP Server", "url": "https://netizen4-bit2.github.io/iso-14001-2026/tr/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web Browser, Windows, macOS, Linux", "inLanguage": ["en", "tr", "fr", "de"], "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Ücretsiz ve açık kaynaklı TS EN ISO 14001:2026 Çevre Yönetim Sistemi (ÇYS/EYS) GAP analizi ve kontrol listesi web uygulaması (Madde 4–10, 36 gereklilik). Firma/Danışman Modu, radar grafik, aksiyon planı, Excel (.xlsx)/PDF çıktısı, 5×5 ve Kinney risk matrisi, Kapsam 1–3 CO2e ve ALP Terminal/Antigravity için yerel Python MCP sunucusu.", "codeRepository": "https://github.com/netizen4-bit2/iso-14001-2026", "license": "https://www.apache.org/licenses/LICENSE-2.0", "funding": [{"@type": "MonetaryGrant", "name": "Open Collective", "url": "https://opencollective.com/alpai"}, {"@type": "MonetaryGrant", "name": "Patreon", "url": "https://www.patreon.com/netizen4_bit"}], "featureList": ["36 ISO 14001:2026 requirements across Clauses 4–10 (12 rev-2026 checkpoints)", "Dual Firm Mode & Consultant Mode with Evidence Confidence KPI", "Interactive Chart.js Radar & Score Distribution charts", "Automated Action Plan with Effort & Cost tracking", "Multi-company localStorage records manager", "Excel (.xlsx), PDF/Print, and MCP-compatible JSON export", "L-Type 5x5 & Kinney Risk Matrix + Quick Scope 1–3 CO2e Estimator", "13-tool local Python stdio MCP server for ALP Terminal & Antigravity"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Bu araç ücretli ISO 14001:2026 gap analizi yazılımlarından nasıl ayrışır?", "acceptedAnswer": {"@type": "Answer", "text": "ems-nexus; Madde 4–10 (36 gereklilik) tarayıcı içi web uygulamasını (Firma/Danışman Modu, radar grafik, çoklu firma kaydı, Excel .xlsx aksiyon planı) ve 13 araçlı yerel Python MCP sunucusunu Apache-2.0 lisansıyla tamamen ücretsiz sunar."}}, {"@type": "Question", "name": "ISO 14001:2026 ne zaman yayımlandı ve 2015 belgeleri ne zaman bitiyor?", "acceptedAnswer": {"@type": "Answer", "text": "15 Nisan 2026'da yayımlandı. 36 aylık geçiş süresi Nisan 2029'da sona erer (QSI Türkiye: 30 Nisan 2029 ve 31 Ekim 2027 ilk belgelendirme sınırı; TÜV SÜD / IHK Lippe: 14 Nisan 2029). Belgelendirme kuruluşunuzla teyit edin."}}, {"@type": "Question", "name": "MCP sunucusu ALP Terminal (alpai) veya Antigravity ile çalışır mı?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. pip install -e . ile kurup stdio üzerinden ems-mcp bağlayabilirsiniz. Depoda otomatik keşif için skills/iso14001-2026-ems/SKILL.md dosyası da hazırdır."}}, {"@type": "Question", "name": "Telifli ISO standart tam metni içeriyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. 36 gerekliliğin tamamı özgün kısa özetlerdir. Uyumluluğu mutlaka satın alınmış resmî TS EN ISO 14001:2026 metniyle doğrulayın."}}, {"@type": "Question", "name": "Kapsam 1–3 CO₂e değerleri resmî SKDM/TSRS/CSRD beyanında kullanılabilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Dahili faktörler yaklaşık yer tutuculardır; resmî beyan öncesi factor_override ile doğrulanmış ulusal/tedarikçi faktörlerini girin."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ems-nexus", "item": "https://netizen4-bit2.github.io/iso-14001-2026/"}, {"@type": "ListItem", "position": 2, "name": "Türkçe", "item": "https://netizen4-bit2.github.io/iso-14001-2026/tr/"}]}]}</script>
   <link rel="stylesheet" href="../style.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "ems-nexus — ISO 14001:2026 EMS Transition Toolkit", "applicationCategory": "BusinessApplication", "operatingSystem": "Web Browser, Windows, macOS, Linux", "inLanguage": ["en", "tr", "fr", "de"], "url": "https://netizen4-bit2.github.io/iso-14001-2026/tr/", "codeRepository": "https://github.com/netizen4-bit2/iso-14001-2026", "license": "https://www.apache.org/licenses/LICENSE-2.0", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Ücretsiz ve açık kaynaklı TS EN ISO 14001:2026 Çevre Yönetim Sistemi (ÇYS/EYS) geçiş aracı. Tarayıcıda ağırlıklı boşluk analizi, L Tipi 5×5 ve Kinney risk hesaplayıcı, Kapsam 1–3 CO2e tahmini ve yerel Python MCP sunucusu (Apache-2.0).", "author": {"@type": "Person", "name": "netizen4-bit2", "url": "https://github.com/netizen4-bit2"}, "funding": [{"@type": "MonetaryGrant", "name": "Open Collective", "url": "https://opencollective.com/alpai"}, {"@type": "MonetaryGrant", "name": "Patreon", "url": "https://www.patreon.com/netizen4_bit"}], "featureList": ["Weighted ISO 14001:2026 gap analysis (Clauses 4.1, 4.2, 4.3, 6.1.2, 6.3, 8.1, 9.2)", "ISO 14001:2015 to 2026 transition timeline tracker", "L-Type 5x5 and Kinney (W.T. Fine) environmental risk calculator", "Local Python stdio MCP server (10 tools, mcp 1.x & 2.x compatible)", "JSON, Markdown, and Print/PDF audit evidence pack export"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ISO 14001:2026 ne zaman yayımlandı ve 2015 belgeleri ne zaman geçersiz olur?", "acceptedAnswer": {"@type": "Answer", "text": "ISO 14001:2026, 15 Nisan 2026 tarihinde yayımlandı. 36 aylık geçiş süresi Nisan 2029'da sona erer (QSI Türkiye duyurusunda 30 Nisan 2029 ve 31 Ekim 2027 ilk belgelendirme sınırı; TÜV SÜD ve IHK Lippe'de 14 Nisan 2029). Kesin tarihi belgelendirme kuruluşunuzla doğrulayın."}}, {"@type": "Question", "name": "Depoda telifli ISO standart tam metni var mı?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Tüm madde açıklamaları özgün kısa özetlerdir. Uyumluluk değerlendirmesini mutlaka satın alınmış resmî TS EN ISO 14001:2026 metniyle doğrulayın."}}, {"@type": "Question", "name": "Kapsam 1–3 CO2e sonuçları resmî SKDM, CSRD veya TSRS beyanı için kullanılabilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Dahili emisyon faktörleri (özellikle elektrik şebeke faktörü ve karma depolama atığı) yaklaşık yer tutuculardır. Resmî raporlama öncesinde factor_override ile doğrulanmış ulusal veya tedarikçi faktörlerini girin."}}, {"@type": "Question", "name": "MCP sunucusu Antigravity, Claude Desktop veya ALP Terminal ile nasıl çalışır?", "acceptedAnswer": {"@type": "Answer", "text": "pip install -e . ile kurduktan sonra stdio transport üzerinden ems-mcp komutunu bağlayabilirsiniz. Hem mcp 1.x hem mcp 2.x ile uyumludur; EMS_DB verilmedikçe veritabanı bellekte çalışır."}}, {"@type": "Question", "name": "Tarayıcıdaki gap analizi aracı ücretsiz ve gizli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Apache-2.0 lisanslıdır, ücretsizdir, telemetri içermez ve tüm yanıtlar yalnızca tarayıcınızın localStorage alanında saklanır."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ems-nexus", "item": "https://netizen4-bit2.github.io/iso-14001-2026/"}, {"@type": "ListItem", "position": 2, "name": "Türkçe", "item": "https://netizen4-bit2.github.io/iso-14001-2026/tr/"}]}]}</script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js" defer></script>
 </head>
 <body>
-  <header class="topbar">
-    <div class="wrap topbar-inner">
-      <a href="#top" class="brand"><span class="brand-dot"></span>ems-nexus</a>
-      <nav class="nav">
-        <a href="#timeline">Takvim</a>
-        <a href="#gap">Gap Analizi</a>
-        <a href="#risk">Risk Aracı</a>
-        <a href="#mcp">MCP Araçları</a>
-        <a href="#faq">SSS</a>
-        <a href="#support">Destek Ol</a>
-      </nav>
-      <div class="lang-nav" aria-label="Language switcher">
-        <a class="lang-pill" href="../" hreflang="en">EN</a><a class="lang-pill active" href="../tr/" hreflang="tr">TR</a><a class="lang-pill" href="../fr/" hreflang="fr">FR</a><a class="lang-pill" href="../de/" hreflang="de">DE</a>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a href="#top" class="brand"><span class="brand-dot"></span>ISO 14001 · GAP</a>
+    <nav class="nav">
+      <a href="#guide">Rehber</a>
+      <a href="#company">Firma</a>
+      <a href="#assessment">Değerlendirme</a>
+      <a href="#summary">Özet</a>
+      <a href="#action-plan">Aksiyon</a>
+      <a href="#tools-sec">Risk/CO₂e</a>
+      <a href="#mcp-sec">MCP</a>
+    </nav>
+    <div class="mode-switch" role="group">
+      <button class="mbtn" data-mode="firm">Firma Modu</button>
+      <button class="mbtn" data-mode="consultant">Danışman Modu</button>
+    </div>
+    <button class="icon-btn" id="btnRecords">📁 Kayıtlar <span class="badge" id="recCount">1</span></button>
+    <button class="icon-btn" id="btnTheme" title="Theme">🌙</button>
+    <div class="lang-nav"><a class="lang-pill" href="../" hreflang="en">EN</a><a class="lang-pill active" href="../tr/" hreflang="tr">TR</a><a class="lang-pill" href="../fr/" hreflang="fr">FR</a><a class="lang-pill" href="../de/" hreflang="de">DE</a></div>
+    <div class="progress-mini">
+      <span id="progText">0/36</span>
+      <div class="bar"><div id="progBar"></div></div>
+      <span class="pill" id="progStatus">—</span>
+    </div>
+  </div>
+</header>
+
+<section id="top" class="hero">
+  <div class="wrap">
+    <div class="hero-top">
+      <span class="ems-badge">ISO 14001:2026 · APACHE-2.0</span>
+      <span class="active-firm-pill" id="activeFirmBadge">Adsız firma</span>
+    </div>
+    <div class="hero-badges">
+      <a href="https://github.com/netizen4-bit2/iso-14001-2026"><img src="https://img.shields.io/badge/GitHub-iso--14001--2026-181717?style=flat-square&logo=github" alt="GitHub"></a>
+      <a href="https://opencollective.com/alpai"><img src="https://img.shields.io/badge/Open_Collective-Support-3385FF?style=flat-square&logo=open-collective&logoColor=white" alt="Open Collective"></a>
+      <a href="https://www.patreon.com/netizen4_bit"><img src="https://img.shields.io/badge/Patreon-Support-F96854?style=flat-square&logo=patreon&logoColor=white" alt="Patreon"></a>
+      <a href="https://www.linkedin.com/in/nihatkasim"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+    </div>
+    <p class="eyebrow">Açık Kaynak Çevre Yönetim Sistemi (ÇYS/EYS) · Öz Değerlendirme, Denetim ve Yerel MCP Aracı</p>
+    <h1>ISO 14001:2026<span>GAP Analizi Web Uygulaması ve Yerel MCP Sunucusu</span></h1>
+    <p class="lead">Kuruluşunuzu Madde 4–10 (36 denetlenebilir gereklilik, 12 adet 2026 revizyon kontrol noktası) kapsamında değerlendirin; %100 tarayıcı içinde radar grafik ve Excel (.xlsx) aksiyon planı oluşturun ya da yerel Python MCP sunucusunu ALP Terminal, Antigravity, Claude Desktop veya Cursor&#x27;a bağlayın.</p>
+    <div class="stats">
+      <div><b id="statReq">36</b><span>gereklilik</span></div>
+      <div><b>7</b><span>madde (4–10)</span></div>
+      <div><b>12</b><span>2026 kontrol noktası</span></div>
+      <div><b>0–4</b><span>uyum puanı</span></div>
+    </div>
+    <div class="hero-actions">
+      <a href="#company" class="btn primary">Değerlendirmeye başla →</a>
+      <a href="#guide" class="btn ghost">Nasıl kullanılır?</a>
+      <div class="mode-switch">
+        <button class="mbtn" data-mode="firm">🏢 Firma Modu</button>
+        <button class="mbtn" data-mode="consultant">📋 Danışman Modu</button>
       </div>
     </div>
-  </header>
+  </div>
+</section>
 
-  <section id="top" class="hero">
-    <div class="wrap">
-      <div class="badges">
-        <a href="https://github.com/netizen4-bit2/iso-14001-2026/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-22c55e?style=flat-square" alt="Apache-2.0 License"></a>
-        <a href="https://opencollective.com/alpai"><img src="https://img.shields.io/badge/Open_Collective-Support-3385FF?style=flat-square&logo=open-collective&logoColor=white" alt="Open Collective"></a>
-        <a href="https://www.patreon.com/netizen4_bit"><img src="https://img.shields.io/badge/Patreon-Support-F96854?style=flat-square&logo=patreon&logoColor=white" alt="Patreon"></a>
-        <a href="https://www.linkedin.com/in/nihatkasim"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-      </div>
-      <h1>ISO 14001:2026 Geçiş Aracı ve Yerel MCP Sunucusu</h1>
-      <p class="lead">ems-nexus; TS EN ISO 14001:2026 geçiş hazırlığını, Türkiye mevzuatı farkındalığını (EÇBS, MoTAT 2.0, SAY, TSRS, SKDM) ve AB çerçevelerini (CSRD, VSME, CBAM) tek Python çekirdeğinde, yerel stdio MCP sunucusunda ve tarayıcı içi web panelinde birleştiren ücretsiz, açık kaynaklı (Apache-2.0) araç setidir.</p>
-      <div class="hero-cta">
-        <a class="btn primary" href="#gap">Gap Analizini Başlat</a>
-        <a class="btn outline-light" href="https://github.com/netizen4-bit2/iso-14001-2026">GitHub Deposu</a>
-        <a class="btn outline-light" href="#support">Projeyi Destekle</a>
-      </div>
+<section class="wrap section">
+  <div class="card">
+    <h2 style="font-size:1.3rem">ISO 14001:2015 → 2026 Geçiş Takvimi</h2>
+    <div class="tl-bar"><div id="tlBar"></div></div>
+    <p class="small muted"><strong id="tlPct">—</strong> · 2027-10-31: <strong id="tlCutoff">—</strong> · 2029-04-30: <strong id="tlEnd">—</strong></p>
+    <div class="notice-warn">Crawl4AI ile halka açık belgelendirme kuruluşu duyurularından doğrulandı: QSI Türkiye <strong>30 Nisan 2029</strong> geçiş sonu (ilk belgelendirme sınırı: 31 Ekim 2027), TÜV SÜD ve IHK Lippe ise <strong>14 Nisan 2029</strong> (15 Nisan 2026'dan 36 ay sonra) tarihini belirtir. Kesin tarihi belgelendirme kuruluşunuzla teyit edin.</div>
+  </div>
+</section>
+
+<section id="guide" class="wrap section">
+  <h2>Başlamadan önce</h2>
+  <p class="muted">0–4 uyum puanlama ölçeği, öncelik seviyeleri ve %100 tarayıcı içi gizlilik.</p>
+  <div class="scale" id="scaleCards"></div>
+  <div class="grid2">
+    <ul class="prio-list"><li><span class="tag high">YÜKSEK</span> Geçiş/belgelendirme için kritik. Denetim öncesi kapatılmalı.</li><li><span class="tag mid">ORTA</span> Uyum için gerekli; ikinci fazda planlanabilir.</li><li><span class="tag low">DÜŞÜK</span> Büyük ölçüde uyumlu; sürekli iyileştirme fırsatı.</li></ul>
+    <div class="note" style="margin:0">🔒 %100 tarayıcı içi gizlilik: tüm yanıtlar yalnızca localStorage&#x27;da saklanır; sunucuya gönderilmez, izleme yoktur. İndirilen JSON dosyasını doğrudan ems-mcp&#x27;ye (ALP Terminal / Antigravity / Claude Desktop) verebilirsiniz.</div>
+  </div>
+</section>
+
+<section id="company" class="wrap section">
+  <h2>Firma ve Analiz Bilgileri</h2>
+  <p class="muted">Rapor başlığında ve Excel (.xlsx) kapak sayfasında kullanılır.</p>
+  <div class="card">
+    <div class="note" id="firmGuidance" style="margin:0 0 14px">Bugünkü durumunuza en yakın seçeneği işaretleyin. Emin olmadığınız sorularda &#x27;?&#x27; (Emin değilim) seçebilirsiniz; puana 0 olarak katılır ve raporda işaretlenir.</div>
+    <div class="form-grid" id="formFirma"></div>
+    <div id="analizSection" style="margin-top:16px"><div class="form-grid" id="formAnaliz"></div></div>
+  </div>
+</section>
+
+<section id="assessment" class="wrap section">
+  <h2>Madde 4–10 Değerlendirmesi</h2>
+  <p class="muted" id="evalSubtitle"></p>
+  <div class="toolbar">
+    <div class="tabs" id="clauseTabs"></div>
+    <div class="toolbar-right">
+      <label class="switch"><input type="checkbox" id="toggleDetails"> Tüm ayrıntıları aç</label>
+      <label class="switch"><input type="checkbox" id="onlyEmpty"> Sadece yanıtsızlar</label>
+      <label class="switch"><input type="checkbox" id="only2026"> Yalnızca 2026 revizyonları (12)</label>
     </div>
-  </section>
+  </div>
+  <div id="clausePanel"></div>
+  <div class="pager">
+    <button class="btn" id="prevClause">← Önceki madde</button>
+    <button class="btn primary" id="nextClause">Sonraki madde →</button>
+  </div>
+</section>
 
-  <main class="wrap">
-    <section id="timeline" class="card">
-      <h2>ISO 14001:2015 → 2026 Geçiş Takvimi</h2>
-      <div class="grid-3">
-        <div class="kpi"><div class="val">15.04.2026</div><div class="lbl">Yayın tarihi</div></div>
-        <div class="kpi"><div class="val">31.10.2027</div><div class="lbl">İlk belgelendirme sınırı (QSI)</div></div>
-        <div class="kpi"><div class="val">Nisan 2029</div><div class="lbl">2015 belgelerinin bitişi</div></div>
-      </div>
-      <div class="bar warn"><div id="tlBar"></div></div>
-      <p class="small muted">
-        <strong id="tlPct">—</strong> · 2027-10-31: <strong id="tlCutoff">—</strong> · 2029-04-30: <strong id="tlEnd">—</strong>
-      </p>
-      <div class="notice">Crawl4AI ile halka açık belgelendirme kuruluşu duyurularından doğrulanan not: QSI Türkiye duyurusunda son tarih <strong>30 Nisan 2029</strong> (ilk belgelendirme sınırı 31 Ekim 2027), TÜV SÜD ve IHK Lippe duyurularında ise <strong>14 Nisan 2029</strong> (yayından 36 ay sonra) olarak geçer. Kesin denetim takvimini akredite belgelendirme kuruluşunuzla teyit edin.</div>
-    </section>
+<section id="summary" class="wrap section">
+  <h2>Yönetici Özeti — ISO 14001:2026 Hazırlık</h2>
+  <p class="muted">Madde puanlarından otomatik hesaplanır. Eşikler: ≥%85 Hazır · ≥%60 Yakın · ≥%30 Çalışma Gerekli · &lt;%30 Kritik.</p>
+  <div class="kpis">
+    <div class="kpi"><span>Genel Uyum</span><b id="kpiPct">—</b></div>
+    <div class="kpi"><span>Ortalama (0–4)</span><b id="kpiAvg">—</b></div>
+    <div class="kpi"><span>Değerlendirilen</span><b id="kpiDone">0 / 36</b></div>
+    <div class="kpi"><span>Genel Durum</span><b id="kpiStatus">—</b></div>
+    <div class="kpi"><span>Kanıt Güveni</span><b id="kpiEvidence">—</b><small>3–4 puanlarda kanıt girilme oranı</small></div>
+  </div>
+  <div class="grid2">
+    <div class="card"><h3>Madde Bazında Uyum %</h3><canvas id="radarChart" height="280"></canvas></div>
+    <div class="card"><h3>Puan Dağılımı</h3><canvas id="distChart" height="280"></canvas></div>
+  </div>
+  <div class="card"><h3>Madde Özeti</h3><div class="table-wrap"><table class="tbl" id="summaryTable"></table></div></div>
+  <div class="grid2">
+    <div class="card"><h3>Öncelikli 3 Adım</h3><ol class="top3" id="top3"></ol></div>
+    <div class="card"><h3>Olgunluk Yorumu</h3><div id="interpretation"></div></div>
+  </div>
+</section>
 
-    <section id="gap" class="card">
-      <h2>Etkileşimli ISO 14001:2026 Gap Analizi (%100 Tarayıcı İçi)</h2>
-      <p class="muted">Temel revizyon başlıklarını doğrudan tarayıcıda değerlendirin. Veriler yalnızca tarayıcının <code>localStorage</code> alanında tutulur; sunucuya gönderilmez, izleme yoktur. Sonucu tek tıkla JSON, Markdown veya PDF (yazdır) olarak alın.</p>
-      <div class="grid-3" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr))">
-        <div class="kpi"><div class="val" id="scoreVal">—</div><div class="lbl">Ağırlıklı Hazırlık</div></div>
-        <div class="kpi"><div class="val" id="cntImpl">—</div><div class="lbl">Uygulanan Madde</div></div>
-        <div class="kpi"><div class="val" id="cntPart">—</div><div class="lbl">Kısmi</div></div>
-        <div class="kpi"><div class="val" id="cntMiss">—</div><div class="lbl">Eksik</div></div>
-      </div>
-      <div class="bar"><div id="scoreBar"></div></div>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>Madde</th><th>Konu ve Doğrulama</th><th>Beklenen Kanıt İpucu</th><th>Ağırlık</th><th>Durum</th></tr></thead>
-          <tbody id="gapBody"></tbody>
-        </table>
-      </div>
-      <div class="toolbar noprint">
-        <div class="actions">
-          <button class="btn accent" id="btnExportJson">JSON İndir</button>
-          <button class="btn" id="btnExportMd">Markdown İndir</button>
-          <button class="btn" onclick="window.print()">PDF / Yazdır</button>
-          <button class="btn" id="btnReset">Sıfırla</button>
-        </div>
-      </div>
-    </section>
+<section id="action-plan" class="wrap section">
+  <h2>Aksiyon Planı — Belgelendirme Yol Haritası</h2>
+  <p class="muted">0–2 puan verilen veya boşluk yazılan maddeler otomatik buraya gelir. Durum, çaba (G/A) ve maliyeti izleyin.</p>
+  <div class="kpis small">
+    <div class="kpi"><span>Toplam Aksiyon</span><b id="apTotal">0</b></div>
+    <div class="kpi"><span>Tamamlanan</span><b id="apDone">0</b></div>
+    <div class="kpi"><span>İlerleme</span><b id="apProg">0%</b></div>
+    <div class="kpi"><span>Toplam Çaba (G/A)</span><b id="apEffort">0</b></div>
+    <div class="kpi"><span>Toplam Maliyet</span><b id="apCost">0</b></div>
+  </div>
+  <div class="card"><div class="table-wrap"><table class="tbl ap" id="apTable"></table></div></div>
+</section>
 
-    <section id="risk" class="card">
-      <h2>Hızlı Çevre Risk Hesaplayıcı (L Tipi 5×5 &amp; Kinney)</h2>
-      <p class="muted"><code>core/ems_core/risk.py</code> motoruyla aynı eşikleri kullanır; önemlilik sınırını sayfadan çıkmadan test edin.</p>
-      <div class="toolbar" style="justify-content:flex-start;gap:12px">
-        <label>Yöntem:
-          <select id="riskMethod"><option value="l5x5">L-Type 5×5</option><option value="kinney">Kinney (W.T. Fine)</option></select>
-        </label>
-        <span id="grp5x5">
-          <label>Olasılık (1–5): <select id="r5L"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select></label>
-          <label>Şiddet (1–5): <select id="r5S"><option>1</option><option>2</option><option>3</option><option selected>4</option><option>5</option></select></label>
+<section id="export-sec" class="wrap section">
+  <h2>Kaydet, Dışa Aktar, Paylaş</h2>
+  <div class="export-grid">
+    <button class="btn primary" id="btnXlsx">⬇ Excel İndir (.xlsx)</button>
+    <button class="btn" id="btnPrint">🖨 Rapor Yazdır / PDF</button>
+    <button class="btn" id="btnJson">💾 JSON Kaydet (MCP uyumlu)</button>
+    <label class="btn">📂 JSON Yükle<input type="file" id="fileJson" accept=".json" hidden></label>
+    <button class="btn" id="btnMail">✉ E-posta Özeti</button>
+    <button class="btn danger" id="btnReset">🗑 Kaydı Sıfırla</button>
+  </div>
+</section>
+
+<section id="tools-sec" class="wrap section">
+  <h2>Çevre Riski (5×5 / Kinney) ve Hızlı Kapsam 1–3 CO₂e Hesaplayıcı</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>L Tipi 5×5 ve Kinney (W.T. Fine) Risk Matrisi</h3>
+      <div class="calc-row">
+        <label>Method <select id="riskMethod"><option value="l5x5">L-Type 5×5</option><option value="kinney">Kinney (W.T. Fine)</option></select></label>
+        <span id="grp5x5" style="display:flex;gap:10px;flex-wrap:wrap">
+          <label>L (1–5) <select id="r5L"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select></label>
+          <label>S (1–5) <select id="r5S"><option>1</option><option>2</option><option>3</option><option selected>4</option><option>5</option></select></label>
         </span>
-        <span id="grpKinney" class="hidden">
-          <label>Olasılık (P): <select id="rKP"><option>0.1</option><option>0.2</option><option>0.5</option><option>1</option><option selected>3</option><option>6</option><option>10</option></select></label>
-          <label>Maruziyet (E): <select id="rKE"><option>0.5</option><option>1</option><option>2</option><option>3</option><option selected>6</option><option>10</option></select></label>
-          <label>Sonuç (C): <select id="rKC"><option>1</option><option>3</option><option selected>7</option><option>15</option><option>40</option><option>100</option></select></label>
+        <span id="grpKinney" class="hidden" style="display:flex;gap:10px;flex-wrap:wrap">
+          <label>P <select id="rKP"><option>0.1</option><option>0.2</option><option>0.5</option><option>1</option><option selected>3</option><option>6</option><option>10</option></select></label>
+          <label>E <select id="rKE"><option>0.5</option><option>1</option><option>2</option><option>3</option><option selected>6</option><option>10</option></select></label>
+          <label>C <select id="rKC"><option>1</option><option>3</option><option selected>7</option><option>15</option><option>40</option><option>100</option></select></label>
         </span>
       </div>
-      <div id="riskOut" class="risk-result">—</div>
-    </section>
-
-    <section id="mcp" class="card">
-      <h2>Yerel Python MCP Sunucusu ve Web Mimarisi</h2>
-      <p class="muted">Tek çekirdek (<code>core/ems_core</code>) hem Starlette + Jinja2 web panelini (<code>ems-web</code>) hem de <code>mcp</code> 1.x (<code>FastMCP</code>) ve 2.x (<code>MCPServer</code>) uyumlu yerel stdio MCP sunucusunu (<code>ems-mcp</code>) besler. SSD aşınmasını azaltmak için SQLite varsayılan olarak <code>:memory:</code> çalışır.</p>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>MCP Aracı</th><th>İşlev</th></tr></thead>
-          <tbody>
-            <tr><td><code>check_iso_2026_gap</code></td><td>Kritik ISO 14001:2026 odak maddelerine göre ağırlıklı hazırlık skoru ve öncelikli boşluk listesi.</td></tr>
-            <tr><td><code>set_clause_status</code></td><td>Madde durumunu (implemented | partial | missing) ve opsiyonel tetkik notunu kaydeder.</td></tr>
-            <tr><td><code>get_transition_timeline</code></td><td>31 Ekim 2027 (ilk belgelendirme sınırı) ve 30 Nisan 2029 tarihlerine kalan günleri döndürür.</td></tr>
-            <tr><td><code>assess_risk</code></td><td>Çevre boyutlarını L Tipi 5×5 matrisi veya Kinney (W.T. Fine) yöntemiyle puanlar.</td></tr>
-            <tr><td><code>calculate_waste_and_emissions</code></td><td>Faaliyet verisinden Kapsam 1–2–3 CO2e tahmini (özel faktör destekli) ve örnek atık kodu sorgusu.</td></tr>
-            <tr><td><code>add_waste_record</code></td><td>EWL / TR atık kodu yapısıyla tehlikelilik bayrağı ve bertaraf/geri kazanım rotası kaydı ekler.</td></tr>
-            <tr><td><code>add_capa</code></td><td>Madde, sorumlu ve termin bilgisiyle DÖF (düzeltici/önleyici faaliyet) kaydı açar.</td></tr>
-            <tr><td><code>generate_audit_evidence_pack</code></td><td>İç tetkik ve yönetimin gözden geçirmesi (YGG) için Markdown veya JSON kanıt paketi üretir.</td></tr>
-            <tr><td><code>scan_public_competitors</code></td><td>robots.txt uyumlu halka açık özellik matrisi tarayıcısı (bellek içi önbellek, opsiyonel Google CSE).</td></tr>
-            <tr><td><code>list_benchmark_targets</code></td><td>Türkiye ve AB bölgeleri için başlangıç karşılaştırma hedeflerini döndürür.</td></tr>
-          </tbody>
-        </table>
+      <div id="riskOut" class="calc-out">—</div>
+    </div>
+    <div class="card">
+      <h3>Hızlı Kapsam 1–3 CO₂e Tahmini (Örnek Faktörler)</h3>
+      <div class="calc-row">
+        <label>Gas (m³) <input type="number" id="gGas" value="1000" min="0"></label>
+        <label>Diesel (L) <input type="number" id="gDiesel" value="500" min="0"></label>
+        <label>Elec (kWh) <input type="number" id="gElec" value="5000" min="0"></label>
+        <label>Waste (kg) <input type="number" id="gWaste" value="800" min="0"></label>
       </div>
-    </section>
+      <div id="ghgOut" class="calc-out">—</div>
+      <p class="small muted" style="margin:6px 0 0">Yer tutucu emisyon faktörleri (elektrik 0,45 kg/kWh, karma atık 0,50 kg/kg). Doğrulanmış faktör girmeden resmî SKDM/CSRD/TSRS beyanı olarak kullanmayın.</p>
+    </div>
+  </div>
+</section>
 
-    <section class="card">
-      <h2>Türkiye ve AB Mevzuat Bağlamı</h2>
-      <div class="grid-2">
-        <div class="kpi"><h3>Türkiye Mevzuat Farkındalığı</h3><p class="muted small" style="margin:0">TS EN ISO 14001:2026 geçişini EÇBS, MoTAT 2.0 (tehlikesiz atıklara kademeli genişleme), Sıfır Atık (SAY), TSRS ve SKDM raporlama kavramlarıyla uyumlu veri yapısında destekler.</p></div>
-        <div class="kpi"><h3>Avrupa Birliği Standartları</h3><p class="muted small" style="margin:0">EN/DIN/NF EN ISO 14001:2026 terimleriyle birlikte CSRD (ESRS E1/E2/E5), KOBİ&#x27;ler için gönüllü VSME raporlaması ve AB CBAM/MACF sınırda karbon mekanizmasına yönelik yapısal farkındalık sağlar.</p></div>
-      </div>
-    </section>
-
-    <section class="card">
-      <h2>Hızlı Yerel Kurulum ve MCP Bağlantısı</h2>
+<section id="mcp-sec" class="wrap section">
+  <div class="card">
+    <h2>Yerel Python MCP Sunucusu (ALP Terminal, Antigravity, Claude Desktop, Cursor)</h2>
+    <p class="muted"><code>ems-mcp</code> sunucusunu stdio üzerinden yerel YZ istemcinize bağlayın. Bu sayfadan indirdiğiniz <code>.json</code> dosyasını <code>score_full_gap_assessment</code> aracıyla anında analiz ettirin; bulut yok, SSD dostu <code>:memory:</code> SQLite varsayılan.</p>
 <pre>git clone https://github.com/netizen4-bit2/iso-14001-2026.git
 cd iso-14001-2026
 pip install -e .[dev]
-pytest      # 10 tests
-ems-web     # http://127.0.0.1:8000
-ems-mcp     # stdio MCP server</pre>
-      <p class="small muted">README: <a href="https://github.com/netizen4-bit2/iso-14001-2026/blob/main/README.tr.md">README.tr.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../llms-full.txt">llms-full.txt</a> · <a href="../sitemap.xml">sitemap.xml</a></p>
-    </section>
+ems-mcp    # stdio MCP server (ALP Terminal / Antigravity / Claude Desktop / Cursor)
+ems-web    # local Starlette dashboard at http://127.0.0.1:8000</pre>
+    <p class="small muted">README: <a href="https://github.com/netizen4-bit2/iso-14001-2026/blob/main/README.tr.md">README.tr.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../llms-full.txt">llms-full.txt</a> · <a href="https://github.com/netizen4-bit2/alpai">ALP Terminal (alpai)</a></p>
+  </div>
+</section>
 
-    <section id="faq" class="card faq">
-      <h2>Sıkça Sorulan Sorular (SSS)</h2>
-        <details><summary>ISO 14001:2026 ne zaman yayımlandı ve 2015 belgeleri ne zaman geçersiz olur?</summary><p>ISO 14001:2026, 15 Nisan 2026 tarihinde yayımlandı. 36 aylık geçiş süresi Nisan 2029&#x27;da sona erer (QSI Türkiye duyurusunda 30 Nisan 2029 ve 31 Ekim 2027 ilk belgelendirme sınırı; TÜV SÜD ve IHK Lippe&#x27;de 14 Nisan 2029). Kesin tarihi belgelendirme kuruluşunuzla doğrulayın.</p></details>
-        <details><summary>Depoda telifli ISO standart tam metni var mı?</summary><p>Hayır. Tüm madde açıklamaları özgün kısa özetlerdir. Uyumluluk değerlendirmesini mutlaka satın alınmış resmî TS EN ISO 14001:2026 metniyle doğrulayın.</p></details>
-        <details><summary>Kapsam 1–3 CO2e sonuçları resmî SKDM, CSRD veya TSRS beyanı için kullanılabilir mi?</summary><p>Hayır. Dahili emisyon faktörleri (özellikle elektrik şebeke faktörü ve karma depolama atığı) yaklaşık yer tutuculardır. Resmî raporlama öncesinde factor_override ile doğrulanmış ulusal veya tedarikçi faktörlerini girin.</p></details>
-        <details><summary>MCP sunucusu Antigravity, Claude Desktop veya ALP Terminal ile nasıl çalışır?</summary><p>pip install -e . ile kurduktan sonra stdio transport üzerinden ems-mcp komutunu bağlayabilirsiniz. Hem mcp 1.x hem mcp 2.x ile uyumludur; EMS_DB verilmedikçe veritabanı bellekte çalışır.</p></details>
-        <details><summary>Tarayıcıdaki gap analizi aracı ücretsiz ve gizli mi?</summary><p>Evet. Apache-2.0 lisanslıdır, ücretsizdir, telemetri içermez ve tüm yanıtlar yalnızca tarayıcınızın localStorage alanında saklanır.</p></details>
-    </section>
-
-    <section class="card">
-      <h2>İlgili Açık Kaynak Araçlar</h2>
-      <ul style="margin:0;padding-left:20px">
-          <li><a href="https://github.com/netizen4-bit2/alpai" rel="noopener"><strong>ALP Terminal</strong></a> — Açık kaynak yerel YZ ajan masaüstü uygulaması ve FastMCP istemcisi (Ollama / BYOK).</li>
-          <li><a href="https://github.com/netizen4-bit2/iso56001-gap" rel="noopener"><strong>ISO 56001:2024 GAP Aracı</strong></a> — Tarayıcı içi İnovasyon Yönetim Sistemi boşluk analizi (94 gereklilik).</li>
-          <li><a href="https://github.com/netizen4-bit2/leaddirect-mcp" rel="noopener"><strong>LeadDirect-MCP</strong></a> — B2B potansiyel müşteri ve OSINT zenginleştirme için yerel MCP sunucusu.</li>
-          <li><a href="https://github.com/netizen4-bit2/scholardirect-mcp" rel="noopener"><strong>ScholarDirect-MCP</strong></a> — Doğrulanmış akademik literatür ve APA 7 için yerel MCP sunucusu.</li>
-          <li><a href="https://github.com/netizen4-bit2/jobsdirect-mcp" rel="noopener"><strong>JobsDirect-MCP</strong></a> — ATS iş arama ve dürüst özgeçmiş uyarlama için yerel MCP sunucusu.</li>
-      </ul>
-    </section>
-
-    <section id="support" class="card sponsor-card">
-      <h2>Açık Kaynak Geliştirmeyi Destekleyin</h2>
-      <p>ems-nexus ücretsiz, açık kaynaklı (Apache-2.0) ve bağımsız olarak geliştirilmektedir. Kuruluşunuzun ISO 14001:2026 geçişine veya danışmanlık tetkiklerinize katkı sağlıyorsa geliştirmeyi destekleyebilirsiniz (resmî atık listesi içe aktarma, VSME/Inline XBRL dışa aktarım ve güncel emisyon faktörleri):</p>
-      <div class="actions">
-        <a class="btn oc" href="https://opencollective.com/alpai" rel="noopener">Open Collective ile Destekle</a>
-        <a class="btn patreon" href="https://www.patreon.com/netizen4_bit" rel="noopener">Patreon ile Destekle</a>
-        <a class="btn" href="https://www.linkedin.com/in/nihatkasim" rel="noopener">LinkedIn Profili</a>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap">
-      <div class="links">
-        <a href="https://github.com/netizen4-bit2/iso-14001-2026">GitHub</a>
-        <a href="https://github.com/netizen4-bit2/iso-14001-2026/blob/main/LICENSE">Apache-2.0 License</a>
-        <a href="https://opencollective.com/alpai">Open Collective</a>
-        <a href="https://www.patreon.com/netizen4_bit">Patreon</a>
-        <a href="https://www.linkedin.com/in/nihatkasim">LinkedIn</a>
-        <a href="../llms.txt">llms.txt</a>
-        <a href="../sitemap.xml">sitemap.xml</a>
-      </div>
-      <p style="margin:0">Telifli ISO standart metni içermez; resmî metinle doğrulayın. Emisyon faktörleri ve atık kodları örnek yer tutuculardır; doğrulanmamış sonuçları resmî beyanda kullanmayın.</p>
+<section id="competitors-sec" class="wrap section">
+  <div class="card">
+    <h2>GitHub ve Pazar Rakip Kıyaslaması (Crawl4AI Doğrulamalı)</h2>
+    <p class="muted">18 halka açık GitHub deposu, SaaS yazılımı, danışmanlık ve belgelendirme kuruluşunun 16&#x27;sı Crawl4AI ile tarandı (yalnızca halka açık sayfalar; anti-bot engellerine uyuldu).</p>
+    <div class="table-wrap">
+      <table class="tbl">
+        <thead><tr><th>Platform / Repo</th><th>Category</th><th>Region</th><th>Observed Public Focus</th></tr></thead>
+        <tbody>
+<tr><td><a href="https://github.com/elevate-qcs/iso-14001-2026-requirements" rel="noopener"><b>elevate-qcs/iso-14001-2026-requirements</b></a></td><td>GitHub Open-Source Schema</td><td>Global (EN)</td><td>Machine-readable ISO 14001:2026 requirements (CSV + JSON: who, when, evidence to keep).</td></tr>
+<tr><td><a href="https://github.com/Rmilburn1980/ehs-dashboard" rel="noopener"><b>Rmilburn1980/ehs-dashboard</b></a></td><td>GitHub Open-Source App</td><td>Global (EN)</td><td>EHS readiness dashboard with ISO 14001:2026 self-assessment and POPMAR view.</td></tr>
+<tr><td><a href="https://github.com/FilipposChemEng/ISO-Navigator-platform" rel="noopener"><b>FilipposChemEng/ISO-Navigator-platform</b></a></td><td>GitHub Open-Source App</td><td>Global (EN)</td><td>AI-powered compliance journey compass for ISO 9001/14001/45001 from gap analysis to certification.</td></tr>
+<tr><td><a href="https://github.com/edpauce/iso-agents" rel="noopener"><b>edpauce/iso-agents</b></a></td><td>GitHub MCP Server</td><td>Global (EN)</td><td>MCP server drafting Annex SL ISO documents clause by clause (.docx fidelity; Clause 4 focus).</td></tr>
+<tr><td><a href="https://github.com/SafetyMP/Autonomous-EHS-Management" rel="noopener"><b>SafetyMP/Autonomous-EHS-Management</b></a></td><td>GitHub Self-Hosted EHS</td><td>Global (EN)</td><td>Incident follow-up, corrective actions (CAPA), audits across shifts, Apache-2.0 style self-hosted EHS.</td></tr>
+<tr><td><a href="https://www.cevreapp.com/" rel="noopener"><b>CevreApp</b></a></td><td>Commercial SaaS</td><td>Türkiye (TR)</td><td>Facility, document, visit, waste, task management, UÇBS transfer, EKT/AFR/İTR reporting for environmental consultancies.</td></tr>
+<tr><td><a href="https://orangeleaves.com.tr/" rel="noopener"><b>Orange Leaves Academy</b></a></td><td>Consulting &amp; Training</td><td>Türkiye (TR)</td><td>Management systems consulting, ISO 14001 gap analysis services, and lean training in Türkiye.</td></tr>
+<tr><td><a href="https://www.tdc-securite.fr/" rel="noopener"><b>TDC Sécurité</b></a></td><td>Commercial HSE Software</td><td>France (FR)</td><td>French HSE software covering risk assessment (EvRP, Document Unique), chemical risk, and environmental analysis.</td></tr>
+<tr><td><a href="https://www.bluekango.com/fr/" rel="noopener"><b>BlueKanGo</b></a></td><td>Commercial QHSE/RSE SaaS</td><td>France / EU (FR)</td><td>Unified QHSE, ESG/RSE reporting, compliance, and risk management SaaS platform.</td></tr>
+<tr><td><a href="https://www.quentic.de/" rel="noopener"><b>Quentic</b></a></td><td>Commercial EHS/Sustainability SaaS</td><td>Germany / EU (DE)</td><td>AI-assisted HSE &amp; sustainability software for compliance, tasks, stakeholders, and enterprise reporting.</td></tr>
+<tr><td><a href="https://www.dqsglobal.com/de-de/zertifizieren/iso-14001-zertifizierung" rel="noopener"><b>DQS Global</b></a></td><td>Certification Body</td><td>Germany / Global (DE)</td><td>Accredited ISO 14001 certification audits, transition guidance, and auditor services.</td></tr>
+<tr><td><a href="https://www.lrqa.com/en/iso-14001/" rel="noopener"><b>LRQA</b></a></td><td>Certification &amp; Training Body</td><td>Global (EN)</td><td>ISO 14001:2026 certification, training, and transition guidance.</td></tr>
+<tr><td><a href="https://glocalinsight.com/" rel="noopener"><b>Glocal Insight</b></a></td><td>ISO Consulting &amp; Free Templates</td><td>US / Global (EN)</td><td>Senior ISO consulting plus free downloadable internal audit toolkits and ISO 14001:2026 Excel workbooks (highlights 6.1.4 &amp; 6.3).</td></tr>
+<tr><td><a href="https://www.manglai.io/" rel="noopener"><b>Manglai</b></a></td><td>Commercial Sustainability SaaS</td><td>EU / Spain (ES/EN)</td><td>AI-assisted sustainability platform (carbon footprint, environmental impact modules).</td></tr>
+        </tbody>
+      </table>
     </div>
-  </footer>
+  </div>
+</section>
 
-  <script>window.EMS_DATA = {"lang": "tr", "ui": {"days": "gün kaldı", "passed": "Geçti", "sigYes": "Önemli boyut", "sigNo": "Önemli değil", "mdTitle": "ISO 14001:2026 Boşluk Analizi Raporu (ems-nexus)", "disclaimer": "Özgün özetlerdir; resmî TS EN ISO 14001:2026 metniyle doğrulayın.", "changeLabels": {"new": "Yeni madde", "extended": "Genişletildi", "strengthened": "Güçlendirildi", "clarified": "Netleştirildi"}, "verLabels": {"verified": "doğrulandı (ikincil)", "partially_verified": "resmî metinden teyit edin"}, "statusLabels": {"missing": "Eksik", "partial": "Kısmi", "implemented": "Uygulandı"}, "risk5Labels": ["Düşük", "Orta", "Yüksek", "Kritik"], "riskKLabels": ["Kabul edilebilir", "Olası risk", "Önemli risk", "Yüksek risk", "Çok yüksek risk"]}, "changeLabels": {"new": "Yeni madde", "extended": "Genişletildi", "strengthened": "Güçlendirildi", "clarified": "Netleştirildi"}, "verLabels": {"verified": "doğrulandı (ikincil)", "partially_verified": "resmî metinden teyit edin"}, "statusLabels": {"missing": "Eksik", "partial": "Kısmi", "implemented": "Uygulandı"}, "risk5Labels": ["Düşük", "Orta", "Yüksek", "Kritik"], "riskKLabels": ["Kabul edilebilir", "Olası risk", "Önemli risk", "Yüksek risk", "Çok yüksek risk"], "clauses": [{"clause": "4.1", "change": "extended", "weight": 3, "verification": "verified", "topic": "İklim değişikliğinin ilgili husus olup olmadığının değerlendirilmesi; biyoçeşitlilik, kirlilik ve kaynak durumu.", "evidence": "Bağlam analizi kaydı; ilgisiz denirse yazılı gerekçe."}, {"clause": "4.2", "change": "extended", "weight": 2, "verification": "verified", "topic": "İlgili tarafların iklim ve çevresel koşullara dair ihtiyaç ve beklentileri.", "evidence": "İklim sütunu içeren ilgili taraf matrisi."}, {"clause": "4.3", "change": "extended", "weight": 2, "verification": "partially_verified", "topic": "EYS kapsamının yaşam döngüsü bakış açısıyla gerçekçi ve gerekçeli belirlenmesi.", "evidence": "Kapsam beyanı ve yaşam döngüsü sınır haritası."}, {"clause": "6.1.2", "change": "strengthened", "weight": 3, "verification": "verified", "topic": "Çevresel boyutların belirlenmesinde güçlendirilmiş yaşam döngüsü yaklaşımı (hammaddeden bertarafa).", "evidence": "Değer zinciri aşamalarını içeren çevre boyutu/etki kaydı."}, {"clause": "6.3", "change": "new", "weight": 3, "verification": "verified", "topic": "EYS bütünlüğünü etkileyen değişikliklerin planlı ve sistematik yönetimi.", "evidence": "Değişiklik yönetimi prosedürü ve kayıtları."}, {"clause": "8.1", "change": "extended", "weight": 2, "verification": "verified", "topic": "Dışarıdan sağlanan süreç, ürün ve hizmetlerin operasyonel kontrolü.", "evidence": "Tedarikçi çevre değerlendirmesi ve sözleşme hükümleri."}, {"clause": "9.2", "change": "clarified", "weight": 1, "verification": "partially_verified", "topic": "İç tetkikte amaç, kapsam ve kriterlerin açık tanımı ve dokümante tetkik programı.", "evidence": "Amaç/kapsam/kriter alanlı iç tetkik planı ve programı."}]};</script>
-  <script src="../app.js"></script>
+<section id="faq-sec" class="wrap section">
+  <div class="card faq">
+    <h2>Sıkça Sorulan Sorular (SSS)</h2>
+<details><summary>Bu araç ücretli ISO 14001:2026 gap analizi yazılımlarından nasıl ayrışır?</summary><p>ems-nexus; Madde 4–10 (36 gereklilik) tarayıcı içi web uygulamasını (Firma/Danışman Modu, radar grafik, çoklu firma kaydı, Excel .xlsx aksiyon planı) ve 13 araçlı yerel Python MCP sunucusunu Apache-2.0 lisansıyla tamamen ücretsiz sunar.</p></details>
+<details><summary>ISO 14001:2026 ne zaman yayımlandı ve 2015 belgeleri ne zaman bitiyor?</summary><p>15 Nisan 2026&#x27;da yayımlandı. 36 aylık geçiş süresi Nisan 2029&#x27;da sona erer (QSI Türkiye: 30 Nisan 2029 ve 31 Ekim 2027 ilk belgelendirme sınırı; TÜV SÜD / IHK Lippe: 14 Nisan 2029). Belgelendirme kuruluşunuzla teyit edin.</p></details>
+<details><summary>MCP sunucusu ALP Terminal (alpai) veya Antigravity ile çalışır mı?</summary><p>Evet. pip install -e . ile kurup stdio üzerinden ems-mcp bağlayabilirsiniz. Depoda otomatik keşif için skills/iso14001-2026-ems/SKILL.md dosyası da hazırdır.</p></details>
+<details><summary>Telifli ISO standart tam metni içeriyor mu?</summary><p>Hayır. 36 gerekliliğin tamamı özgün kısa özetlerdir. Uyumluluğu mutlaka satın alınmış resmî TS EN ISO 14001:2026 metniyle doğrulayın.</p></details>
+<details><summary>Kapsam 1–3 CO₂e değerleri resmî SKDM/TSRS/CSRD beyanında kullanılabilir mi?</summary><p>Hayır. Dahili faktörler yaklaşık yer tutuculardır; resmî beyan öncesi factor_override ile doğrulanmış ulusal/tedarikçi faktörlerini girin.</p></details>
+  </div>
+</section>
+
+<section id="support-sec" class="wrap section">
+  <div class="card sponsor-card">
+    <h2>Açık Kaynak Geliştirmeyi Destekleyin</h2>
+    <p>ems-nexus ücretsiz, açık kaynaklı (Apache-2.0) ve bağımsız olarak geliştirilmektedir. Open Collective veya Patreon üzerinden destek olabilirsiniz:</p>
+    <div class="actions-row">
+      <a class="btn oc" href="https://opencollective.com/alpai" rel="noopener">Open Collective</a>
+      <a class="btn patreon" href="https://www.patreon.com/netizen4_bit" rel="noopener">Patreon</a>
+      <a class="btn" href="https://www.linkedin.com/in/nihatkasim" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="links">
+      <a href="https://github.com/netizen4-bit2/iso-14001-2026">GitHub</a>
+      <a href="https://github.com/netizen4-bit2/iso-14001-2026/blob/main/LICENSE">Apache-2.0</a>
+      <a href="https://github.com/netizen4-bit2/alpai">ALP Terminal</a>
+      <a href="https://github.com/netizen4-bit2/iso56001-gap">ISO 56001 GAP</a>
+      <a href="https://opencollective.com/alpai">Open Collective</a>
+      <a href="https://www.patreon.com/netizen4_bit">Patreon</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../sitemap.xml">sitemap.xml</a>
+    </div>
+    <p style="margin:0">Telifli ISO standart metni içermez; resmî metinle doğrulayın. Emisyon faktörleri ve atık kodları örnek yer tutuculardır.</p>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="recordsModal" hidden>
+  <div class="modal">
+    <div class="modal-head">
+      <div><h3>Kayıtlı Firma Değerlendirmeleri</h3><p class="small muted">Tüm kayıtlar yalnızca bu tarayıcının localStorage alanında saklanır.</p></div>
+      <button class="btn" id="closeRecords">Kapat</button>
+    </div>
+    <div class="modal-actions">
+      <button class="btn primary" id="newFirmRec">+ Yeni Firma Kaydı</button>
+      <button class="btn" id="newConsRec">+ Yeni Danışman Kaydı</button>
+    </div>
+    <div class="rec-list" id="recordsList"></div>
+  </div>
+</div>
+
+<script>window.EMS_UI = {"locale": "tr-TR", "firmMode": "Firma Modu", "consMode": "Danışman Modu", "records": "Kayıtlar", "unnamed": "Adsız firma", "active": "Aktif", "openBtn": "Aç", "dupBtn": "Kopyala", "delBtn": "Sil", "choose": "Seçiniz", "days": "gün kaldı", "passed": "Geçti", "badge": "ISO 14001:2026 · APACHE-2.0", "heroEyebrow": "Açık Kaynak Çevre Yönetim Sistemi (ÇYS/EYS) · Öz Değerlendirme, Denetim ve Yerel MCP Aracı", "heroH1": "ISO 14001:2026", "heroSub": "GAP Analizi Web Uygulaması ve Yerel MCP Sunucusu", "heroLead": "Kuruluşunuzu Madde 4–10 (36 denetlenebilir gereklilik, 12 adet 2026 revizyon kontrol noktası) kapsamında değerlendirin; %100 tarayıcı içinde radar grafik ve Excel (.xlsx) aksiyon planı oluşturun ya da yerel Python MCP sunucusunu ALP Terminal, Antigravity, Claude Desktop veya Cursor'a bağlayın.", "statLabels": ["gereklilik", "madde (4–10)", "2026 kontrol noktası", "uyum puanı"], "ctaStart": "Değerlendirmeye başla →", "ctaGuide": "Nasıl kullanılır?", "tlH2": "ISO 14001:2015 → 2026 Geçiş Takvimi", "guideH2": "Başlamadan önce", "guideSub": "0–4 uyum puanlama ölçeği, öncelik seviyeleri ve %100 tarayıcı içi gizlilik.", "scale": [{"v": 0, "name": "MEVCUT DEĞİL", "short": "Yok", "text": "Uygulama, doküman veya farkındalık yok. Sıfırdan başlanmalı.", "firmShort": "Yok", "firmText": "Böyle bir uygulamamız henüz yok."}, {"v": 1, "name": "BAŞLANGIÇ", "short": "Başlangıç", "text": "Bireysel/dağınık çabalar var ancak sistematik süreç yok.", "firmShort": "Başlangıç", "firmText": "Dağınık çabalar var, sistematik değil."}, {"v": 2, "name": "KISMİ UYUM", "short": "Kısmen", "text": "Bazı uygulamalar var ancak eksik veya dokümante edilmemiş.", "firmShort": "Kısmen", "firmText": "Bazı uygulamalar var ama eksik/yazılı değil."}, {"v": 3, "name": "BÜYÜK ÖLÇÜDE", "short": "Büyük ölçüde", "text": "Sistematik yaklaşım ve tutarlı uygulama mevcut; küçük revizyonlar kaldı.", "firmShort": "Büyük ölçüde", "firmText": "Düzenli uygulanıyor, büyük ölçüde yazılı."}, {"v": 4, "name": "TAM UYUM", "short": "Tam", "text": "Olgun, dokümante, denetlenebilir ve belgelendirmeye hazır.", "firmShort": "Tam", "firmText": "Tamamen uygulanıyor, yazılı ve kanıtlanabilir."}], "priorities": ["YÜKSEK", "ORTA", "DÜŞÜK"], "privacyNote": "🔒 %100 tarayıcı içi gizlilik: tüm yanıtlar yalnızca localStorage'da saklanır; sunucuya gönderilmez, izleme yoktur. İndirilen JSON dosyasını doğrudan ems-mcp'ye (ALP Terminal / Antigravity / Claude Desktop) verebilirsiniz.", "companyH2": "Firma ve Analiz Bilgileri", "companySub": "Rapor başlığında ve Excel (.xlsx) kapak sayfasında kullanılır.", "firmGuidance": "Bugünkü durumunuza en yakın seçeneği işaretleyin. Emin olmadığınız sorularda '?' (Emin değilim) seçebilirsiniz; puana 0 olarak katılır ve raporda işaretlenir.", "fieldsFirma": [["firma", "Firma Adı"], ["sektor", "Sektör"], ["calisan", "Çalışan Sayısı", "select", ["1–9 (Mikro)", "10–49 (Küçük)", "50–249 (Orta)", "250–999", "1.000+"]], ["iletisim", "İletişim Kişisi"], ["eposta", "E-posta", "email"], ["hedefTarih", "Hedef Belgelendirme Tarihi", "date"], ["sistemler", "Mevcut Sistemler", "text", "ör. ISO 9001, ISO 45001, EMAS"]], "fieldsAnaliz": [["danisman", "Danışman / Tetkikçi"], ["analizTarihi", "Analiz Tarihi", "date"], ["revizyon", "Revizyon", "text", "v1.0"], ["yontem", "Yöntem", "text", "Belge incelemesi, mülakat, gözlem", "wide"]], "defaultMethod": "Belge incelemesi, mülakat, gözlem", "evalH2": "Madde 4–10 Değerlendirmesi", "firmEvalSub": "Firma Modu: Sade dilde sorular ve ipuçları. Emin olmadığınız maddeleri '?' ile işaretleyebilirsiniz.", "consEvalSub": "Danışman Modu: Denetlenebilir gereklilikler, tetkik soruları, kanıt kaydı, boşluk, öncelik ve termin.", "tglDetails": "Tüm ayrıntıları aç", "onlyEmpty": "Sadece yanıtsızlar", "only2026": "Yalnızca 2026 revizyonları (12)", "clauseShort": "Madde", "assessedLbl": "Değerlendirilen", "avgLbl": "Ort.", "noneMatch": "Seçili filtreye uygun madde yok.", "hintLbl": "İpucu / Örnek", "auditLbl": "Denetim soruları", "hideNote": "▲ Notu gizle", "addNote": "▼ Not ekle (isteğe bağlı)", "hideDetails": "▲ Ayrıntıları gizle", "showDetails": "▼ Kanıt, boşluk ve aksiyon", "noteLbl": "Not / Belge (isteğe bağlı)", "notePh": "Kısa not veya belge adı...", "evLbl": "Mevcut Durum / Kanıt", "evPh": "Hangi belge, kayıt, görüşme veya gözlem bu puanı destekliyor?", "gapLbl": "Tespit Edilen Boşluk", "gapPh": "Gereklilik ile mevcut durum arasındaki fark", "priLbl": "Öncelik", "ownLbl": "Sorumlu", "actLbl": "Önerilen Aksiyon", "dueLbl": "Hedef Tarih", "evWarn": "3–4 puan için kanıt önerilir", "clearScore": "Puanı temizle", "unsure": "Emin değilim", "prevClause": "← Önceki madde", "nextClause": "Sonraki madde →", "goSummary": "Yönetici Özeti'ne git →", "summaryH2": "Yönetici Özeti — ISO 14001:2026 Hazırlık", "summarySub": "Madde puanlarından otomatik hesaplanır. Eşikler: ≥%85 Hazır · ≥%60 Yakın · ≥%30 Çalışma Gerekli · <%30 Kritik.", "kpis": ["Genel Uyum", "Ortalama (0–4)", "Değerlendirilen", "Genel Durum", "Kanıt Güveni"], "evConfHint": "3–4 puanlarda kanıt girilme oranı", "status": {"ready": "Hazır", "close": "Yakın", "work": "Çalışma Gerekli", "critical": "Kritik"}, "radarH3": "Madde Bazında Uyum %", "distH3": "Puan Dağılımı", "sumTblH3": "Madde Özeti", "sumHead": ["Madde", "Toplam", "Yanıt", "Ort. (0–4)", "Uyum %", "", "Durum"], "totalRow": "GENEL TOPLAM", "chartCur": "Mevcut %", "chartTarget": "Hazır eşiği (%85)", "chartCount": "Gereklilik", "top3H3": "Öncelikli 3 Adım", "top3Empty": "Henüz 0–2 puanlı gereklilik yok.", "interpH3": "Olgunluk Yorumu", "interpNone": "Özet görmek için maddeleri puanlayın.", "interp": {"st-hazir": "ÇYS geçiş/belgelendirme için hazır görünüyor. Kalan maddeler sürekli iyileştirmede ele alınabilir.", "st-yakin": "Güçlü bir temel mevcut. Denetim öncesi kalan boşlukları planlı kapatın.", "st-calisma": "Kısmi uygulamalar var. Dokümantasyon ve kanıt toplamayı yapılandırın.", "st-kritik": "Temel boşluklar bulunuyor. Madde 4, 6.1, 6.3 ve 8.1 ile başlayın."}, "unscoredLeft": "gereklilik henüz puanlanmadı (ön sonuç).", "allScored": "36 gerekliliğin tamamı değerlendirildi.", "apH2": "Aksiyon Planı — Belgelendirme Yol Haritası", "apSub": "0–2 puan verilen veya boşluk yazılan maddeler otomatik buraya gelir. Durum, çaba (G/A) ve maliyeti izleyin.", "apKpis": ["Toplam Aksiyon", "Tamamlanan", "İlerleme", "Toplam Çaba (G/A)", "Toplam Maliyet"], "apHead": ["No", "Madde", "Puan", "Öncelik", "Tespit Edilen Boşluk", "Önerilen Aksiyon", "Tür", "Sorumlu", "Hedef Tarih", "%", "Durum", "Çaba", "Maliyet"], "apEmpty": "Henüz aksiyon yok. 0–2 puan verin veya boşluk girin.", "actionTypes": ["Doküman", "Süreç Tasarımı", "Eğitim", "Sistem Kurulumu", "Tedarikçi Denetimi", "İç Tetkik", "Diğer"], "actionStatus": ["Açık", "Devam Ediyor", "Tamamlandı", "İptal"], "exportH2": "Kaydet, Dışa Aktar, Paylaş", "btnXlsx": "⬇ Excel İndir (.xlsx)", "btnPrint": "🖨 Rapor Yazdır / PDF", "btnJson": "💾 JSON Kaydet (MCP uyumlu)", "btnLoad": "📂 JSON Yükle", "btnMail": "✉ E-posta Özeti", "btnReset": "🗑 Kaydı Sıfırla", "xlsxMissing": "Excel kütüphanesi (SheetJS) yüklenemedi. İnternet bağlantınızı kontrol edin.", "badJson": "Dosya okunamadı. Bu araçtan indirilen geçerli bir .json dosyası seçin.", "delConfirm": "Bu firma kaydı kalıcı olarak silinecek. Emin misiniz?", "resetConfirm": "Aktif kayıttaki tüm yanıtlar silinecek. Emin misiniz?", "toolsH2": "Çevre Riski (5×5 / Kinney) ve Hızlı Kapsam 1–3 CO₂e Hesaplayıcı", "riskH3": "L Tipi 5×5 ve Kinney (W.T. Fine) Risk Matrisi", "ghgH3": "Hızlı Kapsam 1–3 CO₂e Tahmini (Örnek Faktörler)", "ghgWarn": "Yer tutucu emisyon faktörleri (elektrik 0,45 kg/kWh, karma atık 0,50 kg/kg). Doğrulanmış faktör girmeden resmî SKDM/CSRD/TSRS beyanı olarak kullanmayın.", "risk5": ["Düşük", "Orta", "Yüksek", "Kritik"], "riskK": ["Kabul edilebilir", "Olası risk", "Önemli risk", "Yüksek risk", "Çok yüksek risk"], "sigYes": "Önemli boyut", "sigNo": "Önemli değil", "mcpH2": "Yerel Python MCP Sunucusu (ALP Terminal, Antigravity, Claude Desktop, Cursor)", "spH2": "Açık Kaynak Geliştirmeyi Destekleyin", "spP": "ems-nexus ücretsiz, açık kaynaklı (Apache-2.0) ve bağımsız olarak geliştirilmektedir. Open Collective veya Patreon üzerinden destek olabilirsiniz:", "modalTitle": "Kayıtlı Firma Değerlendirmeleri", "modalSub": "Tüm kayıtlar yalnızca bu tarayıcının localStorage alanında saklanır.", "newFirm": "+ Yeni Firma Kaydı", "newCons": "+ Yeni Danışman Kaydı", "close": "Kapat", "summaryTitle": "ISO 14001:2026 Hazırlık", "apTitle": "ISO 14001:2026 Aksiyon Planı", "disclaimer": "Telifli ISO standart metni içermez; resmî metinle doğrulayın. Emisyon faktörleri ve atık kodları örnek yer tutuculardır.", "lang": "tr"};</script>
+<script src="../data/clauses-tr.js"></script>
+<script src="../app.js"></script>
 </body>
 </html>

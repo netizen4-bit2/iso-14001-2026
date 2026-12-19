@@ -97,3 +97,10 @@ def test_mcp_tools():
     assert json.loads(server.assess_risk("Atık", "kinney", 3, 6, 7))["score"] == 126
     em = json.loads(server.calculate_waste_and_emissions({"diesel_l": 10}, "2026-Q4", ["15 01 02"]))
     assert em["emissions"]["scope1_kg"] == 26.8 and em["waste"][0]["code"] == "15 01 02"
+    chk = json.loads(server.get_full_clause_checklist(clause="all", lang="en", revision_only=True))
+    assert chk["total_items"] == 12
+    sc = json.loads(server.score_full_gap_assessment(json.dumps({"info": {"firma": "Acme"}, "answers": {"4.1.2": {"s": 4, "ev": "memo.pdf"}, "6.3.1": {"s": 1, "pri": "HIGH"}}})))
+    assert sc["answered"] == 2 and sc["evidence_confidence_pct"] == 100.0 and sc["top_3_priority_gaps"][0]["code"] == "6.3.1"
+    bm = json.loads(server.get_competitor_benchmark())
+    assert bm["sources_ok"] >= 10
+

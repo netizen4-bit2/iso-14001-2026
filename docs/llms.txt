@@ -1,25 +1,16 @@
-# ems-nexus — ISO 14001:2026 EMS Transition Toolkit (Local MCP + Web)
+# ems-nexus — ISO 14001:2026 GAP Analysis Web App & Local MCP Server
 
-> Free, open-source (Apache-2.0) Environmental Management System (EMS) toolkit for the ISO 14001:2015 → ISO 14001:2026 transition. Combines a single Python core engine (`ems_core`), a local stdio Model Context Protocol (MCP) server (`ems-mcp`), a Starlette web reporting dashboard (`ems-web`), and a 100% browser-local multilingual web gap analysis demo supporting Turkish (TR), English (EN), French (FR), and German (DE) compliance workflows (including Türkiye EÇBS/MoTAT/TSRS and EU CBAM/CSRD/VSME awareness).
+> Free, open-source (Apache-2.0) Environmental Management System (EMS) toolkit for the ISO 14001:2015 → ISO 14001:2026 transition. Includes a browser-local Clauses 4–10 web application (36 requirements, 12 explicit 2026 revision checkpoints, dual Firm/Consultant modes, Chart.js radar & distribution charts, multi-company localStorage records, automated Action Plan, Excel .xlsx/PDF/JSON export, L-Type 5×5 & Kinney risk calculator, Scope 1–3 CO2e estimator) AND a 13-tool local Python stdio MCP server (`ems-mcp`) compatible with ALP Terminal (`alpai`), Antigravity, Claude Desktop, and Cursor.
 
-## Multilingual Documentation & Interactive Tools
-- [English — Live Demo & Guide](https://netizen4-bit2.github.io/iso-14001-2026/): Weighted ISO 14001:2026 gap analysis, transition timeline, L5x5 & Kinney risk calculator, MCP tool reference, FAQ.
-- [Türkçe — Canlı Demo ve Rehber](https://netizen4-bit2.github.io/iso-14001-2026/tr/): TS EN ISO 14001:2026 geçiş analizi, EÇBS/MoTAT 2.0/SAY/TSRS/SKDM bağlamı, 5×5 ve Kinney risk matrisi.
-- [Français — Démo en ligne et guide](https://netizen4-bit2.github.io/iso-14001-2026/fr/): Analyse d'écart ISO 14001:2026 pour SME, changement climatique, cycle de vie, planification des changements (6.3), CSRD/VSME/MACF.
-- [Deutsch — Live-Demo und Leitfaden](https://netizen4-bit2.github.io/iso-14001-2026/de/): DIN EN ISO 14001:2026 Gap-Analyse für UMS, Übergangsfrist, Klimawandel, Lebenswegbetrachtung, Änderungsmanagement (6.3).
+## Multilingual Live Web Application
+- [English](https://netizen4-bit2.github.io/iso-14001-2026/): ISO 14001:2026 GAP Analysis & Self-Assessment Tool (Clauses 4–10, 36 requirements).
+- [Türkçe](https://netizen4-bit2.github.io/iso-14001-2026/tr/): TS EN ISO 14001:2026 Boşluk Analizi, EÇBS/MoTAT 2.0/TSRS/SKDM farkındalığı.
+- [Français](https://netizen4-bit2.github.io/iso-14001-2026/fr/): Analyse d'écart ISO 14001:2026 pour SME, CSRD/VSME/MACF.
+- [Deutsch](https://netizen4-bit2.github.io/iso-14001-2026/de/): DIN EN ISO 14001:2026 Gap-Analyse für UMS, Übergangsfrist bis April 2029.
 
-## Source Code & Extended Context
-- [GitHub Repository](https://github.com/netizen4-bit2/iso-14001-2026): Apache-2.0 source code, Docker setup, pytest suite, and MCP configuration.
-- [Full LLM Context (llms-full.txt)](https://netizen4-bit2.github.io/iso-14001-2026/llms-full.txt): Detailed technical summary, clause mapping, MCP tool signatures, and limitations.
-- [README (EN)](https://github.com/netizen4-bit2/iso-14001-2026/blob/main/README.md)
-- [README (TR)](https://github.com/netizen4-bit2/iso-14001-2026/blob/main/README.tr.md)
-- [README (FR)](https://github.com/netizen4-bit2/iso-14001-2026/blob/main/README.fr.md)
-- [README (DE)](https://github.com/netizen4-bit2/iso-14001-2026/blob/main/README.de.md)
-
-## Related Open-Source Tools by netizen4-bit2
-- [ALP Terminal](https://github.com/netizen4-bit2/alpai): Open-source local AI agent desktop app & FastMCP client.
-- [ISO 56001:2024 GAP Tool](https://github.com/netizen4-bit2/iso56001-gap): Browser-local Innovation Management System gap analysis.
-
-## Support Open-Source Development
-- [Open Collective](https://opencollective.com/alpai)
-- [Patreon](https://www.patreon.com/netizen4_bit)
+## Key Files & Support
+- [GitHub Repo](https://github.com/netizen4-bit2/iso-14001-2026)
+- [Full Technical Context (llms-full.txt)](https://netizen4-bit2.github.io/iso-14001-2026/llms-full.txt)
+- [Competitor Benchmark JSON (Crawl4AI)](https://github.com/netizen4-bit2/iso-14001-2026/blob/main/data/competitor_benchmark.json)
+- [ALP Terminal (`alpai`)](https://github.com/netizen4-bit2/alpai) · [ISO 56001 GAP](https://github.com/netizen4-bit2/iso56001-gap)
+- Sponsor: [Open Collective](https://opencollective.com/alpai) · [Patreon](https://www.patreon.com/netizen4_bit)

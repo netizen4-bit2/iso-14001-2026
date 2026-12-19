@@ -9,7 +9,7 @@ try:  # mcp >= 2: FastMCP, MCPServer adını aldı
 except ImportError:  # mcp 1.x
     from mcp.server.fastmcp import FastMCP
 
-from ems_core import db, evidence, ghg, iso2026, risk, scan
+from ems_core import clauses_full, db, evidence, ghg, iso2026, risk, scan
 
 mcp = FastMCP("ems-nexus")
 _con = None
@@ -130,9 +130,33 @@ def scan_public_competitors(query: str = "", region: str = "both", urls: list[st
 
 @mcp.tool()
 def list_benchmark_targets(region: str = "both") -> str:
-    """Karşılaştırma hedefleri (sabit liste)."""
+    """Karşılaştırma hedefleri (TR / EU / GITHUB)."""
     t = {r: list(v) for r, v in scan.KNOWN_TARGETS.items()}
     return _j({region.upper(): t[region.upper()]} if region.upper() in t else t)
+
+
+@mcp.tool()
+def get_full_clause_checklist(clause: str = "all", lang: str = "en", revision_only: bool = False) -> str:
+    """Returns full ISO 14001:2026 Clauses 4–10 checklist (36 items, EN/TR/FR/DE).
+    Set `revision_only=True` to list only the 12 explicit 2026 revision focus items."""
+    return _j(clauses_full.get_checklist(clause=clause, lang=lang, revision_only=revision_only))
+
+
+@mcp.tool()
+def score_full_gap_assessment(assessment_json: str, lang: str = "en") -> str:
+    """Scores a JSON export downloaded from the ems-nexus browser GAP web app.
+    Returns overall compliance %, per-clause maturity, Evidence Confidence KPI, and Top 3 priority gaps."""
+    try:
+        data = json.loads(assessment_json)
+    except Exception as e:
+        return _j({"error": f"Invalid JSON: {e}"})
+    return _j(clauses_full.score_assessment(data, lang=lang))
+
+
+@mcp.tool()
+def get_competitor_benchmark() -> str:
+    """Returns the Crawl4AI-collected GitHub & Google competitor matrix and EN/TR/FR/DE SEO keywords."""
+    return _j(clauses_full.load_benchmark())
 
 
 def main():

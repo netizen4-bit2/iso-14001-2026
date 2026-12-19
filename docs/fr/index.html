@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>ems-nexus · ISO 14001:2026 Analyse d&#x27;écart, Serveur MCP local et Outil SME</title>
-  <meta name="description" content="Boîte à outils open source gratuite (Apache-2.0) pour la transition ISO 14001:2026 (SME) : analyse d&#x27;écart pondérée dans le navigateur, calculateur de risques 5×5 et Kinney, estimation Scope 1–3 CO2e et serveur MCP Python local.">
-  <meta name="keywords" content="ISO 14001:2026, NF EN ISO 14001:2026, système de management environnemental, SME, transition ISO 14001, analyse d&#x27;écart, gap analysis, changement climatique, résilience climatique, biodiversité, cycle de vie, clause 6.3 planification des changements, matrice des risques 5x5, Kinney, CSRD, VSME, MACF, CBAM, serveur MCP, open source">
+  <title>Outil d&#x27;analyse d&#x27;écart ISO 14001:2026 &amp; Auto-évaluation SME | Web App gratuite &amp; MCP local</title>
+  <meta name="description" content="Application web open source gratuite (Apache-2.0) d&#x27;analyse d&#x27;écart ISO 14001:2026 (SME, Clauses 4–10, 36 exigences). Modes Entreprise/Consultant, graphiques radar, plan d&#x27;action, export Excel (.xlsx)/PDF, risques 5×5 &amp; Kinney, Scope 1–3 CO2e et serveur MCP local pour ALP Terminal et Antigravity.">
+  <meta name="keywords" content="analyse d&#x27;écart ISO 14001:2026, auto-évaluation ISO 14001:2026, logiciel SME environnement, système de management environnemental, analyse environnementale ISO 14001, transition ISO 14001 2015 vers 2026, changement climatique et biodiversité ISO 14001, perspective de cycle de vie, planification des changements clause 6.3, logiciel QHSE RSE open source, émissions Scope 1 2 3 CSRD VSME MACF, serveur MCP conformité environnementale">
   <meta name="author" content="netizen4-bit2">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <link rel="canonical" href="https://netizen4-bit2.github.io/iso-14001-2026/fr/">
@@ -15,211 +15,306 @@
   <link rel="alternate" hreflang="de" href="https://netizen4-bit2.github.io/iso-14001-2026/de/">
   <link rel="alternate" hreflang="x-default" href="https://netizen4-bit2.github.io/iso-14001-2026/">
   <link rel="alternate" type="text/plain" href="../llms.txt" title="LLM Context">
-
-  <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ems-nexus">
   <meta property="og:url" content="https://netizen4-bit2.github.io/iso-14001-2026/fr/">
-  <meta property="og:title" content="ems-nexus — Outil Open Source ISO 14001:2026 (Analyse d&#x27;écart &amp; MCP local)">
-  <meta property="og:description" content="Préparez la transition ISO 14001:2015 → 2026 : évaluation pondérée, risques 5×5 et Kinney, 10 outils MCP locaux et confidentialité 100 % navigateur (FR/EN/TR/DE).">
+  <meta property="og:title" content="ems-nexus — Outil d&#x27;analyse d&#x27;écart ISO 14001:2026 &amp; Serveur MCP local">
+  <meta property="og:description" content="Clauses 4–10 (36 exigences), modes Entreprise &amp; Consultant, radar, plan d&#x27;action, export Excel (.xlsx), risques 5×5 &amp; Kinney et serveur MCP local.">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:locale:alternate" content="tr_TR">
   <meta property="og:locale:alternate" content="de_DE">
-
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="ems-nexus — Outil Open Source ISO 14001:2026 (Analyse d&#x27;écart &amp; MCP local)">
-  <meta name="twitter:description" content="Préparez la transition ISO 14001:2015 → 2026 : évaluation pondérée, risques 5×5 et Kinney, 10 outils MCP locaux et confidentialité 100 % navigateur (FR/EN/TR/DE).">
-
+  <meta name="twitter:title" content="ems-nexus — Outil d&#x27;analyse d&#x27;écart ISO 14001:2026 &amp; Serveur MCP local">
+  <meta name="twitter:description" content="Clauses 4–10 (36 exigences), modes Entreprise &amp; Consultant, radar, plan d&#x27;action, export Excel (.xlsx), risques 5×5 &amp; Kinney et serveur MCP local.">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "ems-nexus — ISO 14001:2026 GAP Analysis & Local MCP Server", "url": "https://netizen4-bit2.github.io/iso-14001-2026/fr/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web Browser, Windows, macOS, Linux", "inLanguage": ["en", "tr", "fr", "de"], "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Application web open source gratuite (Apache-2.0) d'analyse d'écart ISO 14001:2026 (SME, Clauses 4–10, 36 exigences). Modes Entreprise/Consultant, graphiques radar, plan d'action, export Excel (.xlsx)/PDF, risques 5×5 & Kinney, Scope 1–3 CO2e et serveur MCP local pour ALP Terminal et Antigravity.", "codeRepository": "https://github.com/netizen4-bit2/iso-14001-2026", "license": "https://www.apache.org/licenses/LICENSE-2.0", "funding": [{"@type": "MonetaryGrant", "name": "Open Collective", "url": "https://opencollective.com/alpai"}, {"@type": "MonetaryGrant", "name": "Patreon", "url": "https://www.patreon.com/netizen4_bit"}], "featureList": ["36 ISO 14001:2026 requirements across Clauses 4–10 (12 rev-2026 checkpoints)", "Dual Firm Mode & Consultant Mode with Evidence Confidence KPI", "Interactive Chart.js Radar & Score Distribution charts", "Automated Action Plan with Effort & Cost tracking", "Multi-company localStorage records manager", "Excel (.xlsx), PDF/Print, and MCP-compatible JSON export", "L-Type 5x5 & Kinney Risk Matrix + Quick Scope 1–3 CO2e Estimator", "13-tool local Python stdio MCP server for ALP Terminal & Antigravity"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quelle différence avec les logiciels payants ISO 14001:2026 ?", "acceptedAnswer": {"@type": "Answer", "text": "ems-nexus offre une web app complète (36 exigences clauses 4–10, modes Entreprise/Consultant, radar, Excel .xlsx) plus un serveur MCP local de 13 outils, gratuitement sous licence Apache-2.0."}}, {"@type": "Question", "name": "Quand les certificats ISO 14001:2015 expirent-ils ?", "acceptedAnswer": {"@type": "Answer", "text": "Publiée le 15 avril 2026, la norme prévoit 36 mois de transition jusqu'en avril 2029 (14 avril 2029 selon TÜV SÜD/IHK ; 30 avril 2029 selon QSI). Confirmez avec votre certificateur."}}, {"@type": "Question", "name": "Le serveur MCP fonctionne-t-il avec ALP Terminal et Antigravity ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, via stdio (ems-mcp), avec skills/iso14001-2026-ems/SKILL.md inclus pour la découverte automatique."}}, {"@type": "Question", "name": "Le dépôt contient-il le texte protégé ISO ?", "acceptedAnswer": {"@type": "Answer", "text": "Non : uniquement des synthèses originales. Vérifiez avec la norme officielle achetée."}}, {"@type": "Question", "name": "Les estimations CO₂e valent-elles déclaration MACF/CSRD ?", "acceptedAnswer": {"@type": "Answer", "text": "Non : remplacez les facteurs indicatifs via factor_override avant toute déclaration."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ems-nexus", "item": "https://netizen4-bit2.github.io/iso-14001-2026/"}, {"@type": "ListItem", "position": 2, "name": "Français", "item": "https://netizen4-bit2.github.io/iso-14001-2026/fr/"}]}]}</script>
   <link rel="stylesheet" href="../style.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "ems-nexus — ISO 14001:2026 EMS Transition Toolkit", "applicationCategory": "BusinessApplication", "operatingSystem": "Web Browser, Windows, macOS, Linux", "inLanguage": ["en", "tr", "fr", "de"], "url": "https://netizen4-bit2.github.io/iso-14001-2026/fr/", "codeRepository": "https://github.com/netizen4-bit2/iso-14001-2026", "license": "https://www.apache.org/licenses/LICENSE-2.0", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Boîte à outils open source gratuite (Apache-2.0) pour la transition ISO 14001:2026 (SME) : analyse d'écart pondérée dans le navigateur, calculateur de risques 5×5 et Kinney, estimation Scope 1–3 CO2e et serveur MCP Python local.", "author": {"@type": "Person", "name": "netizen4-bit2", "url": "https://github.com/netizen4-bit2"}, "funding": [{"@type": "MonetaryGrant", "name": "Open Collective", "url": "https://opencollective.com/alpai"}, {"@type": "MonetaryGrant", "name": "Patreon", "url": "https://www.patreon.com/netizen4_bit"}], "featureList": ["Weighted ISO 14001:2026 gap analysis (Clauses 4.1, 4.2, 4.3, 6.1.2, 6.3, 8.1, 9.2)", "ISO 14001:2015 to 2026 transition timeline tracker", "L-Type 5x5 and Kinney (W.T. Fine) environmental risk calculator", "Local Python stdio MCP server (10 tools, mcp 1.x & 2.x compatible)", "JSON, Markdown, and Print/PDF audit evidence pack export"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quand la norme ISO 14001:2026 a-t-elle été publiée et quelle est la date limite ?", "acceptedAnswer": {"@type": "Answer", "text": "ISO 14001:2026 a été publiée le 15 avril 2026 avec une période de transition de 36 mois jusqu'en avril 2029 (14 avril 2029 selon TÜV SÜD/IHK ; 30 avril 2029 selon QSI, qui cite aussi le 31 octobre 2027 pour les certifications initiales). Confirmez la date exacte avec votre certificateur."}}, {"@type": "Question", "name": "Le dépôt contient-il le texte protégé de la norme ISO ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Les intitulés sont des synthèses originales rédigées pour l'analyse d'écart. Vérifiez toujours la conformité sur la version officielle achetée d'ISO 14001:2026."}}, {"@type": "Question", "name": "Les estimations CO2e Scope 1–3 sont-elles valables pour une déclaration MACF, CSRD ou TSRS ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Les facteurs d'émission intégrés (notamment électricité et déchets en décharge) sont des valeurs indicatives. Remplacez-les par des facteurs officiels via factor_override avant toute déclaration."}}, {"@type": "Question", "name": "Comment connecter le serveur MCP local à Antigravity, Claude Desktop ou ALP Terminal ?", "acceptedAnswer": {"@type": "Answer", "text": "Installez avec pip install -e . puis déclarez ems-mcp en transport stdio. Compatible avec les SDK mcp 1.x et 2.x ; SQLite reste en mémoire sauf si EMS_DB est défini."}}, {"@type": "Question", "name": "Cet outil web est-il gratuit et confidentiel ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Sous licence Apache-2.0, gratuit, sans traceur : toutes les réponses restent strictement dans le localStorage de votre navigateur."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ems-nexus", "item": "https://netizen4-bit2.github.io/iso-14001-2026/"}, {"@type": "ListItem", "position": 2, "name": "Français", "item": "https://netizen4-bit2.github.io/iso-14001-2026/fr/"}]}]}</script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js" defer></script>
 </head>
 <body>
-  <header class="topbar">
-    <div class="wrap topbar-inner">
-      <a href="#top" class="brand"><span class="brand-dot"></span>ems-nexus</a>
-      <nav class="nav">
-        <a href="#timeline">Calendrier</a>
-        <a href="#gap">Analyse d&#x27;écart</a>
-        <a href="#risk">Risques</a>
-        <a href="#mcp">Outils MCP</a>
-        <a href="#faq">FAQ</a>
-        <a href="#support">Soutenir</a>
-      </nav>
-      <div class="lang-nav" aria-label="Language switcher">
-        <a class="lang-pill" href="../" hreflang="en">EN</a><a class="lang-pill" href="../tr/" hreflang="tr">TR</a><a class="lang-pill active" href="../fr/" hreflang="fr">FR</a><a class="lang-pill" href="../de/" hreflang="de">DE</a>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a href="#top" class="brand"><span class="brand-dot"></span>ISO 14001 · GAP</a>
+    <nav class="nav">
+      <a href="#guide">Guide</a>
+      <a href="#company">Entreprise</a>
+      <a href="#assessment">Évaluation</a>
+      <a href="#summary">Synthèse</a>
+      <a href="#action-plan">Plan d&#x27;action</a>
+      <a href="#tools-sec">Risques/GES</a>
+      <a href="#mcp-sec">MCP</a>
+    </nav>
+    <div class="mode-switch" role="group">
+      <button class="mbtn" data-mode="firm">Mode Entreprise</button>
+      <button class="mbtn" data-mode="consultant">Mode Consultant</button>
+    </div>
+    <button class="icon-btn" id="btnRecords">📁 Dossiers <span class="badge" id="recCount">1</span></button>
+    <button class="icon-btn" id="btnTheme" title="Theme">🌙</button>
+    <div class="lang-nav"><a class="lang-pill" href="../" hreflang="en">EN</a><a class="lang-pill" href="../tr/" hreflang="tr">TR</a><a class="lang-pill active" href="../fr/" hreflang="fr">FR</a><a class="lang-pill" href="../de/" hreflang="de">DE</a></div>
+    <div class="progress-mini">
+      <span id="progText">0/36</span>
+      <div class="bar"><div id="progBar"></div></div>
+      <span class="pill" id="progStatus">—</span>
+    </div>
+  </div>
+</header>
+
+<section id="top" class="hero">
+  <div class="wrap">
+    <div class="hero-top">
+      <span class="ems-badge">ISO 14001:2026 · APACHE-2.0</span>
+      <span class="active-firm-pill" id="activeFirmBadge">Entreprise sans nom</span>
+    </div>
+    <div class="hero-badges">
+      <a href="https://github.com/netizen4-bit2/iso-14001-2026"><img src="https://img.shields.io/badge/GitHub-iso--14001--2026-181717?style=flat-square&logo=github" alt="GitHub"></a>
+      <a href="https://opencollective.com/alpai"><img src="https://img.shields.io/badge/Open_Collective-Support-3385FF?style=flat-square&logo=open-collective&logoColor=white" alt="Open Collective"></a>
+      <a href="https://www.patreon.com/netizen4_bit"><img src="https://img.shields.io/badge/Patreon-Support-F96854?style=flat-square&logo=patreon&logoColor=white" alt="Patreon"></a>
+      <a href="https://www.linkedin.com/in/nihatkasim"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+    </div>
+    <p class="eyebrow">Système de Management Environnemental (SME) Open Source · Auto-évaluation, Audit &amp; MCP local</p>
+    <h1>ISO 14001:2026<span>Application d&#x27;analyse d&#x27;écart &amp; Serveur MCP local</span></h1>
+    <p class="lead">Évaluez votre organisme sur les clauses 4 à 10 (36 exigences auditables, 12 évolutions clés 2026), générez vos radars de maturité et plans d&#x27;action Excel 100 % dans le navigateur, ou connectez le serveur MCP Python local à ALP Terminal, Antigravity, Claude Desktop ou Cursor.</p>
+    <div class="stats">
+      <div><b id="statReq">36</b><span>exigences</span></div>
+      <div><b>7</b><span>clauses (4–10)</span></div>
+      <div><b>12</b><span>points clés 2026</span></div>
+      <div><b>0–4</b><span>échelle de conformité</span></div>
+    </div>
+    <div class="hero-actions">
+      <a href="#company" class="btn primary">Démarrer l&#x27;évaluation →</a>
+      <a href="#guide" class="btn ghost">Mode d&#x27;emploi</a>
+      <div class="mode-switch">
+        <button class="mbtn" data-mode="firm">🏢 Mode Entreprise</button>
+        <button class="mbtn" data-mode="consultant">📋 Mode Consultant</button>
       </div>
     </div>
-  </header>
+  </div>
+</section>
 
-  <section id="top" class="hero">
-    <div class="wrap">
-      <div class="badges">
-        <a href="https://github.com/netizen4-bit2/iso-14001-2026/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-22c55e?style=flat-square" alt="Apache-2.0 License"></a>
-        <a href="https://opencollective.com/alpai"><img src="https://img.shields.io/badge/Open_Collective-Support-3385FF?style=flat-square&logo=open-collective&logoColor=white" alt="Open Collective"></a>
-        <a href="https://www.patreon.com/netizen4_bit"><img src="https://img.shields.io/badge/Patreon-Support-F96854?style=flat-square&logo=patreon&logoColor=white" alt="Patreon"></a>
-        <a href="https://www.linkedin.com/in/nihatkasim"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-      </div>
-      <h1>Outil de transition ISO 14001:2026 et serveur MCP local</h1>
-      <p class="lead">ems-nexus est une boîte à outils open source (Apache-2.0) dédiée aux Systèmes de Management Environnemental (SME). Elle réunit l&#x27;analyse d&#x27;écart ISO 14001:2026, la sensibilisation réglementaire UE/TR (CSRD, VSME, MACF/CBAM, EÇBS/MoTAT) et les flux IA via un moteur Python unique, un serveur MCP stdio local et une démo web locale.</p>
-      <div class="hero-cta">
-        <a class="btn primary" href="#gap">Lancer l&#x27;analyse</a>
-        <a class="btn outline-light" href="https://github.com/netizen4-bit2/iso-14001-2026">Dépôt GitHub</a>
-        <a class="btn outline-light" href="#support">Soutenir le projet</a>
-      </div>
+<section class="wrap section">
+  <div class="card">
+    <h2 style="font-size:1.3rem">Calendrier de transition ISO 14001:2015 → 2026</h2>
+    <div class="tl-bar"><div id="tlBar"></div></div>
+    <p class="small muted"><strong id="tlPct">—</strong> · 2027-10-31: <strong id="tlCutoff">—</strong> · 2029-04-30: <strong id="tlEnd">—</strong></p>
+    <div class="notice-warn">Vérifié via Crawl4AI : QSI indique le <strong>30 avril 2029</strong> (fin certif. initiales : 31 oct. 2027), tandis que TÜV SÜD et IHK Lippe citent le <strong>14 avril 2029</strong> (36 mois après le 15 avril 2026). Confirmez avec votre organisme certificateur.</div>
+  </div>
+</section>
+
+<section id="guide" class="wrap section">
+  <h2>Avant de commencer</h2>
+  <p class="muted">Notation de 0 à 4, priorités et confidentialité locale dans le navigateur.</p>
+  <div class="scale" id="scaleCards"></div>
+  <div class="grid2">
+    <ul class="prio-list"><li><span class="tag high">ÉLEVÉ</span> Critique pour la transition/certification.</li><li><span class="tag mid">MOYEN</span> Requis ; planifiable en phase 2.</li><li><span class="tag low">FAIBLE</span> Globalement conforme ; amélioration continue.</li></ul>
+    <div class="note" style="margin:0">🔒 Confidentialité 100 % locale : tout reste dans localStorage, sans serveur ni traceur. Exportez le JSON vers ems-mcp (ALP Terminal / Antigravity / Claude Desktop).</div>
+  </div>
+</section>
+
+<section id="company" class="wrap section">
+  <h2>Informations Entreprise et Analyse</h2>
+  <p class="muted">Affichées dans l&#x27;en-tête du rapport et l&#x27;onglet Excel.</p>
+  <div class="card">
+    <div class="note" id="firmGuidance" style="margin:0 0 14px">Choisissez l&#x27;option la plus proche de votre situation. Utilisez &#x27;?&#x27; si vous hésitez (compté comme 0 et signalé).</div>
+    <div class="form-grid" id="formFirma"></div>
+    <div id="analizSection" style="margin-top:16px"><div class="form-grid" id="formAnaliz"></div></div>
+  </div>
+</section>
+
+<section id="assessment" class="wrap section">
+  <h2>Évaluation Clauses 4–10</h2>
+  <p class="muted" id="evalSubtitle"></p>
+  <div class="toolbar">
+    <div class="tabs" id="clauseTabs"></div>
+    <div class="toolbar-right">
+      <label class="switch"><input type="checkbox" id="toggleDetails"> Tout déplier</label>
+      <label class="switch"><input type="checkbox" id="onlyEmpty"> Non répondus seulement</label>
+      <label class="switch"><input type="checkbox" id="only2026"> Évolutions 2026 seulement (12)</label>
     </div>
-  </section>
+  </div>
+  <div id="clausePanel"></div>
+  <div class="pager">
+    <button class="btn" id="prevClause">← Clause précédente</button>
+    <button class="btn primary" id="nextClause">Clause suivante →</button>
+  </div>
+</section>
 
-  <main class="wrap">
-    <section id="timeline" class="card">
-      <h2>Calendrier de transition ISO 14001:2015 → 2026</h2>
-      <div class="grid-3">
-        <div class="kpi"><div class="val">15/04/2026</div><div class="lbl">Publication</div></div>
-        <div class="kpi"><div class="val">31/10/2027</div><div class="lbl">Fin certif. initiales (QSI)</div></div>
-        <div class="kpi"><div class="val">Avril 2029</div><div class="lbl">Expiration des certificats 2015</div></div>
-      </div>
-      <div class="bar warn"><div id="tlBar"></div></div>
-      <p class="small muted">
-        <strong id="tlPct">—</strong> · 2027-10-31: <strong id="tlCutoff">—</strong> · 2029-04-30: <strong id="tlEnd">—</strong>
-      </p>
-      <div class="notice">Note vérifiée via Crawl4AI sur les communications publiques d'organismes certificateurs : QSI indique le <strong>30 avril 2029</strong> (et le 31 octobre 2027 pour les certifications initiales), tandis que TÜV SÜD et IHK Lippe mentionnent le <strong>14 avril 2029</strong> (36 mois après le 15 avril 2026). Vérifiez toujours l'échéance exacte auprès de votre organisme certificateur.</div>
-    </section>
+<section id="summary" class="wrap section">
+  <h2>Synthèse exécutive — Préparation ISO 14001:2026</h2>
+  <p class="muted">Calculée automatiquement. Seuils : ≥85% Prêt · ≥60% Proche · ≥30% À travailler · &lt;30% Critique.</p>
+  <div class="kpis">
+    <div class="kpi"><span>Conformité globale</span><b id="kpiPct">—</b></div>
+    <div class="kpi"><span>Score moyen (0–4)</span><b id="kpiAvg">—</b></div>
+    <div class="kpi"><span>Évalués</span><b id="kpiDone">0 / 36</b></div>
+    <div class="kpi"><span>Statut global</span><b id="kpiStatus">—</b></div>
+    <div class="kpi"><span>Confiance preuves</span><b id="kpiEvidence">—</b><small>Part des scores 3–4 avec preuve</small></div>
+  </div>
+  <div class="grid2">
+    <div class="card"><h3>Conformité % par clause</h3><canvas id="radarChart" height="280"></canvas></div>
+    <div class="card"><h3>Distribution des scores</h3><canvas id="distChart" height="280"></canvas></div>
+  </div>
+  <div class="card"><h3>Résumé par clause</h3><div class="table-wrap"><table class="tbl" id="summaryTable"></table></div></div>
+  <div class="grid2">
+    <div class="card"><h3>3 actions prioritaires</h3><ol class="top3" id="top3"></ol></div>
+    <div class="card"><h3>Interprétation de maturité</h3><div id="interpretation"></div></div>
+  </div>
+</section>
 
-    <section id="gap" class="card">
-      <h2>Analyse d&#x27;écart interactive ISO 14001:2026 (100 % locale)</h2>
-      <p class="muted">Évaluez les principales évolutions directement dans votre navigateur. Vos réponses restent dans <code>localStorage</code> : aucun envoi serveur, aucune télémétrie. Export instantané en JSON, Markdown ou PDF (impression).</p>
-      <div class="grid-3" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr))">
-        <div class="kpi"><div class="val" id="scoreVal">—</div><div class="lbl">Préparation pondérée</div></div>
-        <div class="kpi"><div class="val" id="cntImpl">—</div><div class="lbl">Clauses en place</div></div>
-        <div class="kpi"><div class="val" id="cntPart">—</div><div class="lbl">Partiel</div></div>
-        <div class="kpi"><div class="val" id="cntMiss">—</div><div class="lbl">Manquant</div></div>
-      </div>
-      <div class="bar"><div id="scoreBar"></div></div>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>Clause</th><th>Thème et vérification</th><th>Preuves attendues</th><th>Poids</th><th>Statut</th></tr></thead>
-          <tbody id="gapBody"></tbody>
-        </table>
-      </div>
-      <div class="toolbar noprint">
-        <div class="actions">
-          <button class="btn accent" id="btnExportJson">Exporter JSON</button>
-          <button class="btn" id="btnExportMd">Exporter Markdown</button>
-          <button class="btn" onclick="window.print()">Imprimer / PDF</button>
-          <button class="btn" id="btnReset">Réinitialiser</button>
-        </div>
-      </div>
-    </section>
+<section id="action-plan" class="wrap section">
+  <h2>Plan d&#x27;action — Feuille de route</h2>
+  <p class="muted">Les éléments notés 0–2 ou avec un écart saisi apparaissent automatiquement ici.</p>
+  <div class="kpis small">
+    <div class="kpi"><span>Actions totales</span><b id="apTotal">0</b></div>
+    <div class="kpi"><span>Terminées</span><b id="apDone">0</b></div>
+    <div class="kpi"><span>Avancement</span><b id="apProg">0%</b></div>
+    <div class="kpi"><span>Charge (j/h)</span><b id="apEffort">0</b></div>
+    <div class="kpi"><span>Coût estimé</span><b id="apCost">0</b></div>
+  </div>
+  <div class="card"><div class="table-wrap"><table class="tbl ap" id="apTable"></table></div></div>
+</section>
 
-    <section id="risk" class="card">
-      <h2>Calculateur rapide de risques environnementaux (5×5 et Kinney)</h2>
-      <p class="muted">Utilise exactement les mêmes seuils que <code>core/ems_core/risk.py</code> pour vérifier le caractère significatif des aspects environnementaux.</p>
-      <div class="toolbar" style="justify-content:flex-start;gap:12px">
-        <label>Méthode:
-          <select id="riskMethod"><option value="l5x5">L-Type 5×5</option><option value="kinney">Kinney (W.T. Fine)</option></select>
-        </label>
-        <span id="grp5x5">
-          <label>Probabilité (1–5): <select id="r5L"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select></label>
-          <label>Gravité (1–5): <select id="r5S"><option>1</option><option>2</option><option>3</option><option selected>4</option><option>5</option></select></label>
+<section id="export-sec" class="wrap section">
+  <h2>Enregistrer, exporter et partager</h2>
+  <div class="export-grid">
+    <button class="btn primary" id="btnXlsx">⬇ Télécharger Excel (.xlsx)</button>
+    <button class="btn" id="btnPrint">🖨 Imprimer / PDF</button>
+    <button class="btn" id="btnJson">💾 Sauver JSON (MCP)</button>
+    <label class="btn">📂 Charger JSON<input type="file" id="fileJson" accept=".json" hidden></label>
+    <button class="btn" id="btnMail">✉ Résumé par e-mail</button>
+    <button class="btn danger" id="btnReset">🗑 Réinitialiser</button>
+  </div>
+</section>
+
+<section id="tools-sec" class="wrap section">
+  <h2>Risques environnementaux (5×5 / Kinney) &amp; Estimateur Scope 1–3 CO₂e</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>Matrice de risques L5×5 et Kinney (W.T. Fine)</h3>
+      <div class="calc-row">
+        <label>Method <select id="riskMethod"><option value="l5x5">L-Type 5×5</option><option value="kinney">Kinney (W.T. Fine)</option></select></label>
+        <span id="grp5x5" style="display:flex;gap:10px;flex-wrap:wrap">
+          <label>L (1–5) <select id="r5L"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select></label>
+          <label>S (1–5) <select id="r5S"><option>1</option><option>2</option><option>3</option><option selected>4</option><option>5</option></select></label>
         </span>
-        <span id="grpKinney" class="hidden">
-          <label>Probabilité (P): <select id="rKP"><option>0.1</option><option>0.2</option><option>0.5</option><option>1</option><option selected>3</option><option>6</option><option>10</option></select></label>
-          <label>Exposition (E): <select id="rKE"><option>0.5</option><option>1</option><option>2</option><option>3</option><option selected>6</option><option>10</option></select></label>
-          <label>Conséquence (C): <select id="rKC"><option>1</option><option>3</option><option selected>7</option><option>15</option><option>40</option><option>100</option></select></label>
+        <span id="grpKinney" class="hidden" style="display:flex;gap:10px;flex-wrap:wrap">
+          <label>P <select id="rKP"><option>0.1</option><option>0.2</option><option>0.5</option><option>1</option><option selected>3</option><option>6</option><option>10</option></select></label>
+          <label>E <select id="rKE"><option>0.5</option><option>1</option><option>2</option><option>3</option><option selected>6</option><option>10</option></select></label>
+          <label>C <select id="rKC"><option>1</option><option>3</option><option selected>7</option><option>15</option><option>40</option><option>100</option></select></label>
         </span>
       </div>
-      <div id="riskOut" class="risk-result">—</div>
-    </section>
-
-    <section id="mcp" class="card">
-      <h2>Serveur MCP Python local et architecture web</h2>
-      <p class="muted">Un seul moteur central (<code>core/ems_core</code>) alimente le tableau de bord web Starlette + Jinja2 (<code>ems-web</code>) et le serveur MCP stdio local (<code>ems-mcp</code>), compatible avec <code>mcp</code> 1.x (<code>FastMCP</code>) et 2.x (<code>MCPServer</code>). Par défaut, SQLite fonctionne en <code>:memory:</code> pour préserver votre SSD.</p>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>Outil MCP</th><th>Fonction</th></tr></thead>
-          <tbody>
-            <tr><td><code>check_iso_2026_gap</code></td><td>Score de préparation pondéré et liste priorisée des écarts ISO 14001:2026.</td></tr>
-            <tr><td><code>set_clause_status</code></td><td>Enregistre le statut d&#x27;une clause (implemented | partial | missing) et une note d&#x27;audit.</td></tr>
-            <tr><td><code>get_transition_timeline</code></td><td>Retourne le nombre de jours restants avant le 31 oct. 2027 et le 30 avr. 2029.</td></tr>
-            <tr><td><code>assess_risk</code></td><td>Évalue les aspects environnementaux via la matrice 5×5 ou la méthode Kinney (W.T. Fine).</td></tr>
-            <tr><td><code>calculate_waste_and_emissions</code></td><td>Estime les émissions Scope 1–2–3 CO2e (facteurs personnalisables) et recherche des codes déchets.</td></tr>
-            <tr><td><code>add_waste_record</code></td><td>Enregistre les déchets par code CED/EWL avec indicateur de dangerosité et filière.</td></tr>
-            <tr><td><code>add_capa</code></td><td>Crée une action corrective/préventive (CAPA) liée aux clauses, responsables et échéances.</td></tr>
-            <tr><td><code>generate_audit_evidence_pack</code></td><td>Exporte un dossier de preuves pour l&#x27;audit interne et la revue de direction (Markdown/JSON).</td></tr>
-            <tr><td><code>scan_public_competitors</code></td><td>Scanner de matrice fonctionnelle publique respectant robots.txt (cache mémoire, Google CSE optionnel).</td></tr>
-            <tr><td><code>list_benchmark_targets</code></td><td>Retourne la liste initiale des logiciels de référence en Turquie et dans l&#x27;UE.</td></tr>
-          </tbody>
-        </table>
+      <div id="riskOut" class="calc-out">—</div>
+    </div>
+    <div class="card">
+      <h3>Estimateur rapide Scope 1–3 CO₂e (indicatif)</h3>
+      <div class="calc-row">
+        <label>Gas (m³) <input type="number" id="gGas" value="1000" min="0"></label>
+        <label>Diesel (L) <input type="number" id="gDiesel" value="500" min="0"></label>
+        <label>Elec (kWh) <input type="number" id="gElec" value="5000" min="0"></label>
+        <label>Waste (kg) <input type="number" id="gWaste" value="800" min="0"></label>
       </div>
-    </section>
+      <div id="ghgOut" class="calc-out">—</div>
+      <p class="small muted" style="margin:6px 0 0">Facteurs indicatifs (électricité 0,45 kg/kWh, déchets 0,50 kg/kg). Ne pas utiliser pour une déclaration officielle MACF/CSRD/TSRS.</p>
+    </div>
+  </div>
+</section>
 
-    <section class="card">
-      <h2>Contexte réglementaire UE et Turquie</h2>
-      <div class="grid-2">
-        <div class="kpi"><h3>Union européenne (CSRD / VSME / MACF)</h3><p class="muted small" style="margin:0">Aligne le vocabulaire SME sur ISO 14001:2026 (résilience climatique, biodiversité, cycle de vie) et prépare la structuration des données pour CSRD (ESRS E1/E2/E5), VSME et le mécanisme d&#x27;ajustement carbone aux frontières (MACF/CBAM).</p></div>
-        <div class="kpi"><h3>Turquie (EÇBS / MoTAT / TSRS)</h3><p class="muted small" style="margin:0">Prend en compte la structure des codes déchets harmonisés (CED/EWL) et les concepts de déclaration turcs : EÇBS, MoTAT 2.0, Zéro Déchet (SAY), TSRS et SKDM.</p></div>
-      </div>
-    </section>
-
-    <section class="card">
-      <h2>Installation locale rapide et configuration MCP</h2>
+<section id="mcp-sec" class="wrap section">
+  <div class="card">
+    <h2>Serveur MCP Python local (ALP Terminal, Antigravity, Claude Desktop, Cursor)</h2>
+    <p class="muted">Connectez <code>ems-mcp</code> en stdio à votre agent IA local et analysez directement vos exports <code>.json</code> via <code>score_full_gap_assessment</code>.</p>
 <pre>git clone https://github.com/netizen4-bit2/iso-14001-2026.git
 cd iso-14001-2026
 pip install -e .[dev]
-pytest      # 10 tests
-ems-web     # http://127.0.0.1:8000
-ems-mcp     # stdio MCP server</pre>
-      <p class="small muted">README: <a href="https://github.com/netizen4-bit2/iso-14001-2026/blob/main/README.fr.md">README.fr.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../llms-full.txt">llms-full.txt</a> · <a href="../sitemap.xml">sitemap.xml</a></p>
-    </section>
+ems-mcp    # stdio MCP server (ALP Terminal / Antigravity / Claude Desktop / Cursor)
+ems-web    # local Starlette dashboard at http://127.0.0.1:8000</pre>
+    <p class="small muted">README: <a href="https://github.com/netizen4-bit2/iso-14001-2026/blob/main/README.fr.md">README.fr.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../llms-full.txt">llms-full.txt</a> · <a href="https://github.com/netizen4-bit2/alpai">ALP Terminal (alpai)</a></p>
+  </div>
+</section>
 
-    <section id="faq" class="card faq">
-      <h2>Questions fréquentes (FAQ)</h2>
-        <details><summary>Quand la norme ISO 14001:2026 a-t-elle été publiée et quelle est la date limite ?</summary><p>ISO 14001:2026 a été publiée le 15 avril 2026 avec une période de transition de 36 mois jusqu&#x27;en avril 2029 (14 avril 2029 selon TÜV SÜD/IHK ; 30 avril 2029 selon QSI, qui cite aussi le 31 octobre 2027 pour les certifications initiales). Confirmez la date exacte avec votre certificateur.</p></details>
-        <details><summary>Le dépôt contient-il le texte protégé de la norme ISO ?</summary><p>Non. Les intitulés sont des synthèses originales rédigées pour l&#x27;analyse d&#x27;écart. Vérifiez toujours la conformité sur la version officielle achetée d&#x27;ISO 14001:2026.</p></details>
-        <details><summary>Les estimations CO2e Scope 1–3 sont-elles valables pour une déclaration MACF, CSRD ou TSRS ?</summary><p>Non. Les facteurs d&#x27;émission intégrés (notamment électricité et déchets en décharge) sont des valeurs indicatives. Remplacez-les par des facteurs officiels via factor_override avant toute déclaration.</p></details>
-        <details><summary>Comment connecter le serveur MCP local à Antigravity, Claude Desktop ou ALP Terminal ?</summary><p>Installez avec pip install -e . puis déclarez ems-mcp en transport stdio. Compatible avec les SDK mcp 1.x et 2.x ; SQLite reste en mémoire sauf si EMS_DB est défini.</p></details>
-        <details><summary>Cet outil web est-il gratuit et confidentiel ?</summary><p>Oui. Sous licence Apache-2.0, gratuit, sans traceur : toutes les réponses restent strictement dans le localStorage de votre navigateur.</p></details>
-    </section>
-
-    <section class="card">
-      <h2>Outils open source associés</h2>
-      <ul style="margin:0;padding-left:20px">
-          <li><a href="https://github.com/netizen4-bit2/alpai" rel="noopener"><strong>ALP Terminal</strong></a> — Application bureautique open source d&#x27;agents IA locaux et client FastMCP (Ollama / BYOK).</li>
-          <li><a href="https://github.com/netizen4-bit2/iso56001-gap" rel="noopener"><strong>ISO 56001:2024 GAP Tool</strong></a> — Analyse d&#x27;écart du système de management de l&#x27;innovation (94 exigences) dans le navigateur.</li>
-          <li><a href="https://github.com/netizen4-bit2/leaddirect-mcp" rel="noopener"><strong>LeadDirect-MCP</strong></a> — Serveur MCP local pour la prospection B2B et l&#x27;enrichissement OSINT.</li>
-          <li><a href="https://github.com/netizen4-bit2/scholardirect-mcp" rel="noopener"><strong>ScholarDirect-MCP</strong></a> — Serveur MCP local pour la recherche académique vérifiée et les citations APA 7.</li>
-          <li><a href="https://github.com/netizen4-bit2/jobsdirect-mcp" rel="noopener"><strong>JobsDirect-MCP</strong></a> — Serveur MCP local pour la recherche d&#x27;emploi ATS et l&#x27;adaptation de CV.</li>
-      </ul>
-    </section>
-
-    <section id="support" class="card sponsor-card">
-      <h2>Soutenir le développement open source</h2>
-      <p>ems-nexus est gratuit, open source (Apache-2.0) et maintenu de façon indépendante sans paywall ni suivi. S&#x27;il facilite votre transition ISO 14001:2026 ou vos audits, vous pouvez soutenir son évolution (import officiel des listes de déchets, export VSME/Inline XBRL et facteurs d&#x27;émission actualisés) :</p>
-      <div class="actions">
-        <a class="btn oc" href="https://opencollective.com/alpai" rel="noopener">Soutenir sur Open Collective</a>
-        <a class="btn patreon" href="https://www.patreon.com/netizen4_bit" rel="noopener">Soutenir sur Patreon</a>
-        <a class="btn" href="https://www.linkedin.com/in/nihatkasim" rel="noopener">Profil LinkedIn</a>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap">
-      <div class="links">
-        <a href="https://github.com/netizen4-bit2/iso-14001-2026">GitHub</a>
-        <a href="https://github.com/netizen4-bit2/iso-14001-2026/blob/main/LICENSE">Apache-2.0 License</a>
-        <a href="https://opencollective.com/alpai">Open Collective</a>
-        <a href="https://www.patreon.com/netizen4_bit">Patreon</a>
-        <a href="https://www.linkedin.com/in/nihatkasim">LinkedIn</a>
-        <a href="../llms.txt">llms.txt</a>
-        <a href="../sitemap.xml">sitemap.xml</a>
-      </div>
-      <p style="margin:0">Aucun texte protégé de la norme ISO n&#x27;est inclus ; vérifiez avec la norme officielle. Les facteurs d&#x27;émission et codes déchets sont des exemples indicatifs.</p>
+<section id="competitors-sec" class="wrap section">
+  <div class="card">
+    <h2>Benchmark GitHub et marché (vérifié avec Crawl4AI)</h2>
+    <p class="muted">16/18 dépôts GitHub, logiciels SaaS, cabinets et certificateurs analysés via Crawl4AI (pages publiques uniquement).</p>
+    <div class="table-wrap">
+      <table class="tbl">
+        <thead><tr><th>Platform / Repo</th><th>Category</th><th>Region</th><th>Observed Public Focus</th></tr></thead>
+        <tbody>
+<tr><td><a href="https://github.com/elevate-qcs/iso-14001-2026-requirements" rel="noopener"><b>elevate-qcs/iso-14001-2026-requirements</b></a></td><td>GitHub Open-Source Schema</td><td>Global (EN)</td><td>Machine-readable ISO 14001:2026 requirements (CSV + JSON: who, when, evidence to keep).</td></tr>
+<tr><td><a href="https://github.com/Rmilburn1980/ehs-dashboard" rel="noopener"><b>Rmilburn1980/ehs-dashboard</b></a></td><td>GitHub Open-Source App</td><td>Global (EN)</td><td>EHS readiness dashboard with ISO 14001:2026 self-assessment and POPMAR view.</td></tr>
+<tr><td><a href="https://github.com/FilipposChemEng/ISO-Navigator-platform" rel="noopener"><b>FilipposChemEng/ISO-Navigator-platform</b></a></td><td>GitHub Open-Source App</td><td>Global (EN)</td><td>AI-powered compliance journey compass for ISO 9001/14001/45001 from gap analysis to certification.</td></tr>
+<tr><td><a href="https://github.com/edpauce/iso-agents" rel="noopener"><b>edpauce/iso-agents</b></a></td><td>GitHub MCP Server</td><td>Global (EN)</td><td>MCP server drafting Annex SL ISO documents clause by clause (.docx fidelity; Clause 4 focus).</td></tr>
+<tr><td><a href="https://github.com/SafetyMP/Autonomous-EHS-Management" rel="noopener"><b>SafetyMP/Autonomous-EHS-Management</b></a></td><td>GitHub Self-Hosted EHS</td><td>Global (EN)</td><td>Incident follow-up, corrective actions (CAPA), audits across shifts, Apache-2.0 style self-hosted EHS.</td></tr>
+<tr><td><a href="https://www.cevreapp.com/" rel="noopener"><b>CevreApp</b></a></td><td>Commercial SaaS</td><td>Türkiye (TR)</td><td>Facility, document, visit, waste, task management, UÇBS transfer, EKT/AFR/İTR reporting for environmental consultancies.</td></tr>
+<tr><td><a href="https://orangeleaves.com.tr/" rel="noopener"><b>Orange Leaves Academy</b></a></td><td>Consulting &amp; Training</td><td>Türkiye (TR)</td><td>Management systems consulting, ISO 14001 gap analysis services, and lean training in Türkiye.</td></tr>
+<tr><td><a href="https://www.tdc-securite.fr/" rel="noopener"><b>TDC Sécurité</b></a></td><td>Commercial HSE Software</td><td>France (FR)</td><td>French HSE software covering risk assessment (EvRP, Document Unique), chemical risk, and environmental analysis.</td></tr>
+<tr><td><a href="https://www.bluekango.com/fr/" rel="noopener"><b>BlueKanGo</b></a></td><td>Commercial QHSE/RSE SaaS</td><td>France / EU (FR)</td><td>Unified QHSE, ESG/RSE reporting, compliance, and risk management SaaS platform.</td></tr>
+<tr><td><a href="https://www.quentic.de/" rel="noopener"><b>Quentic</b></a></td><td>Commercial EHS/Sustainability SaaS</td><td>Germany / EU (DE)</td><td>AI-assisted HSE &amp; sustainability software for compliance, tasks, stakeholders, and enterprise reporting.</td></tr>
+<tr><td><a href="https://www.dqsglobal.com/de-de/zertifizieren/iso-14001-zertifizierung" rel="noopener"><b>DQS Global</b></a></td><td>Certification Body</td><td>Germany / Global (DE)</td><td>Accredited ISO 14001 certification audits, transition guidance, and auditor services.</td></tr>
+<tr><td><a href="https://www.lrqa.com/en/iso-14001/" rel="noopener"><b>LRQA</b></a></td><td>Certification &amp; Training Body</td><td>Global (EN)</td><td>ISO 14001:2026 certification, training, and transition guidance.</td></tr>
+<tr><td><a href="https://glocalinsight.com/" rel="noopener"><b>Glocal Insight</b></a></td><td>ISO Consulting &amp; Free Templates</td><td>US / Global (EN)</td><td>Senior ISO consulting plus free downloadable internal audit toolkits and ISO 14001:2026 Excel workbooks (highlights 6.1.4 &amp; 6.3).</td></tr>
+<tr><td><a href="https://www.manglai.io/" rel="noopener"><b>Manglai</b></a></td><td>Commercial Sustainability SaaS</td><td>EU / Spain (ES/EN)</td><td>AI-assisted sustainability platform (carbon footprint, environmental impact modules).</td></tr>
+        </tbody>
+      </table>
     </div>
-  </footer>
+  </div>
+</section>
 
-  <script>window.EMS_DATA = {"lang": "fr", "ui": {"days": "jours restants", "passed": "Dépassé", "sigYes": "Significatif", "sigNo": "Non significatif", "mdTitle": "Rapport d'analyse d'écart ISO 14001:2026 (ems-nexus)", "disclaimer": "Synthèses originales uniquement ; vérifiez avec le texte officiel ISO 14001:2026.", "changeLabels": {"new": "Nouvelle clause", "extended": "Élargie", "strengthened": "Renforcée", "clarified": "Clarifiée"}, "verLabels": {"verified": "vérifiée (source secondaire)", "partially_verified": "à vérifier dans la norme"}, "statusLabels": {"missing": "Manquant", "partial": "Partiel", "implemented": "En place"}, "risk5Labels": ["Faible", "Moyen", "Élevé", "Critique"], "riskKLabels": ["Acceptable", "Risque possible", "Risque important", "Risque élevé", "Risque très élevé"]}, "changeLabels": {"new": "Nouvelle clause", "extended": "Élargie", "strengthened": "Renforcée", "clarified": "Clarifiée"}, "verLabels": {"verified": "vérifiée (source secondaire)", "partially_verified": "à vérifier dans la norme"}, "statusLabels": {"missing": "Manquant", "partial": "Partiel", "implemented": "En place"}, "risk5Labels": ["Faible", "Moyen", "Élevé", "Critique"], "riskKLabels": ["Acceptable", "Risque possible", "Risque important", "Risque élevé", "Risque très élevé"], "clauses": [{"clause": "4.1", "change": "extended", "weight": 3, "verification": "verified", "topic": "Évaluer la pertinence du changement climatique ainsi que la biodiversité, la pollution et la disponibilité des ressources naturelles.", "evidence": "Analyse de contexte et justification documentée si jugé non pertinent."}, {"clause": "4.2", "change": "extended", "weight": 2, "verification": "verified", "topic": "Identifier les besoins et attentes climatiques et environnementaux des parties intéressées.", "evidence": "Matrice des parties intéressées avec volet climat/environnement."}, {"clause": "4.3", "change": "extended", "weight": 2, "verification": "partially_verified", "topic": "Définir le domaine d'application du SME selon une perspective de cycle de vie sans exclusions injustifiées.", "evidence": "Déclaration de périmètre et cartographie du cycle de vie."}, {"clause": "6.1.2", "change": "strengthened", "weight": 3, "verification": "verified", "topic": "Perspective de cycle de vie renforcée pour les aspects environnementaux (approvisionnement à fin de vie).", "evidence": "Registre des aspects/impacts couvrant la chaîne de valeur."}, {"clause": "6.3", "change": "new", "weight": 3, "verification": "verified", "topic": "Planification et maîtrise structurées des changements affectant le SME.", "evidence": "Procédure de gestion des changements et enregistrements associés."}, {"clause": "8.1", "change": "extended", "weight": 2, "verification": "verified", "topic": "Maîtrise opérationnelle élargie aux processus, produits et services fournis par des prestataires externes.", "evidence": "Évaluation environnementale des fournisseurs et clauses contractuelles."}, {"clause": "9.2", "change": "clarified", "weight": 1, "verification": "partially_verified", "topic": "Définition explicite des objectifs, du périmètre, des critères et du programme documenté d'audit interne.", "evidence": "Programme et plans d'audit interne détaillant objectifs/périmètre/critères."}]};</script>
-  <script src="../app.js"></script>
+<section id="faq-sec" class="wrap section">
+  <div class="card faq">
+    <h2>Questions fréquentes (FAQ)</h2>
+<details><summary>Quelle différence avec les logiciels payants ISO 14001:2026 ?</summary><p>ems-nexus offre une web app complète (36 exigences clauses 4–10, modes Entreprise/Consultant, radar, Excel .xlsx) plus un serveur MCP local de 13 outils, gratuitement sous licence Apache-2.0.</p></details>
+<details><summary>Quand les certificats ISO 14001:2015 expirent-ils ?</summary><p>Publiée le 15 avril 2026, la norme prévoit 36 mois de transition jusqu&#x27;en avril 2029 (14 avril 2029 selon TÜV SÜD/IHK ; 30 avril 2029 selon QSI). Confirmez avec votre certificateur.</p></details>
+<details><summary>Le serveur MCP fonctionne-t-il avec ALP Terminal et Antigravity ?</summary><p>Oui, via stdio (ems-mcp), avec skills/iso14001-2026-ems/SKILL.md inclus pour la découverte automatique.</p></details>
+<details><summary>Le dépôt contient-il le texte protégé ISO ?</summary><p>Non : uniquement des synthèses originales. Vérifiez avec la norme officielle achetée.</p></details>
+<details><summary>Les estimations CO₂e valent-elles déclaration MACF/CSRD ?</summary><p>Non : remplacez les facteurs indicatifs via factor_override avant toute déclaration.</p></details>
+  </div>
+</section>
+
+<section id="support-sec" class="wrap section">
+  <div class="card sponsor-card">
+    <h2>Soutenir le développement open source</h2>
+    <p>ems-nexus est gratuit, open source (Apache-2.0) et indépendant. Soutenez le projet via Open Collective ou Patreon :</p>
+    <div class="actions-row">
+      <a class="btn oc" href="https://opencollective.com/alpai" rel="noopener">Open Collective</a>
+      <a class="btn patreon" href="https://www.patreon.com/netizen4_bit" rel="noopener">Patreon</a>
+      <a class="btn" href="https://www.linkedin.com/in/nihatkasim" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="links">
+      <a href="https://github.com/netizen4-bit2/iso-14001-2026">GitHub</a>
+      <a href="https://github.com/netizen4-bit2/iso-14001-2026/blob/main/LICENSE">Apache-2.0</a>
+      <a href="https://github.com/netizen4-bit2/alpai">ALP Terminal</a>
+      <a href="https://github.com/netizen4-bit2/iso56001-gap">ISO 56001 GAP</a>
+      <a href="https://opencollective.com/alpai">Open Collective</a>
+      <a href="https://www.patreon.com/netizen4_bit">Patreon</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../sitemap.xml">sitemap.xml</a>
+    </div>
+    <p style="margin:0">Aucun texte protégé ISO inclus ; vérifiez avec la norme officielle. Facteurs d&#x27;émission indicatifs.</p>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="recordsModal" hidden>
+  <div class="modal">
+    <div class="modal-head">
+      <div><h3>Dossiers enregistrés</h3><p class="small muted">Stockés uniquement dans le localStorage du navigateur.</p></div>
+      <button class="btn" id="closeRecords">Fermer</button>
+    </div>
+    <div class="modal-actions">
+      <button class="btn primary" id="newFirmRec">+ Nouveau dossier Entreprise</button>
+      <button class="btn" id="newConsRec">+ Nouveau dossier Consultant</button>
+    </div>
+    <div class="rec-list" id="recordsList"></div>
+  </div>
+</div>
+
+<script>window.EMS_UI = {"locale": "fr-FR", "firmMode": "Mode Entreprise", "consMode": "Mode Consultant", "records": "Dossiers", "unnamed": "Entreprise sans nom", "active": "Actif", "openBtn": "Ouvrir", "dupBtn": "Dupliquer", "delBtn": "Supprimer", "choose": "Choisir...", "days": "jours restants", "passed": "Dépassé", "badge": "ISO 14001:2026 · APACHE-2.0", "heroEyebrow": "Système de Management Environnemental (SME) Open Source · Auto-évaluation, Audit & MCP local", "heroH1": "ISO 14001:2026", "heroSub": "Application d'analyse d'écart & Serveur MCP local", "heroLead": "Évaluez votre organisme sur les clauses 4 à 10 (36 exigences auditables, 12 évolutions clés 2026), générez vos radars de maturité et plans d'action Excel 100 % dans le navigateur, ou connectez le serveur MCP Python local à ALP Terminal, Antigravity, Claude Desktop ou Cursor.", "statLabels": ["exigences", "clauses (4–10)", "points clés 2026", "échelle de conformité"], "ctaStart": "Démarrer l'évaluation →", "ctaGuide": "Mode d'emploi", "tlH2": "Calendrier de transition ISO 14001:2015 → 2026", "guideH2": "Avant de commencer", "guideSub": "Notation de 0 à 4, priorités et confidentialité locale dans le navigateur.", "scale": [{"v": 0, "name": "ABSENT", "short": "Absent", "text": "Aucune pratique ni documentation existante.", "firmShort": "Non", "firmText": "Non mis en place."}, {"v": 1, "name": "INITIAL", "short": "Initial", "text": "Initiatives isolées sans processus systématique.", "firmShort": "Initial", "firmText": "Quelques essais non structurés."}, {"v": 2, "name": "PARTIEL", "short": "Partiel", "text": "Pratiques existantes mais incomplètes ou non documentées.", "firmShort": "Partiel", "firmText": "En partie fait, incomplet ou non écrit."}, {"v": 3, "name": "MAJORITAIRE", "short": "Majoritaire", "text": "Approche systématique ; ajustements mineurs requis.", "firmShort": "Majoritaire", "firmText": "Appliqué régulièrement et presque tout écrit."}, {"v": 4, "name": "CONFORME", "short": "Conforme", "text": "Mature, documenté, auditable et prêt pour la certification.", "firmShort": "Complet", "firmText": "Totalement appliqué, écrit et prouvable."}], "priorities": ["ÉLEVÉ", "MOYEN", "FAIBLE"], "privacyNote": "🔒 Confidentialité 100 % locale : tout reste dans localStorage, sans serveur ni traceur. Exportez le JSON vers ems-mcp (ALP Terminal / Antigravity / Claude Desktop).", "companyH2": "Informations Entreprise et Analyse", "companySub": "Affichées dans l'en-tête du rapport et l'onglet Excel.", "firmGuidance": "Choisissez l'option la plus proche de votre situation. Utilisez '?' si vous hésitez (compté comme 0 et signalé).", "fieldsFirma": [["firma", "Entreprise"], ["sektor", "Secteur"], ["calisan", "Effectif", "select", ["1–9 (Micro)", "10–49 (Petite)", "50–249 (PME)", "250–999", "1 000+"]], ["iletisim", "Contact"], ["eposta", "E-mail", "email"], ["hedefTarih", "Date cible certification", "date"], ["sistemler", "Systèmes existants", "text", "ex. ISO 9001, ISO 45001, EMAS"]], "fieldsAnaliz": [["danisman", "Auditeur / Consultant"], ["analizTarihi", "Date d'analyse", "date"], ["revizyon", "Révision", "text", "v1.0"], ["yontem", "Méthode", "text", "Revue documentaire, entretiens, observations", "wide"]], "defaultMethod": "Revue documentaire, entretiens, observations", "evalH2": "Évaluation Clauses 4–10", "firmEvalSub": "Mode Entreprise : questions simplifiées et exemples. Utilisez '?' en cas de doute.", "consEvalSub": "Mode Consultant : exigences d'audit, preuves, écarts, priorités et échéances.", "tglDetails": "Tout déplier", "onlyEmpty": "Non répondus seulement", "only2026": "Évolutions 2026 seulement (12)", "clauseShort": "Clause", "assessedLbl": "Évalués", "avgLbl": "Moy.", "noneMatch": "Aucune exigence pour ce filtre.", "hintLbl": "Indice / Exemple", "auditLbl": "Questions d'audit", "hideNote": "▲ Masquer note", "addNote": "▼ Ajouter note (optionnel)", "hideDetails": "▲ Masquer détails", "showDetails": "▼ Preuves, écart et action", "noteLbl": "Note / Document", "notePh": "Brève note ou référence...", "evLbl": "État actuel / Preuve", "evPh": "Document, enregistrement ou entretien justificatif...", "gapLbl": "Écart identifié", "gapPh": "Différence entre l'exigence et l'existant", "priLbl": "Priorité", "ownLbl": "Responsable", "actLbl": "Action recommandée", "dueLbl": "Échéance", "evWarn": "Preuve recommandée pour un score 3–4", "clearScore": "Effacer", "unsure": "Incertain", "prevClause": "← Clause précédente", "nextClause": "Clause suivante →", "goSummary": "Aller à la synthèse →", "summaryH2": "Synthèse exécutive — Préparation ISO 14001:2026", "summarySub": "Calculée automatiquement. Seuils : ≥85% Prêt · ≥60% Proche · ≥30% À travailler · <30% Critique.", "kpis": ["Conformité globale", "Score moyen (0–4)", "Évalués", "Statut global", "Confiance preuves"], "evConfHint": "Part des scores 3–4 avec preuve", "status": {"ready": "Prêt", "close": "Proche", "work": "À travailler", "critical": "Critique"}, "radarH3": "Conformité % par clause", "distH3": "Distribution des scores", "sumTblH3": "Résumé par clause", "sumHead": ["Clause", "Total", "Évalués", "Moy. (0–4)", "Score %", "", "Statut"], "totalRow": "TOTAL GÉNÉRAL", "chartCur": "Actuel %", "chartTarget": "Seuil prêt (85%)", "chartCount": "Exigences", "top3H3": "3 actions prioritaires", "top3Empty": "Aucun élément noté 0–2 pour l'instant.", "interpH3": "Interprétation de maturité", "interpNone": "Notez les exigences pour afficher votre synthèse.", "interp": {"st-hazir": "Votre SME semble prêt pour la transition/certification.", "st-yakin": "Base solide. Clôturez les écarts restants de façon planifiée.", "st-calisma": "Pratiques partielles. Structurez la documentation et les preuves.", "st-kritik": "Écarts majeurs. Priorisez les clauses 4, 6.1, 6.3 et 8.1."}, "unscoredLeft": "exigences non évaluées (résultat préliminaire).", "allScored": "Les 36 exigences sont évaluées.", "apH2": "Plan d'action — Feuille de route", "apSub": "Les éléments notés 0–2 ou avec un écart saisi apparaissent automatiquement ici.", "apKpis": ["Actions totales", "Terminées", "Avancement", "Charge (j/h)", "Coût estimé"], "apHead": ["N°", "Clause", "Score", "Priorité", "Écart", "Action recommandée", "Type", "Pilote", "Échéance", "%", "Statut", "Charge", "Coût"], "apEmpty": "Aucune action pour l'instant.", "actionTypes": ["Documentation", "Processus", "Formation", "Outil/Système", "Audit fournisseur", "Audit interne", "Autre"], "actionStatus": ["Ouvert", "En cours", "Terminé", "Annulé"], "exportH2": "Enregistrer, exporter et partager", "btnXlsx": "⬇ Télécharger Excel (.xlsx)", "btnPrint": "🖨 Imprimer / PDF", "btnJson": "💾 Sauver JSON (MCP)", "btnLoad": "📂 Charger JSON", "btnMail": "✉ Résumé par e-mail", "btnReset": "🗑 Réinitialiser", "xlsxMissing": "Impossible de charger SheetJS. Vérifiez votre connexion.", "badJson": "Fichier invalide. Sélectionnez un .json exporté par cet outil.", "delConfirm": "Supprimer définitivement ce dossier ?", "resetConfirm": "Effacer toutes les réponses de ce dossier ?", "toolsH2": "Risques environnementaux (5×5 / Kinney) & Estimateur Scope 1–3 CO₂e", "riskH3": "Matrice de risques L5×5 et Kinney (W.T. Fine)", "ghgH3": "Estimateur rapide Scope 1–3 CO₂e (indicatif)", "ghgWarn": "Facteurs indicatifs (électricité 0,45 kg/kWh, déchets 0,50 kg/kg). Ne pas utiliser pour une déclaration officielle MACF/CSRD/TSRS.", "risk5": ["Faible", "Moyen", "Élevé", "Critique"], "riskK": ["Acceptable", "Risque possible", "Risque important", "Risque élevé", "Risque très élevé"], "sigYes": "Significatif", "sigNo": "Non significatif", "mcpH2": "Serveur MCP Python local (ALP Terminal, Antigravity, Claude Desktop, Cursor)", "spH2": "Soutenir le développement open source", "spP": "ems-nexus est gratuit, open source (Apache-2.0) et indépendant. Soutenez le projet via Open Collective ou Patreon :", "modalTitle": "Dossiers enregistrés", "modalSub": "Stockés uniquement dans le localStorage du navigateur.", "newFirm": "+ Nouveau dossier Entreprise", "newCons": "+ Nouveau dossier Consultant", "close": "Fermer", "summaryTitle": "Préparation ISO 14001:2026", "apTitle": "Plan d'action ISO 14001:2026", "disclaimer": "Aucun texte protégé ISO inclus ; vérifiez avec la norme officielle. Facteurs d'émission indicatifs.", "lang": "fr"};</script>
+<script src="../data/clauses-fr.js"></script>
+<script src="../app.js"></script>
 </body>
 </html>

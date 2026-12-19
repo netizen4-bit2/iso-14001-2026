@@ -1,0 +1,1554 @@
+{
+  "standard": "ISO 14001:2026",
+  "note": "Original paraphrased Clauses 4–10 assessment requirements (no copyrighted ISO standard text). Verify against an officially purchased standard copy.",
+  "clauses": [
+    {
+      "id": "4",
+      "title": {
+        "en": "Clause 4 — Context of the Organization",
+        "tr": "Madde 4 — Kuruluşun Bağlamı",
+        "fr": "Clause 4 — Contexte de l'organisme",
+        "de": "Kapitel 4 — Kontext der Organisation"
+      },
+      "sections": [
+        {
+          "id": "4.1",
+          "title": {
+            "en": "4.1 Understanding the organization and its context",
+            "tr": "4.1 Kuruluşu ve bağlamını anlama",
+            "fr": "4.1 Compréhension de l'organisme et de son contexte",
+            "de": "4.1 Verstehen der Organisation und ihres Kontextes"
+          },
+          "items": [
+            {
+              "code": "4.1.1",
+              "rev2026": false,
+              "verification": "core",
+              "tags": [
+                "PESTLE",
+                "SWOT"
+              ],
+              "en": {
+                "req": "Internal and external issues affecting EMS intended outcomes are identified.",
+                "q": "Is a documented PESTLE/SWOT or context register maintained covering market, legal, technical, and organizational issues?",
+                "firmQ": "Do you regularly list internal and external factors that affect your company's environmental goals?",
+                "hint": "e.g., annual strategic context memo or SWOT table."
+              },
+              "tr": {
+                "req": "ÇYS'nin amaçlanan sonuçlarını etkileyen iç ve dış konular belirlenmiştir.",
+                "q": "Pazar, yasal, teknik ve kurumsal konuları kapsayan dokümante bir PESTLE/SWOT veya bağlam kaydı var mı?",
+                "firmQ": "Şirketinizin çevre hedeflerini etkileyen iç ve dış etkenleri düzenli olarak yazıya döküyor musunuz?",
+                "hint": "Örn. yıllık stratejik bağlam notu veya SWOT tablosu."
+              },
+              "fr": {
+                "req": "Les enjeux internes et externes affectant les résultats attendus du SME sont identifiés.",
+                "q": "Un registre PESTEL/SWOT documenté couvrant les enjeux juridiques, techniques et organisationnels est-il tenu à jour ?",
+                "firmQ": "Listez-vous régulièrement les facteurs internes et externes influençant vos objectifs environnementaux ?",
+                "hint": "Ex. note de contexte stratégique ou matrice SWOT."
+              },
+              "de": {
+                "req": "Interne und externe Themen mit Einfluss auf das UMS sind bestimmt.",
+                "q": "Liegt ein dokumentiertes PESTLE/SWOT- oder Kontextregister zu rechtlichen, technischen und organisatorischen Themen vor?",
+                "firmQ": "Erfassen Sie regelmäßig interne und externe Einflüsse auf Ihre Umweltziele?",
+                "hint": "z. B. jährliche Kontextanalyse oder SWOT-Tabelle."
+              }
+            },
+            {
+              "code": "4.1.2",
+              "rev2026": true,
+              "verification": "verified",
+              "tags": [
+                "2026",
+                "Climate"
+              ],
+              "en": {
+                "req": "Climate change relevance is explicitly evaluated with documented justification.",
+                "q": "Have you assessed whether climate change (physical and transition risks) is relevant to your EMS, with defensible evidence if excluded?",
+                "firmQ": "Have you checked and written down whether climate change affects your operations, energy costs, or supply chain?",
+                "hint": "e.g., climate risk screening memo (floods, heat, carbon pricing, TSRS/CSRD)."
+              },
+              "tr": {
+                "req": "İklim değişikliğinin ilgili husus olup olmadığı gerekçeli biçimde değerlendirilmiştir.",
+                "q": "Fiziksel ve geçiş iklim risklerinin ÇYS açısından ilgisi değerlendirilip, ilgisiz denildiyse savunulabilir kanıtla kaydedildi mi?",
+                "firmQ": "İklim değişikliğinin tesisinizi, enerji maliyetlerinizi veya tedarik zincirinizi etkileyip etkilemediğini inceleyip yazdınız mı?",
+                "hint": "Örn. sel/sıcaklık, karbon fiyatı, TSRS/SKDM iklim riski değerlendirmesi."
+              },
+              "fr": {
+                "req": "La pertinence du changement climatique est explicitement évaluée et justifiée.",
+                "q": "Les risques climatiques physiques et de transition ont-ils été analysés avec justification documentée en cas d'exclusion ?",
+                "firmQ": "Avez-vous vérifié par écrit si le changement climatique impacte vos sites, vos coûts énergétiques ou vos fournisseurs ?",
+                "hint": "Ex. note d'analyse climatique (inondations, chaleur, taxe carbone)."
+              },
+              "de": {
+                "req": "Die Relevanz des Klimawandels wird explizit bewertet und dokumentiert.",
+                "q": "Wurden physische und transitorische Klimarisiken bewertet und bei Nichtrelevanz nachvollziehbar begründet?",
+                "firmQ": "Haben Sie schriftlich geprüft, ob der Klimawandel Ihren Betrieb, Energiepreise oder Lieferketten betrifft?",
+                "hint": "z. B. Klimarisiko-Screening (Extremwetter, CO₂-Preise, CSRD)."
+              }
+            },
+            {
+              "code": "4.1.3",
+              "rev2026": true,
+              "verification": "verified",
+              "tags": [
+                "2026",
+                "Biodiversity"
+              ],
+              "en": {
+                "req": "Broader environmental conditions (biodiversity, pollution, natural resources) are reviewed.",
+                "q": "Does your context analysis address local biodiversity, ecosystem health, pollution levels, and natural resource scarcity alongside climate?",
+                "firmQ": "Do you consider water availability, local ecosystems, and air/soil pollution risks around your facilities?",
+                "hint": "e.g., local water stress map, land-use or emissions context note."
+              },
+              "tr": {
+                "req": "Biyoçeşitlilik, kirlilik ve doğal kaynak durumu gibi geniş çevresel koşullar incelenmiştir.",
+                "q": "Bağlam analiziniz iklim dışında biyoçeşitlilik, ekosistem sağlığı, kirlilik seviyeleri ve kaynak kıtlığını kapsıyor mu?",
+                "firmQ": "Tesisleriniz çevresindeki su bulunabilirliği, doğal yaşam ve hava/toprak kirliliği koşullarını dikkate alıyor musunuz?",
+                "hint": "Örn. su stresi değerlendirmesi veya yerel çevre durumu notu."
+              },
+              "fr": {
+                "req": "Les autres conditions environnementales (biodiversité, pollution, ressources) sont analysées.",
+                "q": "Le contexte intègre-t-il biodiversité, santé des écosystèmes, niveaux de pollution et raréfaction des ressources ?",
+                "firmQ": "Prenez-vous en compte l'accès à l'eau, la biodiversité locale et la pollution autour de vos sites ?",
+                "hint": "Ex. évaluation du stress hydrique ou note écologique locale."
+              },
+              "de": {
+                "req": "Weitere Umweltbedingungen (Biodiversität, Verschmutzung, Ressourcen) werden geprüft.",
+                "q": "Berücksichtigt die Kontextanalyse neben dem Klima auch Biodiversität, Ökosysteme, Verschmutzung und Ressourcenverfügbarkeit?",
+                "firmQ": "Beziehen Sie Wasserverfügbarkeit, lokale Artenvielfalt und Verschmutzungsrisiken an Ihren Standorten ein?",
+                "hint": "z. B. Wasserstress-Check oder lokale Umweltbewertung."
+              }
+            }
+          ]
+        },
+        {
+          "id": "4.2",
+          "title": {
+            "en": "4.2 Needs and expectations of interested parties",
+            "tr": "4.2 İlgili tarafların ihtiyaç ve beklentileri",
+            "fr": "4.2 Besoins et attentes des parties intéressées",
+            "de": "4.2 Erfordernisse und Erwartungen interessierter Parteien"
+          },
+          "items": [
+            {
+              "code": "4.2.1",
+              "rev2026": false,
+              "verification": "core",
+              "tags": [
+                "Stakeholders"
+              ],
+              "en": {
+                "req": "Relevant interested parties for the EMS are identified and mapped.",
+                "q": "Is there an up-to-date register of internal/external stakeholders (regulators, customers, communities, investors, suppliers, employees)?",
+                "firmQ": "Have you listed the people, authorities, customers, and communities who affect or care about your environmental impact?",
+                "hint": "e.g., stakeholder matrix with category and contact channel."
+              },
+              "tr": {
+                "req": "ÇYS ile ilgili taraflar belirlenmiş ve haritalanmıştır.",
+                "q": "İç ve dış ilgili tarafları (bakanlık, belediye, müşteriler, çalışanlar, tedarikçiler, yatırımcılar) içeren güncel liste var mı?",
+                "firmQ": "Çevresel etkinizden etkilenen veya beklentisi olan tüm tarafları listelediniz mi?",
+                "hint": "Örn. paydaş matrisi ve iletişim kanalları."
+              },
+              "fr": {
+                "req": "Les parties intéressées pertinentes pour le SME sont identifiées.",
+                "q": "Disposez-vous d'un registre à jour (autorités, clients, riverains, investisseurs, fournisseurs, salariés) ?",
+                "firmQ": "Avez-vous listé les acteurs internes et externes concernés par vos impacts environnementaux ?",
+                "hint": "Ex. matrice des parties intéressées."
+              },
+              "de": {
+                "req": "Relevante interessierte Parteien für das UMS sind bestimmt.",
+                "q": "Existiert eine aktuelle Übersicht (Behörden, Kunden, Anwohner, Investoren, Lieferanten, Mitarbeitende)?",
+                "firmQ": "Haben Sie alle Gruppen erfasst, die Ihre Umweltleistung beeinflussen oder davon betroffen sind?",
+                "hint": "z. B. Stakeholder-Matrix mit Kontaktwegen."
+              }
+            },
+            {
+              "code": "4.2.2",
+              "rev2026": true,
+              "verification": "verified",
+              "tags": [
+                "2026",
+                "Climate",
+                "CSRD/TSRS"
+              ],
+              "en": {
+                "req": "Stakeholder climate & environmental requirements and compliance obligations are captured.",
+                "q": "Does your stakeholder matrix include climate, ESG, CSRD/TSRS, or CBAM expectations and flag which become compliance obligations?",
+                "firmQ": "Have you noted what customers, regulators, or banks expect from you regarding climate, waste, or carbon reporting?",
+                "hint": "e.g., customer climate questionnaires, EÇBS/permit obligations."
+              },
+              "tr": {
+                "req": "İlgili tarafların iklim/çevresel beklentileri ve uygunluk yükümlülükleri kaydedilmiştir.",
+                "q": "Paydaş matrisi iklim, TSRS/CSRD ve SKDM beklentilerini kapsayıp hangilerinin uygunluk yükümlülüğüne dönüştüğünü işaretliyor mu?",
+                "firmQ": "Müşterilerin, kamu kurumlarının veya bankaların iklim, atık ve karbon raporu beklentilerini yazdınız mı?",
+                "hint": "Örn. müşteri karbon anketleri, EÇBS/izin şartları."
+              },
+              "fr": {
+                "req": "Les attentes climatiques et environnementales des parties intéressées sont capturées.",
+                "q": "La matrice intègre-t-elle les exigences climat, CSRD/VSME ou MACF et identifie-t-elle les obligations de conformité ?",
+                "firmQ": "Avez-vous noté ce que vos clients, autorités ou banques attendent en matière de climat et de reporting carbone ?",
+                "hint": "Ex. questionnaires clients, exigences réglementaires."
+              },
+              "de": {
+                "req": "Klima- und Umweltanforderungen interessierter Parteien sind erfasst.",
+                "q": "Erfasst die Stakeholder-Matrix Klima-, CSRD/VSME- oder CBAM-Erwartungen und markiert bindende Verpflichtungen?",
+                "firmQ": "Haben Sie festgehalten, was Kunden, Behörden oder Banken bei Klima, Abfall oder CO₂-Daten erwarten?",
+                "hint": "z. B. Kundenfragebögen, Genehmigungsauflagen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "4.3",
+          "title": {
+            "en": "4.3 Determining the scope of the EMS",
+            "tr": "4.3 ÇYS/EYS kapsamının belirlenmesi",
+            "fr": "4.3 Détermination du domaine d'application du SME",
+            "de": "4.3 Festlegen des Anwendungsbereichs des UMS"
+          },
+          "items": [
+            {
+              "code": "4.3.1",
+              "rev2026": true,
+              "verification": "partially_verified",
+              "tags": [
+                "2026",
+                "Scope",
+                "Lifecycle"
+              ],
+              "en": {
+                "req": "EMS scope boundaries are realistic, documented, and apply a life-cycle perspective.",
+                "q": "Are physical, organizational, and life-cycle boundaries clearly stated without unjustified exclusions of polluting activities?",
+                "firmQ": "Is your EMS scope written down clearly, showing all sites and products without leaving out major impacts?",
+                "hint": "e.g., signed scope statement and site/value-chain boundary map."
+              },
+              "tr": {
+                "req": "ÇYS kapsamı yaşam döngüsü bakış açısıyla gerçekçi ve dokümante biçimde belirlenmiştir.",
+                "q": "Fiziksel, örgütsel ve yaşam döngüsü sınırları kirletici faaliyetler haksızca dışlanmadan açıkça tanımlanmış mı?",
+                "firmQ": "ÇYS kapsamınız tüm tesis ve ürünleri anlaşılır biçimde yazıyor mu, önemli etkiler dışarıda kalmıyor mu?",
+                "hint": "Örn. onaylı kapsam beyanı ve tesis/değer zinciri haritası."
+              },
+              "fr": {
+                "req": "Le domaine d'application du SME est documenté avec une perspective de cycle de vie.",
+                "q": "Les limites physiques, organisationnelles et de cycle de vie sont-elles définies sans exclusions injustifiées ?",
+                "firmQ": "Le périmètre de votre SME est-il rédigé clairement sans omettre d'activités polluantes majeures ?",
+                "hint": "Ex. déclaration de périmètre signée et carte des sites."
+              },
+              "de": {
+                "req": "Der UMS-Anwendungsbereich ist dokumentiert und berücksichtigt den Lebensweg.",
+                "q": "Sind räumliche, organisatorische und lebenswegbezogene Grenzen ohne unbegründete Ausschlüsse festgelegt?",
+                "firmQ": "Ist Ihr UMS-Geltungsbereich klar schriftlich beschrieben, ohne wesentliche Umweltauswirkungen auszuklammern?",
+                "hint": "z. B. Geltungsbereichserklärung und Standortkarte."
+              }
+            }
+          ]
+        },
+        {
+          "id": "4.4",
+          "title": {
+            "en": "4.4 Environmental management system",
+            "tr": "4.4 Çevre yönetim sistemi",
+            "fr": "4.4 Système de management environnemental",
+            "de": "4.4 Umweltmanagementsystem"
+          },
+          "items": [
+            {
+              "code": "4.4.1",
+              "rev2026": false,
+              "verification": "core",
+              "tags": [
+                "System"
+              ],
+              "en": {
+                "req": "EMS processes, interactions, and continual improvement loop are established.",
+                "q": "Are core EMS processes, owners, inputs/outputs, and linkages mapped and actively maintained?",
+                "firmQ": "Do you have an overview of how your environmental processes fit together and improve over time?",
+                "hint": "e.g., EMS process interaction map or manual."
+              },
+              "tr": {
+                "req": "ÇYS süreçleri, etkileşimleri ve sürekli iyileştirme döngüsü kurulmuştur.",
+                "q": "Temel çevre süreçleri, sahipleri, girdi/çıktıları ve bağlantıları tanımlı ve güncel mi?",
+                "firmQ": "Çevre süreçlerinizin birbiriyle nasıl çalıştığını gösteren basit bir şemanız var mı?",
+                "hint": "Örn. ÇYS süreç etkileşim haritası veya el kitabı."
+              },
+              "fr": {
+                "req": "Les processus du SME, leurs interactions et l'amélioration continue sont établis.",
+                "q": "Les processus clés, pilotes, entrées/sorties et interactions sont-ils formalisés et tenus à jour ?",
+                "firmQ": "Avez-vous une vue simple de la manière dont vos processus environnementaux s'articulent ?",
+                "hint": "Ex. cartographie des processus SME."
+              },
+              "de": {
+                "req": "UMS-Prozesse, Wechselwirkungen und Verbesserungszyklus sind eingerichtet.",
+                "q": "Sind Kernprozesse, Verantwortliche, Inputs/Outputs und Verknüpfungen abgebildet und gepflegt?",
+                "firmQ": "Gibt es eine klare Übersicht, wie Ihre Umweltprozesse zusammenspielen?",
+                "hint": "z. B. Prozesslandschaft oder UMS-Handbuch."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": {
+        "en": "Clause 5 — Leadership",
+        "tr": "Madde 5 — Liderlik",
+        "fr": "Clause 5 — Leadership",
+        "de": "Kapitel 5 — Führung"
+      },
+      "sections": [
+        {
+          "id": "5.1",
+          "title": {
+            "en": "5.1 Leadership and commitment",
+            "tr": "5.1 Liderlik ve taahhüt",
+            "fr": "5.1 Leadership et engagement",
+            "de": "5.1 Führung und Verpflichtung"
+          },
+          "items": [
+            {
+              "code": "5.1.1",
+              "rev2026": false,
+              "verification": "core",
+              "tags": [
+                "Leadership"
+              ],
+              "en": {
+                "req": "Top management demonstrates accountability and integrates EMS into business strategy.",
+                "q": "Can executives show active participation, budget allocation, and alignment of EMS outcomes with strategic planning?",
+                "firmQ": "Do senior leaders actively support environmental targets with real budget and decisions?",
+                "hint": "e.g., executive meeting minutes, environmental budget approval."
+              },
+              "tr": {
+                "req": "Üst yönetim hesap verebilirlik gösterir ve ÇYS'yi iş stratejisine entegre eder.",
+                "q": "Üst yönetim aktif katılım, bütçe tahsisi ve ÇYS sonuçlarının stratejik planla uyumunu kanıtlayabiliyor mu?",
+                "firmQ": "Üst yönetim çevre hedeflerine gerçekten bütçe ve karar desteği veriyor mu?",
+                "hint": "Örn. yönetim toplantı tutanakları, çevre bütçe onayı."
+              },
+              "fr": {
+                "req": "La direction assume sa responsabilité et intègre le SME à la stratégie.",
+                "q": "Les dirigeants démontrent-ils leur implication, l'allocation de budgets et l'alignement stratégique ?",
+                "firmQ": "La direction soutient-elle concrètement les objectifs environnementaux par des décisions et un budget ?",
+                "hint": "Ex. comptes rendus de direction, budget environnement."
+              },
+              "de": {
+                "req": "Die oberste Leitung übernimmt Verantwortung und integriert das UMS in die Strategie.",
+                "q": "Kann die Geschäftsleitung aktive Beteiligung, Budgets und strategische Verankerung nachweisen?",
+                "firmQ": "Unterstützt die Leitung Umweltziele aktiv mit Budget und Entscheidungen?",
+                "hint": "z. B. Geschäftsleitungsprotokolle, Umweltbudget."
+              }
+            }
+          ]
+        },
+        {
+          "id": "5.2",
+          "title": {
+            "en": "5.2 Environmental policy",
+            "tr": "5.2 Çevre politikası",
+            "fr": "5.2 Politique environnementale",
+            "de": "5.2 Umweltpolitik"
+          },
+          "items": [
+            {
+              "code": "5.2.1",
+              "rev2026": false,
+              "verification": "core",
+              "tags": [
+                "Policy"
+              ],
+              "en": {
+                "req": "Environmental policy commits to pollution prevention, compliance, and continual improvement.",
+                "q": "Is the policy approved, relevant to context/scale, communicated internally, and publicly available to interested parties?",
+                "firmQ": "Do you have a signed environmental policy that everyone in the company knows and can explain?",
+                "hint": "e.g., signed policy PDF posted on intranet and website."
+              },
+              "tr": {
+                "req": "Çevre politikası kirliliği önleme, uygunluk ve sürekli iyileştirme taahhüdü içerir.",
+                "q": "Politika onaylı mı, kuruluş ölçeğine uygun mu, çalışanlara duyuruldu mu ve ilgili taraflara açık mı?",
+                "firmQ": "Çalışanların bildiği, imzalı ve güncel bir çevre politikanız var mı?",
+                "hint": "Örn. intranet ve web sitesinde yayımlı imzalı politika."
+              },
+              "fr": {
+                "req": "La politique environnementale s'engage à prévenir la pollution et respecter la conformité.",
+                "q": "Est-elle approuvée, proportionnée, communiquée en interne et accessible aux parties intéressées ?",
+                "firmQ": "Disposez-vous d'une politique environnementale signée et connue de tous les collaborateurs ?",
+                "hint": "Ex. politique PDF signée sur intranet/site web."
+              },
+              "de": {
+                "req": "Die Umweltpolitik verpflichtet zu Umweltschutz, Bindungstreue und Verbesserung.",
+                "q": "Ist die Politik freigegeben, angemessen, intern kommuniziert und extern verfügbar?",
+                "firmQ": "Gibt es eine unterzeichnete Umweltpolitik, die allen Beschäftigten bekannt ist?",
+                "hint": "z. B. signierte Politik im Intranet und auf der Website."
+              }
+            }
+          ]
+        },
+        {
+          "id": "5.3",
+          "title": {
+            "en": "5.3 Roles, responsibilities and authorities",
+            "tr": "5.3 Görev, sorumluluk ve yetkiler",
+            "fr": "5.3 Rôles, responsabilités et autorités",
+            "de": "5.3 Rollen, Verantwortlichkeiten und Befugnisse"
+          },
+          "items": [
+            {
+              "code": "5.3.1",
+              "rev2026": false,
+              "verification": "core",
+              "tags": [
+                "Governance"
+              ],
+              "en": {
+                "req": "EMS roles, responsibilities, and reporting authorities are clearly assigned.",
+                "q": "Are environmental roles (including reporting EMS performance to top management) documented and understood?",
+                "firmQ": "Is it clear who is responsible for waste, energy, legal permits, and reporting environmental results to management?",
+                "hint": "e.g., RACI matrix, job descriptions, appointment letters."
+              },
+              "tr": {
+                "req": "ÇYS görev, sorumluluk ve yetkileri açıkça atanmıştır.",
+                "q": "Çevre performansını üst yönetime raporlama dahil tüm roller dokümante edilip personel tarafından anlaşılıyor mu?",
+                "firmQ": "Atık, enerji, yasal izinler ve yönetime raporlamadan kimin sorumlu olduğu net mi?",
+                "hint": "Örn. RACI matrisi, görev tanımları, atama yazıları."
+              },
+              "fr": {
+                "req": "Les rôles, responsabilités et autorités du SME sont clairement attribués.",
+                "q": "Les responsabilités (y compris le reporting à la direction) sont-elles formalisées et comprises ?",
+                "firmQ": "Est-il clair qui gère les déchets, l'énergie, les permis et le suivi auprès de la direction ?",
+                "hint": "Ex. matrice RACI, fiches de poste, lettres de mission."
+              },
+              "de": {
+                "req": "UMS-Rollen, Verantwortlichkeiten und Befugnisse sind eindeutig zugewiesen.",
+                "q": "Sind alle Rollen (inkl. Berichterstattung an die Leitung) dokumentiert und bekannt?",
+                "firmQ": "Ist klar geregelt, wer für Abfall, Energie, Genehmigungen und Berichte zuständig ist?",
+                "hint": "z. B. RACI-Matrix, Stellenbeschreibungen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": {
+        "en": "Clause 6 — Planning",
+        "tr": "Madde 6 — Planlama",
+        "fr": "Clause 6 — Planification",
+        "de": "Kapitel 6 — Planung"
+      },
+      "sections": [
+        {
+          "id": "6.1.1",
+          "title": {
+            "en": "6.1.1 General planning & risk framework",
+            "tr": "6.1.1 Genel planlama ve risk yaklaşımı",
+            "fr": "6.1.1 Généralités (planification et risques)",
+            "de": "6.1.1 Allgemeines (Planung und Risiken)"
+          },
+          "items": [
+            {
+              "code": "6.1.1",
+              "rev2026": false,
+              "verification": "core",
+              "tags": [
+                "Planning",
+                "Emergency"
+              ],
+              "en": {
+                "req": "General planning considers context, interested parties, scope, and abnormal/emergency scenarios.",
+                "q": "Are planning inputs traceable from Clauses 4.1–4.3 and covering normal, abnormal, and reasonably foreseeable emergencies?",
+                "firmQ": "When planning environmental actions, do you look at abnormal startups/shutdowns and emergencies as well as daily operations?",
+                "hint": "e.g., planning methodology procedure and scenario checklist."
+              },
+              "tr": {
+                "req": "Genel planlama bağlamı, ilgili tarafları, kapsamı ve acil/olağandışı durumları dikkate alır.",
+                "q": "Planlama girdileri Madde 4.1–4.3'ten izlenebilir mi; normal, olağandışı ve öngörülebilir acil durumları kapsıyor mu?",
+                "firmQ": "Planlama yaparken günlük işlerin yanında arıza, bakım ve acil durum senaryolarını da düşünüyor musunuz?",
+                "hint": "Örn. planlama prosedürü ve senaryo listesi."
+              },
+              "fr": {
+                "req": "La planification intègre le contexte, les parties intéressées et les situations d'urgence.",
+                "q": "Les données d'entrée sont-elles traçables (4.1–4.3) et couvrent-elles modes normaux, dégradés et urgences ?",
+                "firmQ": "Prenez-vous en compte les arrêts, incidents et urgences en plus du fonctionnement normal ?",
+                "hint": "Ex. procédure de planification et scénarios."
+              },
+              "de": {
+                "req": "Die Planung berücksichtigt Kontext, Stakeholder, Bereich sowie Notfallszenarien.",
+                "q": "Sind Planungsgrundlagen aus 4.1–4.3 rückverfolgbar und decken Normal-, Sonder- und Notfälle ab?",
+                "firmQ": "Denken Sie bei der Umweltplanung auch an Störfälle, Wartungen und Notfallsituationen?",
+                "hint": "z. B. Planungsverfahren und Szenarioliste."
+              }
+            }
+          ]
+        },
+        {
+          "id": "6.1.2",
+          "title": {
+            "en": "6.1.2 Environmental aspects (life-cycle)",
+            "tr": "6.1.2 Çevre boyutları (yaşam döngüsü)",
+            "fr": "6.1.2 Aspects environnementaux (cycle de vie)",
+            "de": "6.1.2 Umweltaspekte (Lebenswegbetrachtung)"
+          },
+          "items": [
+            {
+              "code": "6.1.2.1",
+              "rev2026": true,
+              "verification": "verified",
+              "tags": [
+                "2026",
+                "Lifecycle"
+              ],
+              "en": {
+                "req": "Environmental aspects are identified across the full value chain / life-cycle perspective.",
+                "q": "Does your aspects register cover upstream (raw materials, suppliers), operations, transport, product use, and end-of-life disposal?",
+                "firmQ": "Do you track environmental impacts not just at your factory, but also in materials you buy and when products become waste?",
+                "hint": "e.g., cradle-to-grave environmental aspect register."
+              },
+              "tr": {
+                "req": "Çevresel boyutlar tüm değer zinciri / yaşam döngüsü bakış açısıyla belirlenmektedir.",
+                "q": "Çevre boyutu kaydı hammadde/tedarikçi, üretim, lojistik, kullanım ve ömür sonu bertaraf aşamalarını kapsıyor mu?",
+                "firmQ": "Çevresel etkileri sadece tesis içinde değil, aldığınız hammaddeden ürünün atık oluşuna kadar izliyor musunuz?",
+                "hint": "Örn. beşikten mezara çevre boyut-etki kaydı."
+              },
+              "fr": {
+                "req": "Les aspects environnementaux couvrent toute la chaîne de valeur (cycle de vie).",
+                "q": "Le registre couvre-t-il amont (matières, fournisseurs), site, transport, utilisation et fin de vie ?",
+                "firmQ": "Suivez-vous les impacts environnementaux de vos achats jusqu'à la fin de vie de vos produits ?",
+                "hint": "Ex. registre des aspects sur tout le cycle de vie."
+              },
+              "de": {
+                "req": "Umweltaspekte werden über die gesamte Wertschöpfungskette (Lebensweg) ermittelt.",
+                "q": "Deckt das Register Rohstoffe/Lieferanten, Produktion, Transport, Nutzung und Entsorgung ab?",
+                "firmQ": "Betrachten Sie Umweltauswirkungen nicht nur im Werk, sondern auch bei Einkauf, Nutzung und Entsorgung?",
+                "hint": "z. B. Lebensweg-bezogenes Umweltaspekteregister."
+              }
+            },
+            {
+              "code": "6.1.2.2",
+              "rev2026": false,
+              "verification": "core",
+              "tags": [
+                "Risk Matrix",
+                "Kinney"
+              ],
+              "en": {
+                "req": "Significant environmental aspects are determined using objective, documented criteria.",
+                "q": "Are scoring criteria (e.g., L-Type 5×5 or Kinney W.T. Fine) consistently applied, reviewed, and communicated across functions?",
+                "firmQ": "Do you use a consistent scoring method to rank which environmental impacts matter most?",
+                "hint": "e.g., risk matrix sheet with significance threshold (L5×5 ≥ 10 or Kinney > 70)."
+              },
+              "tr": {
+                "req": "Önemli çevre boyutları nesnel ve dokümante kriterlerle belirlenmektedir.",
+                "q": "Puanlama yöntemi (örn. L Tipi 5×5 veya Kinney) tutarlı uygulanıp düzenli gözden geçiriliyor ve paylaşılıyor mu?",
+                "firmQ": "Hangi çevre etkisinin daha kritik olduğunu belirlemek için standart bir puanlama tablosu kullanıyor musunuz?",
+                "hint": "Örn. risk matrisi (L5×5 ≥ 10 veya Kinney > 70 eşiği)."
+              },
+              "fr": {
+                "req": "Les aspects significatifs sont déterminés via des critères objectifs documentés.",
+                "q": "La méthode de cotation (ex. 5×5 ou Kinney) est-elle appliquée de façon cohérente et communiquée ?",
+                "firmQ": "Utilisez-vous une grille de notation cohérente pour classer vos impacts prioritaires ?",
+                "hint": "Ex. matrice 5×5 ou Kinney avec seuil documenté."
+              },
+              "de": {
+                "req": "Bedeutende Umweltaspekte werden nach objektiven, dokumentierten Kriterien bestimmt.",
+                "q": "Werden Bewertungskriterien (z. B. 5×5 oder Kinney) konsistent angewandt, geprüft und kommuniziert?",
+                "firmQ": "Nutzen Sie ein einheitliches Bewertungssystem für die Priorisierung Ihrer Umweltaspekte?",
+                "hint": "z. B. Risikomatrix mit dokumentierter Signifikanzgrenze."
+              }
+            }
+          ]
+        },
+        {
+          "id": "6.1.3",
+          "title": {
+            "en": "6.1.3 Compliance obligations",
+            "tr": "6.1.3 Uygunluk yükümlülükleri",
+            "fr": "6.1.3 Obligations de conformité",
+            "de": "6.1.3 Bindende Verpflichtungen"
+          },
+          "items": [
+            {
+              "code": "6.1.3.1",
+              "rev2026": false,
+              "verification": "core",
+              "tags": [
+                "Legal",
+                "EÇBS/MoTAT"
+              ],
+              "en": {
+                "req": "Compliance obligations register (laws, permits, voluntary commitments) is maintained.",
+                "q": "Is there a current legal register covering waste (EWL / MoTAT 2.0), air/water permits, chemicals, and voluntary standards?",
+                "firmQ": "Do you maintain a single up-to-date list of all environmental laws, permits, and reporting deadlines you must follow?",
+                "hint": "e.g., legal register, EÇBS/permit tracker, voluntary pledges."
+              },
+              "tr": {
+                "req": "Yasal ve gönüllü uygunluk yükümlülükleri kaydı güncel tutulmaktadır.",
+                "q": "Atık (MoTAT 2.0 / Atık Yönetimi Yönetmeliği), hava/su izinleri, kimyasallar ve gönüllü taahhütler güncel listede mi?",
+                "firmQ": "Uymanız gereken tüm çevre yasaları, izinler ve beyan tarihlerini tek güncel listede takip ediyor musunuz?",
+                "hint": "Örn. yasal mevzuat takip listesi, EÇBS/izin takvimi."
+              },
+              "fr": {
+                "req": "Le registre des obligations de conformité (lois, permis, engagements) est tenu à jour.",
+                "q": "Couvre-t-il déchets (CED/EWL), rejets eau/air, substances chimiques et engagements volontaires ?",
+                "firmQ": "Tenez-vous à jour une liste unique des lois, permis et échéances environnementales applicables ?",
+                "hint": "Ex. veille réglementaire, suivi des permis."
+              },
+              "de": {
+                "req": "Ein Verzeichnis bindender Verpflichtungen (Gesetze, Auflagen, Zusagen) wird gepflegt.",
+                "q": "Deckt das Rechtskataster Abfall, Wasser/Luft, Chemikalien sowie freiwillige Zusagen aktuell ab?",
+                "firmQ": "Führen Sie eine zentrale aktuelle Liste aller Umweltgesetze, Genehmigungen und Meldefristen?",
+                "hint": "z. B. Rechtskataster und Genehmigungstracker."
+              }
+            }
+          ]
+        },
+        {
+          "id": "6.1.4",
+          "title": {
+            "en": "6.1.4 Risks, opportunities & planning actions",
+            "tr": "6.1.4 Riskler, fırsatlar ve aksiyon planlama",
+            "fr": "6.1.4 Risques, opportunités et planification d'actions",
+            "de": "6.1.4 Risiken, Chancen und Planung von Maßnahmen"
+          },
+          "items": [
+            {
+              "code": "6.1.4.1",
+              "rev2026": true,
+              "verification": "partially_verified",
+              "tags": [
+                "2026",
+                "Risks"
+              ],
+              "en": {
+                "req": "Risks and opportunities are tracked in a dedicated, auditable register with planned actions.",
+                "q": "Are risks/opportunities linked to Clauses 4.1–4.2 and 6.1.2–6.1.3 captured with planned actions, owners, and effectiveness checks?",
+                "firmQ": "Do you keep a clear register of environmental risks and green opportunities along with what you plan to do about them?",
+                "hint": "e.g., standalone risk & opportunity register (separate action plans)."
+              },
+              "tr": {
+                "req": "Risk ve fırsatlar ayrı, denetlenebilir bir kayıtta planlı aksiyonlarla izlenmektedir.",
+                "q": "4.1–4.2 ve 6.1.2–6.1.3 ile bağlantılı risk ve fırsatlar sorumlu, aksiyon ve etkinlik kontrolüyle kayıtlı mı?",
+                "firmQ": "Çevresel risklerinizi ve verimlilik/yeşil fırsatlarınızı yapacaklarınızla birlikte tek tabloda izliyor musunuz?",
+                "hint": "Örn. bağımsız risk ve fırsat kayıt tablosu."
+              },
+              "fr": {
+                "req": "Les risques et opportunités sont suivis dans un registre dédié avec actions planifiées.",
+                "q": "Sont-ils reliés aux clauses 4.1–4.2 et 6.1.2–6.1.3 avec responsables et évaluation d'efficacité ?",
+                "firmQ": "Tenez-vous un registre clair de vos risques environnementaux et opportunités avec les actions prévues ?",
+                "hint": "Ex. registre dédié des risques et opportunités."
+              },
+              "de": {
+                "req": "Risiken und Chancen werden in einem eigenen Register mit Maßnahmen gesteuert.",
+                "q": "Sind Einträge mit 4.1–4.2 und 6.1.2–6.1.3 verknüpft inkl. Verantwortlichen und Wirksamkeitsprüfung?",
+                "firmQ": "Führen Sie ein separates Verzeichnis für Umweltrisiken und -chancen samt konkreten Maßnahmen?",
+                "hint": "z. B. eigenständiges Risiko- und Chancenregister."
+              }
+            }
+          ]
+        },
+        {
+          "id": "6.2",
+          "title": {
+            "en": "6.2 Environmental objectives and planning",
+            "tr": "6.2 Çevre amaçları ve planlaması",
+            "fr": "6.2 Objectifs environnementaux et planification",
+            "de": "6.2 Umweltziele und Planung"
+          },
+          "items": [
+            {
+              "code": "6.2.1",
+              "rev2026": false,
+              "verification": "core",
+              "tags": [
+                "Objectives",
+                "KPI"
+              ],
+              "en": {
+                "req": "Environmental objectives are measurable, monitored, and aligned with the policy.",
+                "q": "Are SMART objectives defined across relevant functions with baselines, targets, owners, deadlines, and KPI tracking?",
+                "firmQ": "Have you set clear, measurable targets (e.g., -10% electricity or zero hazardous spills) with deadlines?",
+                "hint": "e.g., annual environmental objectives & KPI tracker."
+              },
+              "tr": {
+                "req": "Çevre amaçları ölçülebilir, izlenebilir ve politikayla uyumludur.",
+                "q": "İlgili birimlerde baz yıl, hedef, sorumlu, termin ve KPI içeren SMART hedefler tanımlı mı?",
+                "firmQ": "Elektrik tüketimini azaltma veya atık ayrıştırma gibi ölçülebilir ve tarihli hedefleriniz var mı?",
+                "hint": "Örn. yıllık çevre hedefleri ve KPI izleme tablosu."
+              },
+              "fr": {
+                "req": "Les objectifs environnementaux sont mesurables, suivis et alignés sur la politique.",
+                "q": "Des objectifs SMART (référence, cible, pilote, échéance, indicateur) sont-ils suivis par fonction ?",
+                "firmQ": "Avez-vous fixé des objectifs chiffrés et datés (ex. baisse d'énergie ou tri des déchets) ?",
+                "hint": "Ex. tableau annuel des objectifs et KPI."
+              },
+              "de": {
+                "req": "Umweltziele sind messbar, überwacht und mit der Umweltpolitik abgestimmt.",
+                "q": "Sind SMART-Ziele mit Basiswert, Zielwert, Verantwortlichem, Termin und KPIs definiert?",
+                "firmQ": "Haben Sie konkrete, messbare und terminierte Umweltziele (z. B. weniger Stromverbrauch)?",
+                "hint": "z. B. jährlicher Umweltziel- und KPI-Tracker."
+              }
+            },
+            {
+              "code": "6.2.2",
+              "rev2026": false,
+              "verification": "core",
+              "tags": [
+                "Objectives"
+              ],
+              "en": {
+                "req": "Action plans define what, resources, owners, deadlines, and evaluation of objectives.",
+                "q": "Are environmental targets integrated into business processes with allocated budget/resources and evaluation methods?",
+                "firmQ": "For each target, is it written down who will do it, what budget is needed, and how you will measure success?",
+                "hint": "e.g., objective implementation plan linked to budget."
+              },
+              "tr": {
+                "req": "Amaçlara ulaşmak için ne yapılacağı, kaynak, sorumlu, termin ve değerlendirme planlanmıştır.",
+                "q": "Hedefler iş süreçlerine entegre mi; bütçe/kaynak ve başarı ölçme yöntemi yazılı mı?",
+                "firmQ": "Her hedef için kimin yapacağı, gereken kaynak ve başarının nasıl ölçüleceği belli mi?",
+                "hint": "Örn. bütçe bağlantılı hedef uygulama planı."
+              },
+              "fr": {
+                "req": "Des plans d'action précisent actions, ressources, pilotes, délais et évaluation.",
+                "q": "Les objectifs sont-ils intégrés aux processus métier avec budget et indicateur de résultat ?",
+                "firmQ": "Pour chaque objectif, qui agit, avec quels moyens et comment vérifiez-vous le résultat ?",
+                "hint": "Ex. plan d'action budgété des objectifs."
+              },
+              "de": {
+                "req": "Maßnahmenpläne definieren Aktivitäten, Ressourcen, Fristen und Erfolgsbewertung.",
+                "q": "Sind Umweltziele in Geschäftsprozesse integriert mit Budget und Bewertungsmethode?",
+                "firmQ": "Steht für jedes Ziel fest, wer es umsetzt, welche Mittel nötig sind und wie der Erfolg geprüft wird?",
+                "hint": "z. B. budgetierter Ziel-Umsetzungsplan."
+              }
+            }
+          ]
+        },
+        {
+          "id": "6.3",
+          "title": {
+            "en": "6.3 Planning of changes [NEW 2026]",
+            "tr": "6.3 Değişikliklerin planlanması [YENİ 2026]",
+            "fr": "6.3 Planification des changements [NOUVEAU 2026]",
+            "de": "6.3 Planung von Änderungen [NEU 2026]"
+          },
+          "items": [
+            {
+              "code": "6.3.1",
+              "rev2026": true,
+              "verification": "verified",
+              "tags": [
+                "2026",
+                "NEW"
+              ],
+              "en": {
+                "req": "Planned changes affecting the EMS follow a structured, documented change-management process.",
+                "q": "Is there a formal Management of Change (MoC) procedure assessing environmental impact, compliance, resources, and risks BEFORE process, facility, or supplier changes?",
+                "firmQ": "Before launching a new machine, chemical, site, or supplier, do you formally review its environmental impact first?",
+                "hint": "e.g., Change Management (MoC) SOP and completed change request forms."
+              },
+              "tr": {
+                "req": "ÇYS'yi etkileyen planlı değişiklikler yapılandırılmış bir değişiklik yönetimi süreciyle yönetilir.",
+                "q": "Yeni proses, tesis, kimyasal veya tedarikçi değişikliği ÖNCESİNDE çevresel etki, yasal uyum ve riskleri inceleyen resmi prosedür (MoC) var mı?",
+                "firmQ": "Yeni bir makine, kimyasal veya tedarikçiye geçmeden önce çevre etkisini önceden inceleyip onaylıyor musunuz?",
+                "hint": "Örn. Değişiklik Yönetimi (MoC) prosedürü ve talep formları."
+              },
+              "fr": {
+                "req": "Les changements affectant le SME suivent un processus structuré de gestion du changement.",
+                "q": "Existe-t-il une procédure MoC évaluant impacts, conformité, ressources et risques AVANT toute modification ?",
+                "firmQ": "Avant de changer une machine, un produit chimique ou un fournisseur, évaluez-vous son impact environnemental ?",
+                "hint": "Ex. procédure de gestion des changements et fiches MoC."
+              },
+              "de": {
+                "req": "Geplante Änderungen mit UMS-Bezug folgen einem strukturierten Änderungsmanagement.",
+                "q": "Prüft ein formelles MoC-Verfahren Umweltauswirkungen, Rechtssicherheit und Risiken VOR Prozess-, Anlagen- oder Lieferantenänderungen?",
+                "firmQ": "Bewerten Sie die Umweltfolgen vorab, bevor Sie neue Anlagen, Stoffe oder Lieferanten einführen?",
+                "hint": "z. B. Änderungsmanagement-Verfahren (MoC) und Nachweise."
+              }
+            },
+            {
+              "code": "6.3.2",
+              "rev2026": true,
+              "verification": "verified",
+              "tags": [
+                "2026",
+                "NEW"
+              ],
+              "en": {
+                "req": "Completed and unintended changes are reviewed to preserve EMS integrity.",
+                "q": "Are outcomes of implemented and unplanned changes reviewed with responsibilities re-assigned and risk/aspect registers updated?",
+                "firmQ": "After a change happens (planned or unexpected), do you update your environmental risk list and check nothing broke?",
+                "hint": "e.g., post-change review log and updated aspect register."
+              },
+              "tr": {
+                "req": "Gerçekleşen ve planlanmamış değişiklikler ÇYS bütünlüğünü korumak üzere gözden geçirilir.",
+                "q": "Uygulanan veya beklenmedik değişiklikler sonrası risk/boyut kayıtları ve sorumluluklar güncelleniyor mu?",
+                "firmQ": "Bir değişiklik yaşandıktan sonra risk ve çevre boyutu listelerinizi güncelleyip kontrol ediyor musunuz?",
+                "hint": "Örn. değişiklik sonrası gözden geçirme kaydı."
+              },
+              "fr": {
+                "req": "Les changements réalisés ou imprévus sont revus pour préserver l'intégrité du SME.",
+                "q": "Les registres des risques/aspects et les responsabilités sont-ils actualisés après chaque changement ?",
+                "firmQ": "Après un changement prévu ou imprévu, mettez-vous à jour vos registres environnementaux ?",
+                "hint": "Ex. revue post-changement et mise à jour du registre."
+              },
+              "de": {
+                "req": "Umgesetzte und ungeplante Änderungen werden zur Wahrung der UMS-Integrität überprüft.",
+                "q": "Werden Risiko-/Aspekteregister und Zuständigkeiten nach Änderungen systematisch aktualisiert?",
+                "firmQ": "Aktualisieren Sie nach geplanten oder ungeplanten Änderungen Ihre Umweltregister und Verantwortlichkeiten?",
+                "hint": "z. B. Post-Change-Review-Protokoll."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "title": {
+        "en": "Clause 7 — Support",
+        "tr": "Madde 7 — Destek",
+        "fr": "Clause 7 — Support",
+        "de": "Kapitel 7 — Unterstützung"
+      },
+      "sections": [
+        {
+          "id": "7.1",
+          "title": {
+            "en": "7.1 Resources",
+            "tr": "7.1 Kaynaklar",
+            "fr": "7.1 Ressources",
+            "de": "7.1 Ressourcen"
+          },
+          "items": [
+            {
+              "code": "7.1.1",
+              "rev2026": false,
+              "verification": "core",
+              "tags": [
+                "Resources"
+              ],
+              "en": {
+                "req": "Adequate human, technical, infrastructure, and financial resources are provided.",
+                "q": "Are resource needs for EMS maintenance, monitoring equipment, and compliance software periodically reviewed and funded?",
+                "firmQ": "Do you have enough budget, staff time, and equipment to run your environmental tasks properly?",
+                "hint": "e.g., annual EMS resource plan and calibration/software budget."
+              },
+              "tr": {
+                "req": "ÇYS için yeterli insan, teknik altyapı ve mali kaynak sağlanmaktadır.",
+                "q": "İzleme cihazları, personel zamanı ve uyumluluk yazılımları için kaynak ihtiyaçları düzenli gözden geçirilip finanse ediliyor mu?",
+                "firmQ": "Çevre işlerini düzgün yürütmek için yeterli bütçe, zaman ve ekipmanınız var mı?",
+                "hint": "Örn. yıllık çevre kaynak/bütçe planı."
+              },
+              "fr": {
+                "req": "Des ressources humaines, techniques et financières adéquates sont allouées.",
+                "q": "Les besoins en personnel, équipements de mesure et logiciels sont-ils revus et financés ?",
+                "firmQ": "Disposez-vous du budget, du temps et des équipements nécessaires pour gérer l'environnement ?",
+                "hint": "Ex. plan de ressources annuel SME."
+              },
+              "de": {
+                "req": "Ausreichende personelle, technische und finanzielle Ressourcen stehen bereit.",
+                "q": "Werden Mittel für Messgeräte, Personalzeit und Compliance-Software regelmäßig geprüft und freigegeben?",
+                "firmQ": "Reichen Budget, Zeit und Ausstattung aus, um Ihre Umweltaufgaben verlässlich umzusetzen?",
+                "hint": "z. B. jährlicher UMS-Ressourcenplan."
+              }
+            }
+          ]
+        },
+        {
+          "id": "7.2",
+          "title": {
+            "en": "7.2 Competence",
+            "tr": "7.2 Yetkinlik",
+            "fr": "7.2 Compétences",
+            "de": "7.2 Kompetenz"
+          },
+          "items": [
+            {
+              "code": "7.2.1",
+              "rev2026": false,
+              "verification": "core",
+              "tags": [
+                "Training"
+              ],
+              "en": {
+                "req": "Personnel affecting environmental performance are competent with records kept.",
+                "q": "Are competence criteria defined (including waste handlers, internal auditors, emergency teams) and training effectiveness verified?",
+                "firmQ": "Are staff handling waste, chemicals, or environmental audits properly trained, with certificates saved?",
+                "hint": "e.g., training matrix, certificates, competence evaluations."
+              },
+              "tr": {
+                "req": "Çevre performansını etkileyen personel yetkindir ve kayıtlar saklanır.",
+                "q": "Atık sorumluları, iç tetkikçiler ve acil durum ekipleri için yetkinlik kriterleri ve eğitim etkinliği doğrulaması var mı?",
+                "firmQ": "Atık, kimyasal veya denetim işlerini yapan çalışanların eğitimleri ve sertifikaları kayıtlı mı?",
+                "hint": "Örn. eğitim matrisi, sertifikalar, etkinlik değerlendirmeleri."
+              },
+              "fr": {
+                "req": "Le personnel impactant la performance environnementale est compétent (preuves conservées).",
+                "q": "Les critères (déchets, auditeurs internes, équipes d'urgence) et l'efficacité des formations sont-ils prouvés ?",
+                "firmQ": "Les personnes gérant déchets, produits chimiques ou audits sont-elles formées avec justificatifs ?",
+                "hint": "Ex. matrice de compétences et certificats."
+              },
+              "de": {
+                "req": "Kompetenz von Personen mit Umweltbezug ist sichergestellt und nachgewiesen.",
+                "q": "Sind Kriterien (Abfallbeauftragte, Auditoren, Notfallteams) und Schulungswirksamkeit dokumentiert?",
+                "firmQ": "Sind Mitarbeitende für Abfall, Chemikalien und Audits geschult und Nachweise archiviert?",
+                "hint": "z. B. Schulungsmatrix und Zertifikate."
+              }
+            }
+          ]
+        },
+        {
+          "id": "7.3",
+          "title": {
+            "en": "7.3 Awareness",
+            "tr": "7.3 Farkındalık",
+            "fr": "7.3 Sensibilisation",
+            "de": "7.3 Bewusstsein"
+          },
+          "items": [
+            {
+              "code": "7.3.1",
+              "rev2026": false,
+              "verification": "core",
+              "tags": [
+                "Awareness"
+              ],
+              "en": {
+                "req": "Staff and on-site contractors are aware of policy, significant aspects, and their contribution.",
+                "q": "Do interviews show workers understand environmental policy, waste sorting, spill response, and consequences of nonconformity?",
+                "firmQ": "Do employees and contractors know your key environmental rules and what happens if rules are ignored?",
+                "hint": "e.g., onboarding slides, toolbox talks, contractor induction logs."
+              },
+              "tr": {
+                "req": "Çalışanlar ve sahadaki taşeronlar politika, önemli boyutlar ve katkılarının farkındadır.",
+                "q": "Görüşmeler personelin politika, atık ayrıştırma, dökülme müdahalesi ve uygunsuzluk sonuçlarını bildiğini gösteriyor mu?",
+                "firmQ": "Çalışanlar ve taşeronlar temel çevre kurallarını ve kurallara uyulmazsa ne olacağını biliyor mu?",
+                "hint": "Örn. oryantasyon sunumu, saha bilgilendirme imzaları."
+              },
+              "fr": {
+                "req": "Le personnel et les sous-traitants connaissent la politique et les impacts clés.",
+                "q": "Les entretiens confirment-ils la connaissance du tri, des urgences et des conséquences d'écart ?",
+                "firmQ": "Vos équipes et prestataires connaissent-ils les règles environnementales essentielles ?",
+                "hint": "Ex. support d'accueil sécurité/environnement."
+              },
+              "de": {
+                "req": "Beschäftigte und Fremdfirmen kennen Politik, bedeutende Aspekte und ihren Beitrag.",
+                "q": "Zeigen Befragungen Kenntnis über Abfalltrennung, Leckageverhalten und Folgen von Abweichungen?",
+                "firmQ": "Kennen Ihre Teams und Dienstleister die wichtigsten Umweltregeln vor Ort?",
+                "hint": "z. B. Unterweisungsunterlagen, Fremdfirmeneinweisung."
+              }
+            }
+          ]
+        },
+        {
+          "id": "7.4",
+          "title": {
+            "en": "7.4 Communication",
+            "tr": "7.4 İletişim",
+            "fr": "7.4 Communication",
+            "de": "7.4 Kommunikation"
+          },
+          "items": [
+            {
+              "code": "7.4.1",
+              "rev2026": false,
+              "verification": "core",
+              "tags": [
+                "Communication"
+              ],
+              "en": {
+                "req": "Internal and external environmental communication processes are defined (what, when, who, how).",
+                "q": "Is there a communication matrix covering regulatory reporting (EÇBS/MoTAT, CSRD), stakeholder inquiries, and internal updates?",
+                "firmQ": "Is it clear who communicates environmental reports or answers external environmental questions?",
+                "hint": "e.g., communication matrix and archived external inquiry log."
+              },
+              "tr": {
+                "req": "İç ve dış çevre iletişimi (ne, ne zaman, kim, nasıl) tanımlanmıştır.",
+                "q": "Yasal beyanlar (EÇBS/MoTAT, TSRS), paydaş soruları ve iç duyuruları kapsayan iletişim matrisi var mı?",
+                "firmQ": "Resmî beyanları veya dışarıdan gelen çevre sorularını kimin yanıtlayacağı belli mi?",
+                "hint": "Örn. iletişim matrisi ve dış yazışma/talep kaydı."
+              },
+              "fr": {
+                "req": "Les processus de communication interne et externe sont définis (quoi, quand, qui, comment).",
+                "q": "Une matrice couvre-t-elle déclarations réglementaires, demandes externes et informations internes ?",
+                "firmQ": "Savez-vous clairement qui répond aux questions environnementales externes et internes ?",
+                "hint": "Ex. matrice de communication et registre."
+              },
+              "de": {
+                "req": "Interne und externe Umweltkommunikation ist festgelegt (was, wann, wer, wie).",
+                "q": "Deckt eine Matrix Behördenmeldungen, Stakeholder-Anfragen und interne Updates ab?",
+                "firmQ": "Ist klar geregelt, wer Umweltberichte meldet und externe Anfragen beantwortet?",
+                "hint": "z. B. Kommunikationsmatrix und Anfragenprotokoll."
+              }
+            }
+          ]
+        },
+        {
+          "id": "7.5",
+          "title": {
+            "en": "7.5 Documented information",
+            "tr": "7.5 Dokümante edilmiş bilgi",
+            "fr": "7.5 Informations documentées",
+            "de": "7.5 Dokumentierte Information"
+          },
+          "items": [
+            {
+              "code": "7.5.1",
+              "rev2026": false,
+              "verification": "core",
+              "tags": [
+                "Documents"
+              ],
+              "en": {
+                "req": "Documented information is controlled (versioning, access, retention, external origin docs).",
+                "q": "Are policies, procedures, permits, and records protected from accidental loss, properly versioned, and retrievable?",
+                "firmQ": "Can you quickly find the latest approved version of every environmental document and permit?",
+                "hint": "e.g., master document list, backup policy, retention schedule."
+              },
+              "tr": {
+                "req": "Dokümante edilmiş bilgi kontrol altındadır (sürüm, erişim, saklama, dış kaynaklı dokümanlar).",
+                "q": "Politika, prosedür, izin ve kayıtların sürüm takibi, yedeklemesi ve saklama süreleri uygulanıyor mu?",
+                "firmQ": "Her çevre dokümanının ve iznin en güncel onaylı halini hızlıca bulabiliyor musunuz?",
+                "hint": "Örn. ana doküman listesi, saklama ve yedekleme planı."
+              },
+              "fr": {
+                "req": "Les informations documentées sont maîtrisées (versions, accès, conservation, sauvegardes).",
+                "q": "Les politiques, procédures, permis et enregistrements sont-ils versionnés, protégés et accessibles ?",
+                "firmQ": "Pouvez-vous retrouver rapidement la dernière version approuvée de chaque document environnemental ?",
+                "hint": "Ex. liste maître des documents et plan de sauvegarde."
+              },
+              "de": {
+                "req": "Dokumentierte Informationen werden gelenkt (Versionierung, Zugriff, Aufbewahrung).",
+                "q": "Sind Richtlinien, Verfahren, Genehmigungen und Nachweise versioniert, geschützt und auffindbar?",
+                "firmQ": "Finden Sie schnell die jeweils aktuelle, freigegebene Version aller Umweltdokumente?",
+                "hint": "z. B. Dokumentenlenkungsliste und Sicherungskonzept."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "title": {
+        "en": "Clause 8 — Operation",
+        "tr": "Madde 8 — İşletim",
+        "fr": "Clause 8 — Réalisation des activités opérationnelles",
+        "de": "Kapitel 8 — Betrieb"
+      },
+      "sections": [
+        {
+          "id": "8.1",
+          "title": {
+            "en": "8.1 Operational planning and control",
+            "tr": "8.1 Operasyonel planlama ve kontrol",
+            "fr": "8.1 Planification et maîtrise opérationnelles",
+            "de": "8.1 Betriebliche Planung und Steuerung"
+          },
+          "items": [
+            {
+              "code": "8.1.1",
+              "rev2026": false,
+              "verification": "core",
+              "tags": [
+                "Operations",
+                "Waste"
+              ],
+              "en": {
+                "req": "Operational controls for significant aspects (energy, emissions, waste, water, chemicals) exist.",
+                "q": "Are operating criteria, SOPs, maintenance schedules, and waste-sorting/storage controls implemented and monitored?",
+                "firmQ": "Do you have clear written work rules for handling chemicals, waste, emissions, and energy equipment?",
+                "hint": "e.g., hazardous waste SOP, spill kits, equipment maintenance logs."
+              },
+              "tr": {
+                "req": "Önemli boyutlar için operasyonel kontroller (enerji, emisyon, atık, su, kimyasal) uygulanır.",
+                "q": "İşletme kriterleri, talimatlar, bakım planları ve atık ayrıştırma/depolama kontrolleri devrede mi?",
+                "firmQ": "Kimyasal, atık, emisyon ve enerji ekipmanları için net yazılı çalışma kurallarınız var mı?",
+                "hint": "Örn. tehlikeli atık talimatı, dökülme kiti, bakım kayıtları."
+              },
+              "fr": {
+                "req": "La maîtrise opérationnelle des aspects significatifs (eau, énergie, déchets, air) est en place.",
+                "q": "Les critères d'exploitation, modes opératoires, maintenances et règles de stockage sont-ils appliqués ?",
+                "firmQ": "Avez-vous des consignes claires pour gérer produits chimiques, déchets, énergie et émissions ?",
+                "hint": "Ex. consignes déchets dangereux, kits anti-déversement."
+              },
+              "de": {
+                "req": "Betriebliche Steuerungen für bedeutende Aspekte (Energie, Abfall, Wasser, Chemie) bestehen.",
+                "q": "Sind Betriebskriterien, Arbeitsanweisungen, Wartungen und Abfalllagerung umgesetzt und geprüft?",
+                "firmQ": "Gibt es klare schriftliche Regeln für Gefahrstoffe, Abfälle, Energie und Emissionen?",
+                "hint": "z. B. Betriebsanweisungen, Gefahrstofflager, Wartungspläne."
+              }
+            },
+            {
+              "code": "8.1.2",
+              "rev2026": true,
+              "verification": "verified",
+              "tags": [
+                "2026",
+                "Supply Chain"
+              ],
+              "en": {
+                "req": "Control over externally provided processes, products, and services is broadened.",
+                "q": "Has supplier oversight expanded beyond 'outsourced processes' to include purchased products, services, contractors, and lifecycle impacts?",
+                "firmQ": "Do you screen suppliers, transporters, and contractors for environmental performance and include rules in contracts?",
+                "hint": "e.g., supplier environmental scorecard, green procurement clauses."
+              },
+              "tr": {
+                "req": "Dışarıdan sağlanan süreç, ürün ve hizmetler üzerindeki kontrol genişletilmiştir.",
+                "q": "Kontrol yalnızca 'dış kaynaklı süreçler'le sınırlı kalmayıp satın alınan ürün, hizmet ve taşeronların yaşam döngüsü etkilerini kapsıyor mu?",
+                "firmQ": "Tedarikçileri, nakliyecileri ve taşeronları çevre kriterlerine göre seçip sözleşmeye şart ekliyor musunuz?",
+                "hint": "Örn. tedarikçi çevre karnesi, sözleşme çevre maddeleri."
+              },
+              "fr": {
+                "req": "La maîtrise des processus, produits et services fournis par des tiers externes est élargie.",
+                "q": "La surveillance couvre-t-elle achats, produits, prestations et sous-traitants au-delà des seuls processus externalisés ?",
+                "firmQ": "Évaluez-vous vos fournisseurs, transporteurs et prestataires sur des critères environnementaux ?",
+                "hint": "Ex. grille d'évaluation fournisseurs, clauses contractuelles."
+              },
+              "de": {
+                "req": "Die Steuerung extern bereitgestellter Prozesse, Produkte und Dienstleistungen ist erweitert.",
+                "q": "Umfasst die Lieferantensteuerung neben ausgelagerten Prozessen auch bezogene Produkte, Services und Dienstleister?",
+                "firmQ": "Bewerten Sie Lieferanten, Spediteure und Dienstleister nach Umweltkriterien inkl. Vertragsklauseln?",
+                "hint": "z. B. Lieferanten-Umweltscorecard, Vertragsbedingungen."
+              }
+            },
+            {
+              "code": "8.1.3",
+              "rev2026": true,
+              "verification": "verified",
+              "tags": [
+                "2026",
+                "Lifecycle",
+                "EÇBS/MoTAT"
+              ],
+              "en": {
+                "req": "Waste coding, licensed disposal/recovery, and product end-of-life info are controlled.",
+                "q": "Are waste codes (EWL / TR), hazardous labels, licensed transporter/recovery routes (MoTAT 2.0), and customer end-of-life guidance managed?",
+                "firmQ": "Do you properly classify waste codes, send waste only to licensed facilities, and inform customers about recycling/disposal?",
+                "hint": "e.g., MoTAT/EÇBS waste dispatch logs, product disposal instructions."
+              },
+              "tr": {
+                "req": "Atık kodlaması, lisanslı bertaraf/geri kazanım ve ürün ömür sonu bilgisi yönetilmektedir.",
+                "q": "Atık kodları (EWL / TR Ek-4), lisanslı taşıma/geri kazanım (MoTAT 2.0) ve müşterilere ömür sonu bilgilendirmesi yapılıyor mu?",
+                "firmQ": "Atıklarınızı doğru kodlayıp lisanslı tesislere gönderiyor ve ürünün geri dönüşümü hakkında bilgi veriyor musunuz?",
+                "hint": "Örn. MoTAT/EÇBS sevk kayıtları, ürün bertaraf/geri dönüşüm bilgisi."
+              },
+              "fr": {
+                "req": "Les codes déchets, filières agréées et informations de fin de vie produit sont maîtrisés.",
+                "q": "Les codes CED/EWL, bordereaux réglementaires et consignes de recyclage client sont-ils gérés ?",
+                "firmQ": "Classez-vous correctement vos déchets vers des filières agréées et informez-vous vos clients sur la fin de vie ?",
+                "hint": "Ex. registres déchets, consignes de recyclage produit."
+              },
+              "de": {
+                "req": "Abfallcodes, lizenzierte Entsorgungswege und Produkt-End-of-Life-Infos sind gesteuert.",
+                "q": "Werden EWL-Abfallcodes, Entsorgungsnachweise und Recyclinghinweise für Kunden konsequent gepflegt?",
+                "firmQ": "Ordnen Sie Abfälle korrekt zu, nutzen zugelassene Entsorger und informieren Kunden zur Entsorgung?",
+                "hint": "z. B. Abfallnachweise, Entsorgungs-/Recyclinghinweise."
+              }
+            }
+          ]
+        },
+        {
+          "id": "8.2",
+          "title": {
+            "en": "8.2 Emergency preparedness and response",
+            "tr": "8.2 Acil durum hazırlığı ve müdahale",
+            "fr": "8.2 Préparation et réponse aux situations d'urgence",
+            "de": "8.2 Notfallvorsorge und Gefahrenabwehr"
+          },
+          "items": [
+            {
+              "code": "8.2.1",
+              "rev2026": false,
+              "verification": "core",
+              "tags": [
+                "Emergency"
+              ],
+              "en": {
+                "req": "Emergency preparedness plans, spill kits, and periodic drills are maintained and tested.",
+                "q": "Are chemical spill, fire-water runoff, gas leak, and extreme-weather scenarios planned, drilled, and reviewed after tests?",
+                "firmQ": "Do you have emergency plans for spills/fires/floods and actually run practice drills each year?",
+                "hint": "e.g., emergency response plan, drill evaluation report."
+              },
+              "tr": {
+                "req": "Acil durum planları, dökülme kitleri ve periyodik tatbikatlar uygulanıp test edilmektedir.",
+                "q": "Kimyasal dökülme, yangın suyu, gaz kaçağı ve aşırı hava olayları planlanıp tatbikat sonrası gözden geçiriliyor mu?",
+                "firmQ": "Dökülme, yangın veya sel için acil durum planınız var mı ve yılda en az bir tatbikat yapıyor musunuz?",
+                "hint": "Örn. acil durum planı ve tatbikat değerlendirme raporu."
+              },
+              "fr": {
+                "req": "Les plans d'urgence, kits anti-déversement et exercices périodiques sont testés.",
+                "q": "Les scénarios (déversement, eau d'incendie, climat extrême) sont-ils testés par exercices et revus ?",
+                "firmQ": "Avez-vous des plans d'urgence (déversement, incendie) et réalisez-vous des exercices réguliers ?",
+                "hint": "Ex. plan d'urgence et comptes rendus d'exercice."
+              },
+              "de": {
+                "req": "Notfallpläne, Leckage-Sets und regelmäßige Übungen sind etabliert und geprüft.",
+                "q": "Sind Chemieunfall, Löschwasser, Gasleck und Extremwetter geplant, geübt und nachbereitet?",
+                "firmQ": "Gibt es Notfallpläne für Leckagen, Brände oder Hochwasser und regelmäßige Übungen?",
+                "hint": "z. B. Notfallplan und Übungsauswertungen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "title": {
+        "en": "Clause 9 — Performance Evaluation",
+        "tr": "Madde 9 — Performans Değerlendirme",
+        "fr": "Clause 9 — Évaluation des performances",
+        "de": "Kapitel 9 — Bewertung der Leistung"
+      },
+      "sections": [
+        {
+          "id": "9.1.1",
+          "title": {
+            "en": "9.1.1 Monitoring, measurement, analysis & evaluation",
+            "tr": "9.1.1 İzleme, ölçme, analiz ve değerlendirme",
+            "fr": "9.1.1 Surveillance, mesure, analyse et évaluation",
+            "de": "9.1.1 Überwachung, Messung, Analyse und Bewertung"
+          },
+          "items": [
+            {
+              "code": "9.1.1.1",
+              "rev2026": false,
+              "verification": "core",
+              "tags": [
+                "Monitoring",
+                "GHG"
+              ],
+              "en": {
+                "req": "Key environmental parameters (energy, water, waste, Scope 1–3) are monitored and measured.",
+                "q": "Are measurement methods, frequency, calibration/verification of meters, and data quality defined for key indicators?",
+                "firmQ": "Do you regularly measure electricity, gas, water, fuel, waste, and CO₂e data with reliable meters?",
+                "hint": "e.g., utility/GHG data sheet, meter calibration certificates."
+              },
+              "tr": {
+                "req": "Temel çevre göstergeleri (enerji, su, atık, Kapsam 1–3) izlenmekte ve ölçülmektedir.",
+                "q": "Ölçüm yöntemleri, sıklık, sayaç kalibrasyonu ve veri doğrulama kuralları temel göstergeler için tanımlı mı?",
+                "firmQ": "Elektrik, doğalgaz, su, yakıt, atık ve karbon verilerinizi düzenli ve güvenilir şekilde ölçüyor musunuz?",
+                "hint": "Örn. enerji/sera gazı takip tablosu, sayaç kalibrasyonları."
+              },
+              "fr": {
+                "req": "Les paramètres clés (énergie, eau, déchets, Scope 1–3) sont surveillés et mesurés.",
+                "q": "Méthodes, fréquences, étalonnage des compteurs et fiabilité des données sont-ils définis ?",
+                "firmQ": "Mesurez-vous régulièrement électricité, gaz, eau, carburant, déchets et émissions CO₂e ?",
+                "hint": "Ex. tableau de suivi énergie/GES, étalonnages."
+              },
+              "de": {
+                "req": "Zentrale Umweltparameter (Energie, Wasser, Abfall, Scope 1–3) werden gemessen.",
+                "q": "Sind Messmethoden, Intervalle, Kalibrierung von Zählern und Datenqualität geregelt?",
+                "firmQ": "Erfassen Sie Strom, Gas, Wasser, Kraftstoff, Abfall und CO₂e regelmäßig und verlässlich?",
+                "hint": "z. B. Energie-/CO₂e-Erfassung, Kalibriernachweise."
+              }
+            }
+          ]
+        },
+        {
+          "id": "9.1.2",
+          "title": {
+            "en": "9.1.2 Evaluation of compliance",
+            "tr": "9.1.2 Uygunluğun değerlendirilmesi",
+            "fr": "9.1.2 Évaluation de la conformité",
+            "de": "9.1.2 Bewertung der Einhaltung"
+          },
+          "items": [
+            {
+              "code": "9.1.2.1",
+              "rev2026": false,
+              "verification": "core",
+              "tags": [
+                "Legal"
+              ],
+              "en": {
+                "req": "Periodic evaluation of compliance with legal and voluntary obligations is performed.",
+                "q": "Are formal compliance audits executed on schedule, with noncompliances logged into CAPA and evidence retained?",
+                "firmQ": "Do you periodically verify that you actually meet every environmental law, permit limit, and report deadline?",
+                "hint": "e.g., annual legal compliance evaluation report."
+              },
+              "tr": {
+                "req": "Yasal ve gönüllü uygunluk yükümlülüklerinin periyodik değerlendirmesi yapılmaktadır.",
+                "q": "Uygunluk değerlendirmeleri planlı yapılıp sapmalar DÖF'e bağlanıyor ve kanıtlar saklanıyor mu?",
+                "firmQ": "Tüm çevre yasalarına, izin limitlerine ve beyan tarihlerine gerçekten uyduğunuzu düzenli kontrol ediyor musunuz?",
+                "hint": "Örn. yıllık yasal uygunluk değerlendirme raporu."
+              },
+              "fr": {
+                "req": "L'évaluation périodique de conformité aux obligations légales et volontaires est réalisée.",
+                "q": "Des revues de conformité planifiées alimentent-elles le plan CAPA avec preuves conservées ?",
+                "firmQ": "Vérifiez-vous régulièrement que vous respectez bien chaque loi, seuil et échéance ?",
+                "hint": "Ex. rapport annuel d'évaluation de conformité."
+              },
+              "de": {
+                "req": "Die Einhaltung bindender Verpflichtungen wird regelmäßig bewertet.",
+                "q": "Erfolgen geplante Rechts-Checks inkl. Überführung von Abweichungen in CAPA mit Nachweisen?",
+                "firmQ": "Prüfen Sie regelmäßig, ob alle Gesetze, Grenzwerte und Meldefristen eingehalten werden?",
+                "hint": "z. B. jährlicher Compliance-Bewertungsbericht."
+              }
+            }
+          ]
+        },
+        {
+          "id": "9.2",
+          "title": {
+            "en": "9.2 Internal audit",
+            "tr": "9.2 İç tetkik",
+            "fr": "9.2 Audit interne",
+            "de": "9.2 Internes Audit"
+          },
+          "items": [
+            {
+              "code": "9.2.1",
+              "rev2026": true,
+              "verification": "partially_verified",
+              "tags": [
+                "2026",
+                "Audit"
+              ],
+              "en": {
+                "req": "Internal audit program is documented and considers importance, change signals, and past audits.",
+                "q": "Is the internal audit program maintained as documented information linking risk/importance, Clause 6.3 changes, and previous findings?",
+                "firmQ": "Do you keep a written annual internal audit schedule that prioritizes high-risk areas and recent changes?",
+                "hint": "e.g., risk-based annual internal audit program."
+              },
+              "tr": {
+                "req": "İç tetkik programı dokümante edilir; önem, değişiklik ve geçmiş sonuçları dikkate alır.",
+                "q": "Dokümante iç tetkik programı risk/önem, Madde 6.3 değişiklik sinyalleri ve önceki bulgularla bağlantılı mı?",
+                "firmQ": "Yüksek riskli alanları ve son değişiklikleri önceleyen yazılı yıllık iç tetkik programınız var mı?",
+                "hint": "Örn. risk bazlı yıllık iç tetkik programı."
+              },
+              "fr": {
+                "req": "Le programme d'audit interne est documenté et intègre risques, changements et audits passés.",
+                "q": "Est-il tenu comme information documentée en lien avec les changements (6.3) et constats antérieurs ?",
+                "firmQ": "Avez-vous un programme annuel écrit qui cible les zones à risque et changements récents ?",
+                "hint": "Ex. programme annuel d'audit interne."
+              },
+              "de": {
+                "req": "Das interne Auditprogramm ist dokumentiert und nutzt Risiko-, Änderungs- und Audithistorie.",
+                "q": "Liegt es als dokumentierte Information vor und bezieht 6.3-Änderungen sowie Vorbefunde ein?",
+                "firmQ": "Gibt es einen schriftlichen Jahresplan, der Risiken und Änderungen priorisiert?",
+                "hint": "z. B. risikobasiertes internes Auditprogramm."
+              }
+            },
+            {
+              "code": "9.2.2",
+              "rev2026": true,
+              "verification": "partially_verified",
+              "tags": [
+                "2026",
+                "Audit"
+              ],
+              "en": {
+                "req": "Each internal audit defines explicit objectives, scope, criteria, and auditor impartiality.",
+                "q": "Do individual audit plans explicitly state audit objectives, criteria, and scope while ensuring objective, impartial auditors?",
+                "firmQ": "Does every internal audit plan clearly write down its goal, scope, and impartial auditor?",
+                "hint": "e.g., audit plan template with Objective / Scope / Criteria fields."
+              },
+              "tr": {
+                "req": "Her iç tetkikte amaç, kapsam, kriter ve tetkikçi tarafsızlığı açıkça tanımlanır.",
+                "q": "Bireysel tetkik planları amaç, kapsam ve kriter alanlarını açıkça içerip tarafsız tetkikçi atamasını kanıtlıyor mu?",
+                "firmQ": "Her iç tetkik planında hedef, kapsam, kontrol ölçütü ve tarafsız tetkikçi yazılı mı?",
+                "hint": "Örn. Amaç/Kapsam/Kriter alanlı iç tetkik plan şablonu."
+              },
+              "fr": {
+                "req": "Chaque audit précise explicitement objectifs, périmètre, critères et impartialité.",
+                "q": "Les plans d'audit mentionnent-ils objectifs/périmètre/critères avec indépendance des auditeurs ?",
+                "firmQ": "Chaque plan d'audit précise-t-il clairement son but, son périmètre et un auditeur impartial ?",
+                "hint": "Ex. modèle de plan d'audit complet."
+              },
+              "de": {
+                "req": "Jedes interne Audit definiert explizit Ziele, Umfang, Kriterien und Unparteilichkeit.",
+                "q": "Nennen Auditpläne konkret Auditziele, Umfang und Kriterien bei unabhängigen Auditoren?",
+                "firmQ": "Ist in jedem Auditplan klar festgelegt, was geprüft wird, warum und durch wen?",
+                "hint": "z. B. Auditplan-Vorlage mit Ziel/Umfang/Kriterien."
+              }
+            }
+          ]
+        },
+        {
+          "id": "9.3",
+          "title": {
+            "en": "9.3 Management review",
+            "tr": "9.3 Yönetimin gözden geçirmesi (YGG)",
+            "fr": "9.3 Revue de direction",
+            "de": "9.3 Managementbewertung"
+          },
+          "items": [
+            {
+              "code": "9.3.1",
+              "rev2026": false,
+              "verification": "core",
+              "tags": [
+                "Management Review"
+              ],
+              "en": {
+                "req": "Top management reviews EMS performance, climate/context changes, audits, and compliance.",
+                "q": "Do management review inputs cover previous actions, Clause 4 changes (incl. climate), objectives, compliance, audits, and resource needs?",
+                "firmQ": "Does senior management meet at least annually to review environmental results, risks, audits, and targets?",
+                "hint": "e.g., management review agenda, slide deck, and signed decisions."
+              },
+              "tr": {
+                "req": "Üst yönetim ÇYS performansını, iklim/bağlam değişikliklerini, tetkikleri ve uygunluğu gözden geçirir.",
+                "q": "YGG girdileri önceki kararları, Madde 4 değişikliklerini (iklim dahil), hedefleri, uygunluğu, tetkikleri ve kaynakları kapsıyor mu?",
+                "firmQ": "Üst yönetim yılda en az bir kez toplanıp çevre sonuçlarını, riskleri ve denetimleri inceliyor mu?",
+                "hint": "Örn. YGG gündemi, sunumu ve imzalı karar tutanağı."
+              },
+              "fr": {
+                "req": "La direction revoit performance du SME, changements climatiques/contexte, audits et conformité.",
+                "q": "La revue couvre-t-elle actions antérieures, évolutions clause 4 (climat), objectifs, conformité et ressources ?",
+                "firmQ": "La direction examine-t-elle chaque année vos résultats environnementaux, risques et audits ?",
+                "hint": "Ex. ordre du jour, présentation et compte rendu signé."
+              },
+              "de": {
+                "req": "Die oberste Leitung bewertet UMS-Leistung, Klima-/Kontextänderungen, Audits und Compliance.",
+                "q": "Umfasst die Bewertung offene Maßnahmen, 4.x-Änderungen (Klima), Ziele, Rechtssicherheit, Audits und Mittel?",
+                "firmQ": "Prüft die Geschäftsleitung mindestens jährlich Umweltkennzahlen, Risiken und Auditergebnisse?",
+                "hint": "z. B. Agenda, Präsentation und unterschriebenes Protokoll."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": {
+        "en": "Clause 10 — Improvement",
+        "tr": "Madde 10 — İyileştirme",
+        "fr": "Clause 10 — Amélioration",
+        "de": "Kapitel 10 — Verbesserung"
+      },
+      "sections": [
+        {
+          "id": "10.1",
+          "title": {
+            "en": "10.1 General / improvement actions",
+            "tr": "10.1 Genel iyileştirme yaklaşımı",
+            "fr": "10.1 Généralités (amélioration)",
+            "de": "10.1 Allgemeines (Verbesserung)"
+          },
+          "items": [
+            {
+              "code": "10.1.1",
+              "rev2026": false,
+              "verification": "core",
+              "tags": [
+                "Improvement"
+              ],
+              "en": {
+                "req": "Improvement opportunities from monitoring, audits, and reviews are identified.",
+                "q": "Are findings from KPIs, compliance checks, emergency drills, and management reviews systematically converted into improvement items?",
+                "firmQ": "Do you capture good improvement ideas from audits, monitoring, and team feedback in one list?",
+                "hint": "e.g., improvement backlog linked to management review."
+              },
+              "tr": {
+                "req": "İzleme, tetkik ve gözden geçirme çıktılarından iyileştirme fırsatları belirlenir.",
+                "q": "KPI, uygunluk, tatbikat ve YGG bulguları sistematik olarak iyileştirme kalemlerine dönüştürülüyor mu?",
+                "firmQ": "Denetimlerden ve saha gözlemlerinden çıkan iyileştirme fikirlerini tek listede topluyor musunuz?",
+                "hint": "Örn. YGG bağlantılı iyileştirme fırsatları listesi."
+              },
+              "fr": {
+                "req": "Les opportunités d'amélioration issues des suivis, audits et revues sont identifiées.",
+                "q": "Les constats (KPI, conformité, exercices, revue) sont-ils convertis en actions d'amélioration ?",
+                "firmQ": "Centralisez-vous vos pistes d'amélioration issues des audits et retours terrain ?",
+                "hint": "Ex. registre des opportunités d'amélioration."
+              },
+              "de": {
+                "req": "Verbesserungspotenziale aus Überwachung, Audits und Bewertung werden identifiziert.",
+                "q": "Werden Ergebnisse aus KPIs, Checks, Übungen und Managementbewertung systematisch in Maßnahmen überführt?",
+                "firmQ": "Sammeln Sie Verbesserungsideen aus Audits und Betriebsrückmeldungen zentral?",
+                "hint": "z. B. Verbesserungs-Backlog mit Review-Bezug."
+              }
+            }
+          ]
+        },
+        {
+          "id": "10.2",
+          "title": {
+            "en": "10.2 Nonconformity and corrective action",
+            "tr": "10.2 Uygunsuzluk ve düzeltici faaliyet (DÖF)",
+            "fr": "10.2 Non-conformité et action corrective",
+            "de": "10.2 Nichtkonformität und Korrekturmaßnahmen"
+          },
+          "items": [
+            {
+              "code": "10.2.1",
+              "rev2026": false,
+              "verification": "core",
+              "tags": [
+                "CAPA"
+              ],
+              "en": {
+                "req": "Nonconformities trigger root-cause analysis, corrective action (CAPA), and effectiveness verification.",
+                "q": "Are environmental incidents and audit findings tracked with root cause (e.g., 5-Why), owner, due date, and closure verification?",
+                "firmQ": "When an environmental issue happens, do you fix the root cause (not just the symptom) and verify it didn't come back?",
+                "hint": "e.g., CAPA/DÖF register with 5-Why analysis and closure evidence."
+              },
+              "tr": {
+                "req": "Uygunsuzluklar kök neden analizi, DÖF ve etkinlik doğrulaması sürecini tetikler.",
+                "q": "Çevre olayları ve tetkik bulguları kök neden (örn. 5-Neden), sorumlu, termin ve kapanış doğrulamasıyla izleniyor mu?",
+                "firmQ": "Bir çevre sorunu olduğunda kök nedeni bulup tekrarını önleyecek kalıcı çözüm ve doğrulama yapıyor musunuz?",
+                "hint": "Örn. 5-Neden analizli DÖF kayıt tablosu ve kapanış kanıtı."
+              },
+              "fr": {
+                "req": "Les non-conformités déclenchent analyse de cause racine, CAPA et vérification d'efficacité.",
+                "q": "Les incidents et constats sont-ils suivis avec cause racine (5 Pourquoi), pilote, délai et preuve de clôture ?",
+                "firmQ": "Lors d'un incident environnemental, traitez-vous la cause profonde avec vérification après coup ?",
+                "hint": "Ex. registre CAPA avec analyse 5 Pourquoi."
+              },
+              "de": {
+                "req": "Nichtkonformitäten lösen Ursachenanalyse, CAPA und Wirksamkeitsprüfung aus.",
+                "q": "Werden Vorfälle und Befunde mit Ursache (5-Why), Verantwortlichem, Termin und Abschlussprüfung verfolgt?",
+                "firmQ": "Beheben Sie bei Umweltabweichungen die Grundursache und prüfen, ob das Problem dauerhaft gelöst ist?",
+                "hint": "z. B. CAPA-Register mit 5-Why-Analyse und Nachweis."
+              }
+            }
+          ]
+        },
+        {
+          "id": "10.3",
+          "title": {
+            "en": "10.3 Continual improvement",
+            "tr": "10.3 Sürekli iyileştirme",
+            "fr": "10.3 Amélioration continue",
+            "de": "10.3 Fortlaufende Verbesserung"
+          },
+          "items": [
+            {
+              "code": "10.3.1",
+              "rev2026": false,
+              "verification": "core",
+              "tags": [
+                "Improvement"
+              ],
+              "en": {
+                "req": "Environmental performance improves continually over multi-year cycles.",
+                "q": "Can you demonstrate year-over-year environmental improvement trends (e.g., energy intensity, waste diversion, CO₂e per unit)?",
+                "firmQ": "Can you show measurable progress compared to last year in areas like energy, water, waste, or emissions?",
+                "hint": "e.g., multi-year KPI trend dashboard."
+              },
+              "tr": {
+                "req": "Çevre performansı çok yıllık dönemlerde sürekli olarak iyileştirilmektedir.",
+                "q": "Enerji yoğunluğu, geri kazanım oranı veya birim başına CO₂e gibi göstergelerde yıldan yıla iyileşme kanıtlanabiliyor mu?",
+                "firmQ": "Geçen yıla göre enerji, su, atık veya emisyonda ölçülebilir ilerleme gösterebiliyor musunuz?",
+                "hint": "Örn. çok yıllık KPI trend grafikleri."
+              },
+              "fr": {
+                "req": "La performance environnementale s'améliore continuellement d'année en année.",
+                "q": "Pouvez-vous démontrer des tendances positives (intensité énergétique, recyclage, CO₂e par unité) ?",
+                "firmQ": "Pouvez-vous montrer des progrès mesurables par rapport à l'année dernière (eau, énergie, déchets) ?",
+                "hint": "Ex. tableau de bord pluriannuel des KPI."
+              },
+              "de": {
+                "req": "Die Umweltleistung verbessert sich fortlaufend über mehrjährige Zyklen.",
+                "q": "Können Sie positive Mehrjahrestrends nachweisen (Energieintensität, Recyclingquote, CO₂e pro Einheit)?",
+                "firmQ": "Lassen sich messbare Fortschritte gegenüber dem Vorjahr bei Energie, Wasser oder Abfall zeigen?",
+                "hint": "z. B. mehrjähriges KPI-Trend-Dashboard."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

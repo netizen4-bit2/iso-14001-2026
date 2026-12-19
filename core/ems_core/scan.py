@@ -36,8 +36,25 @@ FEATURES = {
 }
 
 KNOWN_TARGETS = {
-    "TR": {"CevreApp": "https://www.cevreapp.com", "Carbon Gate": "https://www.carbongate.com.tr"},
-    "EU": {"ExecutESG": "https://www.executesg.eu", "Plan A": "https://plana.earth"},
+    "TR": {
+        "CevreApp": "https://www.cevreapp.com/",
+        "Orange Leaves Academy": "https://orangeleaves.com.tr/",
+    },
+    "EU": {
+        "Quentic": "https://www.quentic.de/",
+        "BlueKanGo": "https://www.bluekango.com/fr/",
+        "TDC Sécurité": "https://www.tdc-securite.fr/",
+        "Manglai": "https://www.manglai.io/",
+        "LRQA": "https://www.lrqa.com/en/iso-14001/",
+        "DQS Global": "https://www.dqsglobal.com/de-de/zertifizieren/iso-14001-zertifizierung",
+    },
+    "GITHUB": {
+        "elevate-qcs": "https://github.com/elevate-qcs/iso-14001-2026-requirements",
+        "ehs-dashboard": "https://github.com/Rmilburn1980/ehs-dashboard",
+        "iso-navigator": "https://github.com/FilipposChemEng/ISO-Navigator-platform",
+        "iso-agents": "https://github.com/edpauce/iso-agents",
+        "SafetyMP": "https://github.com/SafetyMP/Autonomous-EHS-Management",
+    },
 }
 # NOT: URL'ler başlangıç tahminidir; erişilemezse sonuçta 'error' ile işaretlenir.
 
