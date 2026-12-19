@@ -1,37 +1,13 @@
 /* ems-nexus ISO 14001:2026 Certification Body (CB) Stage-1 / Transition Dossier Builder
-   Localized via window.EMS_CB_I18N (EN / TR / FR / DE). 100% browser-local. */
+   Fully localized UI + generated .doc templates, 10-sheet .xlsx Master Registers & mailto draft
+   via window.EMS_CB_I18N and window.EMS_CB_EXP (EN / TR / FR / DE). 100% browser-local. */
 (function () {
   "use strict";
 
   const CB_KEY = "ems-nexus-cb-dossier-v1";
-  const T = window.EMS_CB_I18N || {
-    docKind: "document",
-    evKind: "evidence",
-    goLabel: "GO",
-    nogoLabel: "NO-GO",
-    readyWord: "ready",
-    readyUpper: "READY",
-    fillHint: "(+ fill required fields)",
-    libError: "Required export libraries (JSZip / SheetJS) failed to load. Check internet connection.",
-    mandatory: [
-      ["DOC-01", "document", "4.3", "EMS Scope Statement (boundaries & life-cycle)", true],
-      ["DOC-02", "document", "5.2", "Environmental Policy (signed by Top Management)", false],
-      ["DOC-03", "document", "6.1.1 / 6.1.4", "Risks & Opportunities Register (incl. climate)", true],
-      ["DOC-04", "document", "6.1.2", "Significant Aspects & Life-Cycle Register", true],
-      ["DOC-05", "document", "6.1.3", "Compliance Obligations / Legal Register", false],
-      ["DOC-06", "document", "6.2", "Environmental Objectives, KPIs & Plans", false],
-      ["DOC-07", "document", "6.3", "Planning of Changes / MoC Procedure", true],
-      ["DOC-08", "document", "8.1", "Operational Controls (incl. external providers)", true],
-      ["DOC-09", "document", "8.2", "Emergency Preparedness & Response Plan", false],
-      ["REC-01", "evidence", "7.2", "Competence & Training Evidence", false],
-      ["REC-02", "evidence", "7.4", "Internal & External Communication Evidence", false],
-      ["REC-03", "evidence", "9.1.1", "Monitoring, Measurement & Calibration Records", false],
-      ["REC-04", "evidence", "9.1.2", "Legal Compliance Evaluation Records", false],
-      ["REC-05", "evidence", "9.2", "Internal Audit Program (objectives/criteria) & Results", true],
-      ["REC-06", "evidence", "9.3", "Management Review Minutes & Sign-Off", false],
-      ["REC-07", "evidence", "10.2", "Nonconformity, Root-Cause & CAPA Records", false],
-    ],
-  };
+  const T = window.EMS_CB_I18N;
+  const X = window.EMS_CB_EXP;
+  if (!T || !X) return;
 
   const MANDATORY = T.mandatory;
   const $ = id => document.getElementById(id);
@@ -50,7 +26,7 @@
   }
 
   function readPayload() {
-    const company = getField("f_firma") || getField("cbCompany", "[ORGANIZATION NAME]");
+    const company = getField("f_firma") || getField("cbCompany", X.ph.org);
     const sector = getField("f_sektor");
     const employees = getField("f_calisan");
     const contact = getField("f_iletisim");
@@ -63,20 +39,20 @@
       firma: company,
       certification_body: getField("cbName", "TÜV SÜD"),
       cb_email: getField("cbEmail", "applications@certification-body.example"),
-      audit_type: getField("cbAuditType", "Transition Audit (ISO 14001:2015 → ISO 14001:2026)"),
-      existing_cert_no: getField("cbCertNo", "[N/A or ISO 14001:2015 Cert No.]"),
-      existing_cert_expiry: getField("cbCertExp", "[YYYY-MM-DD or N/A]"),
-      sites: getField("cbSites", sector || "[Site address(es) & NACE/sector]"),
-      employees: employees || "[Headcount]",
+      audit_type: getField("cbAuditType", X.ph.auditType),
+      existing_cert_no: getField("cbCertNo", X.ph.certNo),
+      existing_cert_expiry: getField("cbCertExp", X.ph.dateNa),
+      sites: getField("cbSites", sector || X.ph.sites),
+      employees: employees || X.ph.emp,
       target_audit_date: targetAudit,
-      authorized_signatory: getField("cbSignatory", "[Top Management Name]"),
-      signatory_title: getField("cbSigTitle", "General Manager / EMS Representative"),
-      internal_auditor: getField("cbAuditor", getField("f_danisman", "[Impartial Internal Auditor]")),
+      authorized_signatory: getField("cbSignatory", X.ph.sig),
+      signatory_title: getField("cbSigTitle", X.ph.sigTitle),
+      internal_auditor: getField("cbAuditor", getField("f_danisman", X.ph.auditor)),
       internal_audit_date: getField("cbAuditDate", "[YYYY-MM-DD]"),
       management_review_date: getField("cbMrDate", "[YYYY-MM-DD]"),
-      scope_statement: getField("cbScope", "[Define sites, processes, products/services, exclusions & life-cycle boundaries]"),
-      climate_relevance: getField("cbClimate", "Relevant — physical and transition climate risks assessed; biodiversity and resource constraints reviewed."),
-      policy_statement: getField("cbPolicy", `${company} commits to environmental protection, pollution prevention, legal and voluntary compliance, climate and life-cycle evaluation, and continual improvement of its ISO 14001:2026 EMS.`),
+      scope_statement: getField("cbScope", X.ph.scope),
+      climate_relevance: getField("cbClimate", X.ph.climate),
+      policy_statement: getField("cbPolicy", X.ph.policy.replace("{company}", company)),
       evidence_status: data.evidence_status,
       info: { firma: company, sektor: sector, calisan: employees, iletisim: contact, eposta: email, hedefTarih: targetAudit, revizyon: rev, analizTarihi: today() },
       answers: (() => {
@@ -117,6 +93,7 @@
   }
 
   function wordHtml(title, docId, p, bodyHtml) {
+    const w = X.word;
     return `<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word">
 <head><meta charset="utf-8"><title>${esc(title)}</title>
 <style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt;color:#1b2b24;line-height:1.45}
@@ -124,87 +101,59 @@ h1{color:#0d3c2b;border-bottom:2px solid #176246;padding-bottom:4px}h2{color:#17
 .meta{font-size:9pt;color:#176246;margin-bottom:8pt}.warn{font-size:9pt;color:#8a5a0a;background:#fff6e6;padding:6pt;border:1px solid #e9c98d}
 table{border-collapse:collapse;width:100%;margin:10pt 0}th,td{border:1px solid #b9cbc3;padding:6pt;text-align:left;vertical-align:top}th{background:#14533c;color:#fff}</style></head>
 <body>
-<div class="meta">${esc(p.firma)} | ${esc(docId)} | Rev ${esc(p.info.revizyon)} | Effective: ${esc(p.info.analizTarihi)}</div>
+<div class="meta">${esc(p.firma)} | ${esc(docId)} | Rev ${esc(p.info.revizyon)} | ${esc(w.eff)}: ${esc(p.info.analizTarihi)}</div>
 <h1>${esc(title)}</h1>
-<p class="warn"><b>DRAFT SUBMISSION TEMPLATE</b> — Replace all [TO BE COMPLETED] markers, attach verified evidence, and obtain Top Management signature before submitting to your accredited Certification Body. No copyrighted ISO standard text is reproduced.</p>
+<p class="warn"><b>${esc(w.draftTag)}</b> — ${esc(w.draftMsg)}</p>
 ${bodyHtml}
-<h2>Authorization &amp; Approval</h2>
-<table><tr><th style="width:32%">Field</th><th>Value</th></tr>
-<tr><td>Authorized Signatory</td><td>${esc(p.authorized_signatory)}</td></tr>
-<tr><td>Title / Role</td><td>${esc(p.signatory_title)}</td></tr>
-<tr><td>Date</td><td>${esc(p.info.analizTarihi)}</td></tr>
-<tr><td>Signature</td><td>____________________________________</td></tr></table>
+<h2>${esc(w.authH2)}</h2>
+<table><tr><th style="width:32%">${esc(w.field)}</th><th>${esc(w.value)}</th></tr>
+<tr><td>${esc(w.signatory)}</td><td>${esc(p.authorized_signatory)}</td></tr>
+<tr><td>${esc(w.sigTitle)}</td><td>${esc(p.signatory_title)}</td></tr>
+<tr><td>${esc(w.date)}</td><td>${esc(p.info.analizTarihi)}</td></tr>
+<tr><td>${esc(w.signature)}</td><td>____________________________________</td></tr></table>
 </body></html>`;
   }
 
   function buildXlsxBytes(p, gateText) {
     const wb = XLSX.utils.book_new();
+    const s = X.sheets;
     const add = (name, aoa, widths) => {
       const ws = XLSX.utils.aoa_to_sheet(aoa);
       ws["!cols"] = widths.map(w => ({ wch: w }));
       XLSX.utils.book_append_sheet(wb, ws, name.slice(0, 31));
     };
-    add("Cover_CB_Intake", [
-      ["Field", "Value"],
-      ["Standard", "ISO 14001:2026"],
-      ["Organization", p.firma],
-      ["Certification Body", p.certification_body],
-      ["CB Contact Email", p.cb_email],
-      ["Audit Type", p.audit_type],
-      ["Existing Cert No.", p.existing_cert_no],
-      ["Existing Cert Expiry", p.existing_cert_expiry],
-      ["Sites / Sector", p.sites],
-      ["Employees", p.employees],
-      ["Target Audit Date", p.target_audit_date],
-      ["Mandatory Gate", gateText],
-      ["Transition Note", "Published 2026-04-15; QSI end 2029-04-30; TÜV SÜD/IHK end 2029-04-14"],
+    add(s.cover.name, [
+      [X.word.field, X.word.value],
+      [s.cover.r[0], "ISO 14001:2026"],
+      [s.cover.r[1], p.firma],
+      [s.cover.r[2], p.certification_body],
+      [s.cover.r[3], p.cb_email],
+      [s.cover.r[4], p.audit_type],
+      [s.cover.r[5], p.existing_cert_no],
+      [s.cover.r[6], p.existing_cert_expiry],
+      [s.cover.r[7], p.sites],
+      [s.cover.r[8], p.employees],
+      [s.cover.r[9], p.target_audit_date],
+      [s.cover.r[10], gateText],
+      [s.cover.r[11], s.cover.tlNote],
     ], [28, 56]);
-    add("Mandatory_Docs_Checklist", [["ID", "Kind", "Clause", "2026 Focus", "Requirement", "Status"]].concat(
-      MANDATORY.map(([id, kind, cl, title, rev]) => [id, kind, cl, rev ? "YES" : "", title, data.evidence_status[id] === "ready" ? "ready" : "draft"])
-    ), [10, 10, 14, 10, 50, 12]);
-    add("2015_to_2026_Matrix", [
-      ["2026 Clause", "2015 Clause", "Change", "Key Focus", "Org Doc ID"],
-      ["4.1", "4.1", "Extended", "Climate change relevance, biodiversity, pollution, resources", "[Doc ID]"],
-      ["4.2", "4.2", "Extended", "Stakeholder climate/environmental expectations", "[Doc ID]"],
-      ["4.3", "4.3", "Extended", "EMS scope boundaries & life-cycle considerations", "[Doc ID]"],
-      ["6.1.2", "6.1.2", "Strengthened", "Value-chain / life-cycle environmental aspects", "[Doc ID]"],
-      ["6.1.4", "6.1.4", "Restructured", "Standalone risks & opportunities register", "[Doc ID]"],
-      ["6.3", "NEW", "New clause", "Structured planning of changes (MoC)", "[Doc ID]"],
-      ["8.1", "8.1", "Extended", "Externally provided processes, products & services", "[Doc ID]"],
-      ["9.2", "9.2", "Clarified", "Explicit audit objectives, scope, criteria & program", "[Doc ID]"],
-    ], [12, 12, 14, 48, 16]);
-    add("Environmental_Aspects_6.1.2", [
-      ["Process", "Life-Cycle Stage", "Aspect", "Impact", "Method", "Score", "Significant", "Control"],
-      ["[Boiler / Heating]", "Operations", "Natural gas combustion", "GHG / air emissions", "L5x5", 12, "YES", "Maintenance & emission test"],
-      ["[Purchasing]", "Upstream", "Packaging materials", "Waste / resource use", "L5x5", 9, "NO", "Recyclability clause"],
-    ], [20, 16, 28, 24, 10, 8, 12, 28]);
-    add("Risks_Opportunities_6.1.4", [
-      ["ID", "Type", "Source", "Description", "Action", "Owner", "Status"],
-      ["RO-01", "Risk", "4.1 Climate", "Heat/flood/carbon cost impact", "Resilience & energy plan", "[Owner]", "Open"],
-      ["RO-02", "Opportunity", "4.2 Customer", "Low-carbon EU product demand", "Scope 1-3 & VSME/CBAM readiness", "[Owner]", "Planned"],
-    ], [8, 12, 16, 36, 32, 14, 12]);
-    add("Compliance_Obligations_6.1.3", [
-      ["ID", "Regulation / Permit", "Authority", "Obligation", "Frequency", "Last Eval", "Status"],
-      ["LEG-01", "[Waste Reg / EWL / MoTAT 2.0]", "[Ministry]", "Licensed waste coding & dispatch", "Continuous", "[YYYY-MM-DD]", "Verify"],
-      ["LEG-02", "[Air / Wastewater Permit]", "[Authority]", "Measurements within limits", "Annual", "[YYYY-MM-DD]", "Verify"],
-      ["LEG-03", "[TSRS / CSRD / CBAM]", "[If applicable]", "Sustainability disclosures", "Annual", "[YYYY-MM-DD]", "Verify"],
-    ], [8, 30, 18, 32, 14, 14, 12]);
-    add("Objectives_KPIs_6.2", [
-      ["ID", "Objective", "Baseline", "Target", "Owner", "Budget", "Due", "Status"],
-      ["OBJ-01", "[Reduce electricity intensity]", "[2025 kWh/unit]", "[-10% by 2027]", "[Owner]", "[Amount]", "[YYYY-MM-DD]", "Active"],
-    ], [8, 32, 18, 16, 14, 12, 12, 12]);
-    add("Change_Management_Log_6.3", [
-      ["ID", "Date", "Change Description", "EMS Impact Assessment", "Approved By", "Post-Change Review"],
-      ["MOC-01", today(), "[Describe planned change]", "[Assess 6.1.2 / 6.1.3 / 8.1 / 8.2]", "[Approver]", "Pending"],
-    ], [10, 12, 32, 34, 16, 16]);
-    add("Internal_Audit_Program_9.2", [
-      ["Audit ID", "Clauses", "Objective (2026)", "Scope", "Criteria", "Auditor", "Date", "Status"],
-      ["AUD-2026-01", "4-10", "Verify ISO 14001:2026 readiness", p.sites, "ISO 14001:2026 + legal register", p.internal_auditor, p.internal_audit_date, "Planned"],
-    ], [14, 10, 30, 24, 28, 20, 12, 12]);
-    add("CAPA_Register_10.2", [
-      ["ID", "Clause", "Finding", "Root Cause", "Action", "Owner", "Due", "Verified"],
-      ["CAPA-01", "[Clause]", "[Finding]", "[5-Why]", "[Action]", "[Owner]", "[YYYY-MM-DD]", "Open"],
-    ], [10, 10, 28, 22, 28, 14, 12, 12]);
+    add(s.mand.name, [s.mand.h].concat(
+      MANDATORY.map(([id, kind, cl, title, rev]) => [
+        id, kind === "document" ? T.docKind : T.evKind, cl,
+        rev ? X.yes : "", title,
+        data.evidence_status[id] === "ready" ? X.stReady : X.stDraft
+      ])
+    ), [10, 11, 14, 10, 50, 12]);
+    add(s.matrix.name, [s.matrix.h].concat(s.matrix.rows), [12, 12, 15, 48, 16]);
+    add(s.aspects.name, [s.aspects.h].concat(s.aspects.rows), [22, 16, 28, 24, 10, 8, 12, 28]);
+    add(s.risks.name, [s.risks.h].concat(s.risks.rows), [8, 13, 16, 36, 32, 14, 12]);
+    add(s.legal.name, [s.legal.h].concat(s.legal.rows), [8, 30, 18, 32, 14, 14, 14]);
+    add(s.obj.name, [s.obj.h].concat(s.obj.rows), [8, 32, 18, 16, 14, 12, 12, 12]);
+    add(s.moc.name, [s.moc.h].concat(s.moc.rows.map(r => r.map(v => v === "{TODAY}" ? today() : v))), [10, 12, 32, 34, 16, 16]);
+    add(s.aud.name, [s.aud.h].concat([
+      ["AUD-2026-01", "4-10", s.aud.obj, p.sites, s.aud.crit, p.internal_auditor, p.internal_audit_date, s.aud.st]
+    ]), [14, 10, 30, 24, 28, 20, 12, 12]);
+    add(s.capa.name, [s.capa.h].concat(s.capa.rows), [10, 10, 28, 22, 28, 14, 12, 12]);
     return XLSX.write(wb, { bookType: "xlsx", type: "uint8array" });
   }
 
@@ -224,37 +173,32 @@ ${bodyHtml}
     const zip = new JSZip();
     const root = zip.folder(folder);
     const enc = new TextEncoder();
+    const d = X.docs;
 
     const docs = [
-      ["00_Transmittal_Cover_Letter.doc", wordHtml("ISO 14001:2026 Audit Transmittal Letter", "CB-LTR-00", p,
-        `<p><b>To:</b> ${esc(p.certification_body)} (${esc(p.cb_email)})</p>
-         <p><b>Subject:</b> ${esc(p.audit_type)} — Stage-1 Readiness Dossier (${esc(p.firma)})</p>
-         <table><tr><th>Field</th><th>Value</th></tr>
-         <tr><td>Organization</td><td>${esc(p.firma)}</td></tr><tr><td>Sites / Sector</td><td>${esc(p.sites)}</td></tr>
-         <tr><td>Employees</td><td>${esc(p.employees)}</td></tr><tr><td>Existing Cert No. / Expiry</td><td>${esc(p.existing_cert_no)} / ${esc(p.existing_cert_expiry)}</td></tr>
-         <tr><td>Target Audit Date</td><td>${esc(p.target_audit_date)}</td></tr><tr><td>Mandatory Docs Gate</td><td>${esc(gateText)}</td></tr></table>`)],
-      ["01_EMS_Scope_and_Context_Climate_4.1_4.3.doc", wordHtml("EMS Scope, Context, Climate & Interested Parties (4.1–4.3)", "EMS-CTX-01", p,
-        `<h2>1. EMS Scope (Clause 4.3)</h2><p>${esc(p.scope_statement)}</p>
-         <h2>2. Context &amp; Climate Change Determination (Clause 4.1)</h2><p>${esc(p.climate_relevance)}</p>
-         <h2>3. Interested Parties (Clause 4.2)</h2><table><tr><th>Party</th><th>Expectations &amp; Compliance Link</th></tr>
-         <tr><td>Regulators</td><td>Environmental permits, EÇBS / MoTAT 2.0 / national portals</td></tr>
-         <tr><td>Customers</td><td>ISO 14001:2026 certificate, CBAM/CSRD/TSRS/VSME data</td></tr>
-         <tr><td>Employees &amp; Communities</td><td>Safe workplace, waste sorting, zero incidents</td></tr></table>`)],
-      ["02_Environmental_Policy_and_Roles_5.2_5.3.doc", wordHtml("Environmental Policy & Roles (5.2–5.3)", "EMS-POL-02", p,
-        `<h2>1. Environmental Policy (Clause 5.2)</h2><p>${esc(p.policy_statement)}</p>
-         <h2>2. Roles &amp; Authorities (Clause 5.3)</h2><table><tr><th>Role</th><th>Responsibility</th></tr>
-         <tr><td>Top Management</td><td>Policy approval, resources, Management Review (9.3)</td></tr>
-         <tr><td>EMS Representative</td><td>Aspects/risks (6.1), changes (6.3), legal register (6.1.3), reporting</td></tr>
-         <tr><td>Procurement</td><td>External provider screening (8.1)</td></tr>
-         <tr><td>Internal Auditor</td><td>Impartial internal audits (9.2)</td></tr></table>`)],
-      ["05_Change_Management_Procedure_6.3.doc", wordHtml("Planning of Changes Procedure (Clause 6.3 — NEW 2026)", "EMS-SOP-63", p,
-        `<p>Structured MoC workflow: (1) Log request in Change_Management_Log_6.3 → (2) Pre-change EMS impact check (6.1.2, 6.1.3, 6.1.4, 8.2) → (3) Approval before execution → (4) Controlled rollout (SOPs, training, suppliers) → (5) Post-change review.</p>`)],
-      ["06_Operational_and_Emergency_Summary_8.1_8.2.doc", wordHtml("Operational Control & Emergency Summary (8.1–8.2)", "EMS-OPS-06", p,
-        `<h2>1. Operational Control (Clause 8.1)</h2><p>Controls cover waste coding/licensing, air/water/energy monitoring, AND externally provided processes, products, and services (2026 scope).</p>
-         <h2>2. Emergency Preparedness (Clause 8.2)</h2><p>Spill, fire-water, gas leak, and extreme weather response plans with annual drills. Last drill date: [TO BE COMPLETED].</p>`)],
-      ["07_Internal_Audit_and_Management_Review_9.2_9.3.doc", wordHtml("Internal Transition Audit & Management Review (9.2–9.3)", "EMS-AUD-07", p,
-        `<h2>1. Internal Audit (Clause 9.2)</h2><p>Objective: Verify ISO 14001:2026 conformity &amp; readiness · Scope: ${esc(p.scope_statement)} · Criteria: ISO 14001:2026 + legal register · Auditor: ${esc(p.internal_auditor)} · Date: ${esc(p.internal_audit_date)}</p>
-         <h2>2. Management Review (Clause 9.3)</h2><p>Review Date: ${esc(p.management_review_date)} · Decision to submit to ${esc(p.certification_body)}: [YES / CONDITIONAL]</p>`)],
+      ["00_Transmittal_Cover_Letter.doc", wordHtml(d.d0.t, "CB-LTR-00", p,
+        `<p><b>${esc(d.d0.to)}:</b> ${esc(p.certification_body)} (${esc(p.cb_email)})</p>
+         <p><b>${esc(d.d0.subj)}:</b> ${esc(p.audit_type)} — ${esc(d.d0.subjSuffix)} (${esc(p.firma)})</p>
+         <table><tr><th>${esc(X.word.field)}</th><th>${esc(X.word.value)}</th></tr>
+         <tr><td>${esc(d.d0.r[0])}</td><td>${esc(p.firma)}</td></tr><tr><td>${esc(d.d0.r[1])}</td><td>${esc(p.sites)}</td></tr>
+         <tr><td>${esc(d.d0.r[2])}</td><td>${esc(p.employees)}</td></tr><tr><td>${esc(d.d0.r[3])}</td><td>${esc(p.existing_cert_no)} / ${esc(p.existing_cert_expiry)}</td></tr>
+         <tr><td>${esc(d.d0.r[4])}</td><td>${esc(p.target_audit_date)}</td></tr><tr><td>${esc(d.d0.r[5])}</td><td>${esc(gateText)}</td></tr></table>`)],
+      ["01_EMS_Scope_and_Context_Climate_4.1_4.3.doc", wordHtml(d.d1.t, "EMS-CTX-01", p,
+        `<h2>${esc(d.d1.h[0])}</h2><p>${esc(p.scope_statement)}</p>
+         <h2>${esc(d.d1.h[1])}</h2><p>${esc(p.climate_relevance)}</p>
+         <h2>${esc(d.d1.h[2])}</h2><table><tr><th>${esc(d.d1.th[0])}</th><th>${esc(d.d1.th[1])}</th></tr>
+         ${d.d1.rows.map(r => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join("")}</table>`)],
+      ["02_Environmental_Policy_and_Roles_5.2_5.3.doc", wordHtml(d.d2.t, "EMS-POL-02", p,
+        `<h2>${esc(d.d2.h[0])}</h2><p>${esc(p.policy_statement)}</p>
+         <h2>${esc(d.d2.h[1])}</h2><table><tr><th>${esc(d.d2.th[0])}</th><th>${esc(d.d2.th[1])}</th></tr>
+         ${d.d2.rows.map(r => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join("")}</table>`)],
+      ["05_Change_Management_Procedure_6.3.doc", wordHtml(d.d5.t, "EMS-SOP-63", p, `<p>${esc(d.d5.body)}</p>`)],
+      ["06_Operational_and_Emergency_Summary_8.1_8.2.doc", wordHtml(d.d6.t, "EMS-OPS-06", p,
+        `<h2>${esc(d.d6.h[0])}</h2><p>${esc(d.d6.b[0])}</p>
+         <h2>${esc(d.d6.h[1])}</h2><p>${esc(d.d6.b[1])}</p>`)],
+      ["07_Internal_Audit_and_Management_Review_9.2_9.3.doc", wordHtml(d.d7.t, "EMS-AUD-07", p,
+        `<h2>${esc(d.d7.h[0])}</h2><p>${esc(d.d7.aud.replace("{scope}", p.scope_statement).replace("{auditor}", p.internal_auditor).replace("{date}", p.internal_audit_date))}</p>
+         <h2>${esc(d.d7.h[1])}</h2><p>${esc(d.d7.mr.replace("{date}", p.management_review_date).replace("{cb}", p.certification_body))}</p>`)],
     ];
 
     const manifestFiles = [];
@@ -274,12 +218,13 @@ ${bodyHtml}
     root.file("08_Submission_Manifest.json", JSON.stringify({
       schema: "ems-nexus-cb-submission-manifest/1.0",
       standard: "ISO 14001:2026",
+      lang: p.lang,
       generated_at: new Date().toISOString(),
       organization: p.firma,
       certification_body: p.certification_body,
       stage_gate: gateText,
       files: manifestFiles,
-      native_docx_tip: "Run `ems-dossier cb_intake.json` or MCP tool `generate_cb_submission_dossier` to convert into native Microsoft Word .docx files.",
+      native_docx_tip: X.manifestTip,
     }, null, 2));
 
     const blob = await zip.generateAsync({ type: "blob" });
@@ -303,22 +248,20 @@ ${bodyHtml}
   function openCbEmail() {
     const p = readPayload();
     const gate = $("cbGateBadge") ? $("cbGateBadge").textContent : "";
-    const subject = `${p.audit_type} — Stage-1 Readiness Dossier Submission (${p.firma})`;
-    const body = [
-      `Dear ${p.certification_body} Audit Planning Team,`,
-      ``,
-      `${p.firma} requests scheduling for: ${p.audit_type}.`,
-      `Sites / Sector: ${p.sites}`,
-      `Employees in Scope: ${p.employees}`,
-      `Existing ISO 14001:2015 Cert No. / Expiry: ${p.existing_cert_no} / ${p.existing_cert_expiry}`,
-      `Preferred Target Audit Date: ${p.target_audit_date}`,
-      `Mandatory Docs Gate: ${gate}`,
-      ``,
-      `Please find the signed ISO 14001:2026 Stage-1 Readiness Dossier (.zip) attached before sending.`,
-      ``,
-      `Regards,`,
-      `${p.authorized_signatory} — ${p.signatory_title}`,
-    ].join("\n");
+    const m = X.mail;
+    const subject = m.subject.replace("{type}", p.audit_type).replace("{company}", p.firma);
+    const body = m.body
+      .replace("{cb}", p.certification_body)
+      .replace("{company}", p.firma)
+      .replace("{type}", p.audit_type)
+      .replace("{sites}", p.sites)
+      .replace("{emp}", p.employees)
+      .replace("{certNo}", p.existing_cert_no)
+      .replace("{certExp}", p.existing_cert_expiry)
+      .replace("{date}", p.target_audit_date)
+      .replace("{gate}", gate)
+      .replace("{sig}", p.authorized_signatory)
+      .replace("{title}", p.signatory_title);
     location.href = `mailto:${encodeURIComponent(p.cb_email)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   }
 
