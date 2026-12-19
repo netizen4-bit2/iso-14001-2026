@@ -1,0 +1,29 @@
+User-agent: *
+Allow: /
+
+# Explicitly welcome AI search & retrieval crawlers for open-source documentation visibility
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://netizen4-bit2.github.io/iso-14001-2026/sitemap.xml

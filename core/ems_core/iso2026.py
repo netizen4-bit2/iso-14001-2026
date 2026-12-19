@@ -9,8 +9,8 @@ from __future__ import annotations
 from datetime import date
 
 PUBLICATION_DATE = date(2026, 4, 15)
-INITIAL_CERT_CUTOFF = date(2027, 10, 31)  # sonrasında ilk belgelendirme yalnızca 2026'ya göre
-TRANSITION_END = date(2029, 4, 30)  # 2015 belgeleri bu tarihte geçersiz olur
+INITIAL_CERT_CUTOFF = date(2027, 10, 31)  # sonrasında ilk belgelendirme yalnızca 2026'ya göre (QSI duyurusu)
+TRANSITION_END = date(2029, 4, 30)  # QSI: 30.04.2029; TÜV SÜD / IHK: 14.04.2029 — kuruluşunuzla doğrulayın
 
 # weight: geçiş hazırlığı skorundaki göreli ağırlık (1-3)
 CLAUSES: list[dict] = [
@@ -39,9 +39,9 @@ CLAUSES: list[dict] = [
      "evidence_hint": "Tedarikçi çevre değerlendirmesi, sözleşme maddeleri",
      "verification": "verified"},
     {"clause": "9.2", "clause_2015": "9.2", "change": "clarified", "weight": 1,
-     "topic": "İç tetkikte amaç, kapsam ve kriterlerin açıkça tanımlanması",
-     "evidence_hint": "Tetkik planı: amaç/kapsam/kriter alanları",
-     "verification": "unverified"},  # kullanıcı notundan; bağımsız kaynakla teyit edilmedi
+     "topic": "İç tetkikte amaç, kapsam ve kriterlerin açıkça tanımlanması ve dokümante tetkik programı",
+     "evidence_hint": "Tetkik planı/programı: amaç/kapsam/kriter alanları",
+     "verification": "partially_verified"},  # QSI & ikincil kaynaklarda geçiyor; resmî ISO metniyle teyit edin
 ]
 
 STATUS_SCORE = {"implemented": 1.0, "partial": 0.5, "missing": 0.0}

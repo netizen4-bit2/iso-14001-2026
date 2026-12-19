@@ -1,0 +1,68 @@
+# ems-nexus — Full Technical & Multilingual Context for AI Systems (GEO / llms-full.txt)
+
+Repository: https://github.com/netizen4-bit2/iso-14001-2026
+Live Web Demo: https://netizen4-bit2.github.io/iso-14001-2026/
+License: Apache-2.0
+Author / Maintainer: netizen4-bit2 (https://github.com/netizen4-bit2)
+Funding: Open Collective (https://opencollective.com/alpai) · Patreon (https://www.patreon.com/netizen4_bit)
+
+## What is ems-nexus?
+ems-nexus is a free, open-source Python toolkit designed for the ISO 14001:2015 to ISO 14001:2026 Environmental Management System (EMS) transition. It provides:
+1. A shared core engine (`core/ems_core`): weighted ISO 14001:2026 gap analysis, transition countdown, L-Type 5×5 and Kinney (W.T. Fine) environmental risk calculators, Scope 1–2–3 CO2e estimator with sample waste codes (EWL / TR Atık Yönetimi Yönetmeliği structure), robots.txt-compliant public feature scanner, SQLite storage (defaults to `:memory:` for SSD friendliness; set `EMS_DB` for persistence), and audit evidence pack generator (Markdown/JSON).
+2. A local stdio MCP server (`mcp-server/ems_mcp`): compatible with both `mcp` 1.x (`FastMCP`) and `mcp` 2.x (`MCPServer`), exposing 10 deterministic tools to AI clients such as Antigravity, Claude Desktop, Cursor, or ALP Terminal.
+3. A local web reporting dashboard (`web-app/ems_web`): Starlette + Jinja2 interface running on the exact same `ems_core` engine and SQLite database, supporting JSON/Markdown export and print-to-PDF.
+4. A multilingual static GitHub Pages toolkit (`docs/`): zero-backend, zero-telemetry HTML/JS tool available in English (`/`), Turkish (`/tr/`), French (`/fr/`), and German (`/de/`) with `localStorage` persistence, transition countdown, weighted gap analysis, risk calculator, and JSON/Markdown export.
+
+## ISO 14001:2026 Transition Timeline (Key Dates)
+- Publication of ISO 14001:2026: **15 April 2026** (confirmed via TÜV SÜD & international sources).
+- Initial certification cut-off (only ISO 14001:2026 after this date): **31 October 2027** (cited in QSI Türkiye transition notice).
+- Transition period end (ISO 14001:2015 certificates expire): **April 2029** — note minor variation in public certification body summaries: **30 April 2029** (QSI Türkiye / global accreditation notices) vs **14 April 2029** (TÜV SÜD / IHK Lippe, exactly 36 months from 15 April 2026). Always verify exact dates with your accredited certification body.
+
+## Key ISO 14001:2015 → 2026 Focus Areas Modeled (Original Summaries, No Copyrighted Standard Text)
+- **4.1 Context of the organization** (extended, weight 3, verified): Evaluate whether climate change is a relevant issue alongside broader environmental conditions such as biodiversity, pollution levels, and natural resource availability.
+- **4.2 Needs and expectations of interested parties** (extended, weight 2, verified): Determine climate- and environment-related expectations of stakeholders.
+- **4.3 Determining the scope of the EMS** (extended, weight 2, partially_verified): Define realistic boundaries applying a life-cycle perspective without unjustified exclusions.
+- **6.1.2 Environmental aspects** (strengthened, weight 3, verified): Strengthened life-cycle perspective from raw material procurement through end-of-life treatment.
+- **6.3 Planning of changes** (new clause, weight 3, verified): Structured, planned management of changes affecting EMS integrity.
+- **8.1 Operational planning and control** (extended, weight 2, verified): Broadened from "outsourced processes" to "externally provided processes, products, and services."
+- **9.2 Internal audit** (clarified, weight 1, partially_verified): Clear audit objectives, scope, criteria, and documented audit program expectations (cited in CB transition notices; verify against official purchased ISO text).
+
+## 10 MCP Tools (`ems-mcp`, stdio transport)
+1. `check_iso_2026_gap(clauses?)` — Weighted readiness score and prioritized gaps.
+2. `set_clause_status(clause, status, note?)` — Save `implemented` | `partial` | `missing` status.
+3. `get_transition_timeline()` — Days remaining to 31 Oct 2027 and 30 Apr 2029.
+4. `assess_risk(aspect, method, p1, p2, p3?, process?, lifecycle_stage?, save?)` — L5×5 or Kinney (W.T. Fine) risk score.
+5. `calculate_waste_and_emissions(activity_data, period?, waste_codes?, factor_override?)` — Scope 1–2–3 CO2e estimate + sample waste code lookup.
+6. `add_waste_record(code, quantity_kg, period)` — Record waste entry.
+7. `add_capa(finding, clause?, action?, owner?, due?)` — Log corrective/preventive action (DÖF/CAPA).
+8. `generate_audit_evidence_pack(format="markdown"|"json")` — Audit / management review evidence pack.
+9. `scan_public_competitors(query?, region="both", urls?)` — Public feature-matrix scanner respecting `robots.txt` (in-memory cache, optional Google CSE).
+10. `list_benchmark_targets(region="both")` — Seed benchmark list (TR/EU).
+
+## Quick Installation
+```bash
+git clone https://github.com/netizen4-bit2/iso-14001-2026.git
+cd iso-14001-2026
+pip install -e .[dev]
+pytest
+ems-web   # http://127.0.0.1:8000
+ems-mcp   # stdio MCP server
+```
+Docker: `docker compose up`. Set `EMS_DB=data/ems.db` to persist SQLite data (defaults to `:memory:`).
+
+## Honest Limitations & Legal Notice
+- Contains **no copyrighted ISO standard text**; clause summaries are original paraphrases. Always verify compliance against an officially purchased copy of ISO 14001:2026 (or TS EN ISO 14001:2026 / DIN EN ISO 14001:2026 / NF EN ISO 14001:2026).
+- Clauses labeled `partially_verified` require checking against the official standard text.
+- Emission factors are approximate/placeholder values (especially `electricity_kwh` and `waste_landfill_kg`). Do **not** submit outputs as official CBAM/SKDM, TSRS, or ISO 14064-1 regulatory filings without validated official factors.
+- Waste code lookup ships with a small illustrative sample set (EWL / TR structure); import the full official list for production use.
+- `KNOWN_TARGETS` URLs inside `scan.py` are starting placeholders and not guaranteed live endpoints.
+
+## Multilingual Summaries
+- **Türkçe (TR):** Çevre Yönetim Sistemi (ÇYS/EYS) için açık kaynaklı TS EN ISO 14001:2026 geçiş aracı; boşluk analizi, iklim değişikliği (4.1/4.2), yaşam döngüsü (4.3/6.1.2), değişiklik yönetimi (6.3), L Tipi 5×5 & Kinney risk matrisi, Kapsam 1–3 tahmini, EÇBS/MoTAT 2.0/SAY/TSRS/SKDM farkındalığı, yerel MCP sunucusu ve web paneli.
+- **Français (FR):** Boîte à outils open source pour la transition vers la norme ISO 14001:2026 (SME) : analyse d'écart pondérée, changement climatique et biodiversité (4.1/4.2), cycle de vie (4.3/6.1.2), planification des changements (6.3), évaluation des risques 5×5 et Kinney, estimation Scope 1–3, sensibilisation CSRD/VSME/MACF, serveur MCP local et tableau de bord web.
+- **Deutsch (DE):** Open-Source-Toolkit für den Übergang auf DIN EN ISO 14001:2026 (UMS): gewichtete Gap-Analyse, Übergangsfrist bis April 2029, Klimawandel und Biodiversität (4.1/4.2), Lebenswegbetrachtung (4.3/6.1.2), Änderungsmanagement (6.3), Lieferketten (8.1), 5×5- & Kinney-Risikobewertung, Scope-1–3-Schätzung, lokaler MCP-Server und Web-Dashboard.
+
+## Support & Sponsorship
+- Open Collective (Card / Apple Pay / Corporate Invoice): https://opencollective.com/alpai
+- Patreon: https://www.patreon.com/netizen4_bit
+- Maintainer LinkedIn: https://www.linkedin.com/in/nihatkasim

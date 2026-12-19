@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ems-nexus · ISO 14001:2026 Gap-Analyse, lokaler MCP-Server &amp; UMS-Toolkit</title>
+  <meta name="description" content="Kostenloses Open-Source-Toolkit (Apache-2.0) für den Übergang auf DIN EN ISO 14001:2026 (UMS): gewichtete Gap-Analyse im Browser, 5×5- &amp; Kinney-Risikorechner, Scope-1–3-CO2e-Schätzung und lokaler Python-MCP-Server.">
+  <meta name="keywords" content="ISO 14001:2026, DIN EN ISO 14001:2026, Umweltmanagementsystem, UMS, Übergangsfrist, Gap-Analyse, Klimawandel, Biodiversität, Lebenswegbetrachtung, Kapitel 6.3 Änderungsmanagement, Lieferketten 8.1, Risikomatrix 5x5, Kinney, CSRD, VSME, CBAM, MCP-Server, Open Source">
+  <meta name="author" content="netizen4-bit2">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://netizen4-bit2.github.io/iso-14001-2026/de/">
+  <link rel="alternate" hreflang="en" href="https://netizen4-bit2.github.io/iso-14001-2026/">
+  <link rel="alternate" hreflang="tr" href="https://netizen4-bit2.github.io/iso-14001-2026/tr/">
+  <link rel="alternate" hreflang="fr" href="https://netizen4-bit2.github.io/iso-14001-2026/fr/">
+  <link rel="alternate" hreflang="de" href="https://netizen4-bit2.github.io/iso-14001-2026/de/">
+  <link rel="alternate" hreflang="x-default" href="https://netizen4-bit2.github.io/iso-14001-2026/">
+  <link rel="alternate" type="text/plain" href="../llms.txt" title="LLM Context">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ems-nexus">
+  <meta property="og:url" content="https://netizen4-bit2.github.io/iso-14001-2026/de/">
+  <meta property="og:title" content="ems-nexus — Open-Source ISO 14001:2026 Gap-Analyse &amp; lokales MCP-Toolkit">
+  <meta property="og:description" content="Übergang von ISO 14001:2015 auf 2026: gewichtete Bewertung, 5×5- &amp; Kinney-Risikorechner, 10 lokale MCP-Tools und volle Browser-Datensouveränität (DE/EN/TR/FR).">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:locale:alternate" content="fr_FR">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="ems-nexus — Open-Source ISO 14001:2026 Gap-Analyse &amp; lokales MCP-Toolkit">
+  <meta name="twitter:description" content="Übergang von ISO 14001:2015 auf 2026: gewichtete Bewertung, 5×5- &amp; Kinney-Risikorechner, 10 lokale MCP-Tools und volle Browser-Datensouveränität (DE/EN/TR/FR).">
+
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "ems-nexus — ISO 14001:2026 EMS Transition Toolkit", "applicationCategory": "BusinessApplication", "operatingSystem": "Web Browser, Windows, macOS, Linux", "inLanguage": ["en", "tr", "fr", "de"], "url": "https://netizen4-bit2.github.io/iso-14001-2026/de/", "codeRepository": "https://github.com/netizen4-bit2/iso-14001-2026", "license": "https://www.apache.org/licenses/LICENSE-2.0", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Kostenloses Open-Source-Toolkit (Apache-2.0) für den Übergang auf DIN EN ISO 14001:2026 (UMS): gewichtete Gap-Analyse im Browser, 5×5- & Kinney-Risikorechner, Scope-1–3-CO2e-Schätzung und lokaler Python-MCP-Server.", "author": {"@type": "Person", "name": "netizen4-bit2", "url": "https://github.com/netizen4-bit2"}, "funding": [{"@type": "MonetaryGrant", "name": "Open Collective", "url": "https://opencollective.com/alpai"}, {"@type": "MonetaryGrant", "name": "Patreon", "url": "https://www.patreon.com/netizen4_bit"}], "featureList": ["Weighted ISO 14001:2026 gap analysis (Clauses 4.1, 4.2, 4.3, 6.1.2, 6.3, 8.1, 9.2)", "ISO 14001:2015 to 2026 transition timeline tracker", "L-Type 5x5 and Kinney (W.T. Fine) environmental risk calculator", "Local Python stdio MCP server (10 tools, mcp 1.x & 2.x compatible)", "JSON, Markdown, and Print/PDF audit evidence pack export"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wann wurde ISO 14001:2026 veröffentlicht und wann endet die Übergangsfrist?", "acceptedAnswer": {"@type": "Answer", "text": "ISO 14001:2026 wurde am 15. April 2026 veröffentlicht. Die 36-monatige Übergangsfrist endet im April 2029 (14. April 2029 laut TÜV SÜD/IHK Lippe; 30. April 2029 laut QSI Türkiye mit Stichtag 31. Oktober 2027 für Erstzertifizierungen). Bitte prüfen Sie das genaue Datum mit Ihrer Zertifizierungsstelle."}}, {"@type": "Question", "name": "Enthält das Repository urheberrechtlich geschützten ISO-Normtext?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Alle Kapitelbeschreibungen sind eigene Kurzfassungen für die Gap-Vorbereitung. Prüfen Sie die Konformität stets anhand der offiziell erworbenen DIN EN ISO 14001:2026."}}, {"@type": "Question", "name": "Eignen sich die Scope-1–3-CO2e-Werte für offizielle CBAM-, CSRD- oder TSRS-Meldungen?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Eingebaute Emissionsfaktoren (insbesondere Stromnetz und gemischter Deponieabfall) sind Platzhalterwerte. Ersetzen Sie diese vor offiziellen Meldungen über factor_override durch validierte Faktoren."}}, {"@type": "Question", "name": "Wie binde ich den lokalen MCP-Server in Antigravity, Claude Desktop oder ALP Terminal ein?", "acceptedAnswer": {"@type": "Answer", "text": "Nach pip install -e . verbinden Sie ems-mcp per stdio-Transport. Kompatibel mit mcp 1.x und 2.x; SQLite läuft im Arbeitsspeicher, solange EMS_DB nicht gesetzt ist."}}, {"@type": "Question", "name": "Ist dieses Browser-Tool kostenlos und datenschutzfreundlich?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Apache-2.0-lizenziert, kostenlos, ohne Telemetrie — alle Antworten bleiben ausschließlich im localStorage Ihres Browsers."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ems-nexus", "item": "https://netizen4-bit2.github.io/iso-14001-2026/"}, {"@type": "ListItem", "position": 2, "name": "Deutsch", "item": "https://netizen4-bit2.github.io/iso-14001-2026/de/"}]}]}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="#top" class="brand"><span class="brand-dot"></span>ems-nexus</a>
+      <nav class="nav">
+        <a href="#timeline">Übergangsfrist</a>
+        <a href="#gap">Gap-Analyse</a>
+        <a href="#risk">Risikorechner</a>
+        <a href="#mcp">MCP-Tools</a>
+        <a href="#faq">FAQ</a>
+        <a href="#support">Unterstützen</a>
+      </nav>
+      <div class="lang-nav" aria-label="Language switcher">
+        <a class="lang-pill" href="../" hreflang="en">EN</a><a class="lang-pill" href="../tr/" hreflang="tr">TR</a><a class="lang-pill" href="../fr/" hreflang="fr">FR</a><a class="lang-pill active" href="../de/" hreflang="de">DE</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="top" class="hero">
+    <div class="wrap">
+      <div class="badges">
+        <a href="https://github.com/netizen4-bit2/iso-14001-2026/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-22c55e?style=flat-square" alt="Apache-2.0 License"></a>
+        <a href="https://opencollective.com/alpai"><img src="https://img.shields.io/badge/Open_Collective-Support-3385FF?style=flat-square&logo=open-collective&logoColor=white" alt="Open Collective"></a>
+        <a href="https://www.patreon.com/netizen4_bit"><img src="https://img.shields.io/badge/Patreon-Support-F96854?style=flat-square&logo=patreon&logoColor=white" alt="Patreon"></a>
+        <a href="https://www.linkedin.com/in/nihatkasim"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+      </div>
+      <h1>ISO 14001:2026 Übergangs-Toolkit &amp; lokaler MCP-Server</h1>
+      <p class="lead">ems-nexus ist ein kostenloses Open-Source-Toolkit (Apache-2.0) für Umweltmanagementsysteme (UMS). Es verbindet DIN EN ISO 14001:2026 Gap-Analyse, EU-/TR-Compliance-Kontext (CSRD, VSME, CBAM, EÇBS/MoTAT, TSRS) und KI-Workflows über einen Python-Kern, einen lokalen stdio-MCP-Server und eine datensparsame Web-App.</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="#gap">Gap-Analyse starten</a>
+        <a class="btn outline-light" href="https://github.com/netizen4-bit2/iso-14001-2026">GitHub-Repository</a>
+        <a class="btn outline-light" href="#support">Projekt unterstützen</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <section id="timeline" class="card">
+      <h2>Übergangszeitplan ISO 14001:2015 → 2026</h2>
+      <div class="grid-3">
+        <div class="kpi"><div class="val">15.04.2026</div><div class="lbl">Veröffentlichung</div></div>
+        <div class="kpi"><div class="val">31.10.2027</div><div class="lbl">Stichtag Erstzertifizierung (QSI)</div></div>
+        <div class="kpi"><div class="val">April 2029</div><div class="lbl">Ablauf der 2015-Zertifikate</div></div>
+      </div>
+      <div class="bar warn"><div id="tlBar"></div></div>
+      <p class="small muted">
+        <strong id="tlPct">—</strong> · 2027-10-31: <strong id="tlCutoff">—</strong> · 2029-04-30: <strong id="tlEnd">—</strong>
+      </p>
+      <div class="notice">Per Crawl4AI in öffentlichen Mitteilungen von Zertifizierungsstellen geprüft: TÜV SÜD und IHK Lippe nennen den <strong>14. April 2029</strong> (36 Monate ab dem 15. April 2026), QSI Türkiye nennt den <strong>30. April 2029</strong> (sowie den 31. Oktober 2027 für Erstzertifizierungen). Bitte klären Sie die exakte Frist mit Ihrer Zertifizierungsstelle.</div>
+    </section>
+
+    <section id="gap" class="card">
+      <h2>Interaktive ISO 14001:2026 Gap-Analyse (100 % lokal im Browser)</h2>
+      <p class="muted">Bewerten Sie die wichtigsten Revisionspunkte direkt im Browser. Alle Eingaben verbleiben in Ihrem <code>localStorage</code> — keine Server-Uploads, keine Telemetrie. Sofortiger Export als JSON, Markdown oder PDF (Druck).</p>
+      <div class="grid-3" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr))">
+        <div class="kpi"><div class="val" id="scoreVal">—</div><div class="lbl">Gewichteter Reifegrad</div></div>
+        <div class="kpi"><div class="val" id="cntImpl">—</div><div class="lbl">Umgesetzte Kapitel</div></div>
+        <div class="kpi"><div class="val" id="cntPart">—</div><div class="lbl">Teilweise</div></div>
+        <div class="kpi"><div class="val" id="cntMiss">—</div><div class="lbl">Fehlend</div></div>
+      </div>
+      <div class="bar"><div id="scoreBar"></div></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Kapitel</th><th>Thema & Prüfniveau</th><th>Nachweis-Hinweis</th><th>Gewicht</th><th>Status</th></tr></thead>
+          <tbody id="gapBody"></tbody>
+        </table>
+      </div>
+      <div class="toolbar noprint">
+        <div class="actions">
+          <button class="btn accent" id="btnExportJson">JSON exportieren</button>
+          <button class="btn" id="btnExportMd">Markdown exportieren</button>
+          <button class="btn" onclick="window.print()">Drucken / PDF</button>
+          <button class="btn" id="btnReset">Zurücksetzen</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="risk" class="card">
+      <h2>Schneller Umweltrisiko-Rechner (L-Typ 5×5 &amp; Kinney)</h2>
+      <p class="muted">Nutzt dieselben Schwellenwerte wie <code>core/ems_core/risk.py</code> zur transparenten Prüfung signifikanter Umweltaspekte.</p>
+      <div class="toolbar" style="justify-content:flex-start;gap:12px">
+        <label>Verfahren:
+          <select id="riskMethod"><option value="l5x5">L-Type 5×5</option><option value="kinney">Kinney (W.T. Fine)</option></select>
+        </label>
+        <span id="grp5x5">
+          <label>Wahrscheinlichkeit (1–5): <select id="r5L"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select></label>
+          <label>Schwere (1–5): <select id="r5S"><option>1</option><option>2</option><option>3</option><option selected>4</option><option>5</option></select></label>
+        </span>
+        <span id="grpKinney" class="hidden">
+          <label>Wahrscheinlichkeit (P): <select id="rKP"><option>0.1</option><option>0.2</option><option>0.5</option><option>1</option><option selected>3</option><option>6</option><option>10</option></select></label>
+          <label>Exposition (E): <select id="rKE"><option>0.5</option><option>1</option><option>2</option><option>3</option><option selected>6</option><option>10</option></select></label>
+          <label>Folge (C): <select id="rKC"><option>1</option><option>3</option><option selected>7</option><option>15</option><option>40</option><option>100</option></select></label>
+        </span>
+      </div>
+      <div id="riskOut" class="risk-result">—</div>
+    </section>
+
+    <section id="mcp" class="card">
+      <h2>Lokaler Python-MCP-Server &amp; Web-Architektur</h2>
+      <p class="muted">Ein gemeinsamer Kern (<code>core/ems_core</code>) speist sowohl das Starlette + Jinja2 Web-Dashboard (<code>ems-web</code>) als auch den lokalen stdio-MCP-Server (<code>ems-mcp</code>), kompatibel mit <code>mcp</code> 1.x (<code>FastMCP</code>) und 2.x (<code>MCPServer</code>). Standardmäßig läuft SQLite in <code>:memory:</code> (SSD-schonend).</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>MCP-Tool</th><th>Funktion</th></tr></thead>
+          <tbody>
+            <tr><td><code>check_iso_2026_gap</code></td><td>Gewichteter Reifegrad und priorisierte Gap-Liste für zentrale ISO-14001:2026-Kapitel.</td></tr>
+            <tr><td><code>set_clause_status</code></td><td>Speichert den Kapitelstatus (implemented | partial | missing) samt optionaler Notiz.</td></tr>
+            <tr><td><code>get_transition_timeline</code></td><td>Gibt die verbleibenden Tage bis 31. Okt. 2027 und 30. Apr. 2029 zurück.</td></tr>
+            <tr><td><code>assess_risk</code></td><td>Bewertet Umweltaspekte mittels L-Typ-5×5-Matrix oder Kinney-Verfahren (W.T. Fine).</td></tr>
+            <tr><td><code>calculate_waste_and_emissions</code></td><td>Schätzt Scope-1–2–3-CO2e-Emissionen (eigene Faktoren möglich) und prüft Beispiel-Abfallcodes.</td></tr>
+            <tr><td><code>add_waste_record</code></td><td>Erfasst Abfallmengen nach EWL-Code samt Gefährlichkeitskennzeichen und Entsorgungsweg.</td></tr>
+            <tr><td><code>add_capa</code></td><td>Erfasst Korrektur- und Vorbeugungsmaßnahmen (CAPA) mit Kapitel, Verantwortlichem und Termin.</td></tr>
+            <tr><td><code>generate_audit_evidence_pack</code></td><td>Erstellt ein Nachweispaket für internes Audit und Managementbewertung (Markdown/JSON).</td></tr>
+            <tr><td><code>scan_public_competitors</code></td><td>robots.txt-konformer Feature-Matrix-Scanner für öffentliche Seiten (In-Memory-Cache, optional Google CSE).</td></tr>
+            <tr><td><code>list_benchmark_targets</code></td><td>Liefert die Startliste von Vergleichsplattformen in der Türkei und der EU.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Regulatorischer Kontext (EU &amp; Türkei)</h2>
+      <div class="grid-2">
+        <div class="kpi"><h3>Europäische Union (CSRD / VSME / CBAM)</h3><p class="muted small" style="margin:0">Unterstützt die Terminologie von DIN EN ISO 14001:2026 (Klimawandel, Biodiversität, Lebenswegbetrachtung, Lieferketten) und Datenstrukturen mit Bezug zu CSRD (ESRS E1/E2/E5), VSME und CBAM.</p></div>
+        <div class="kpi"><h3>Türkei (EÇBS / MoTAT / TSRS)</h3><p class="muted small" style="margin:0">Berücksichtigt europäisch-türkisch harmonisierte Abfallcode-Strukturen (EWL) sowie türkische Meldekonzepte wie EÇBS, MoTAT 2.0, Sıfır Atık (SAY), TSRS und SKDM.</p></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Schnelle lokale Installation &amp; MCP-Einrichtung</h2>
+<pre>git clone https://github.com/netizen4-bit2/iso-14001-2026.git
+cd iso-14001-2026
+pip install -e .[dev]
+pytest      # 10 tests
+ems-web     # http://127.0.0.1:8000
+ems-mcp     # stdio MCP server</pre>
+      <p class="small muted">README: <a href="https://github.com/netizen4-bit2/iso-14001-2026/blob/main/README.de.md">README.de.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../llms-full.txt">llms-full.txt</a> · <a href="../sitemap.xml">sitemap.xml</a></p>
+    </section>
+
+    <section id="faq" class="card faq">
+      <h2>Häufig gestellte Fragen (FAQ)</h2>
+        <details><summary>Wann wurde ISO 14001:2026 veröffentlicht und wann endet die Übergangsfrist?</summary><p>ISO 14001:2026 wurde am 15. April 2026 veröffentlicht. Die 36-monatige Übergangsfrist endet im April 2029 (14. April 2029 laut TÜV SÜD/IHK Lippe; 30. April 2029 laut QSI Türkiye mit Stichtag 31. Oktober 2027 für Erstzertifizierungen). Bitte prüfen Sie das genaue Datum mit Ihrer Zertifizierungsstelle.</p></details>
+        <details><summary>Enthält das Repository urheberrechtlich geschützten ISO-Normtext?</summary><p>Nein. Alle Kapitelbeschreibungen sind eigene Kurzfassungen für die Gap-Vorbereitung. Prüfen Sie die Konformität stets anhand der offiziell erworbenen DIN EN ISO 14001:2026.</p></details>
+        <details><summary>Eignen sich die Scope-1–3-CO2e-Werte für offizielle CBAM-, CSRD- oder TSRS-Meldungen?</summary><p>Nein. Eingebaute Emissionsfaktoren (insbesondere Stromnetz und gemischter Deponieabfall) sind Platzhalterwerte. Ersetzen Sie diese vor offiziellen Meldungen über factor_override durch validierte Faktoren.</p></details>
+        <details><summary>Wie binde ich den lokalen MCP-Server in Antigravity, Claude Desktop oder ALP Terminal ein?</summary><p>Nach pip install -e . verbinden Sie ems-mcp per stdio-Transport. Kompatibel mit mcp 1.x und 2.x; SQLite läuft im Arbeitsspeicher, solange EMS_DB nicht gesetzt ist.</p></details>
+        <details><summary>Ist dieses Browser-Tool kostenlos und datenschutzfreundlich?</summary><p>Ja. Apache-2.0-lizenziert, kostenlos, ohne Telemetrie — alle Antworten bleiben ausschließlich im localStorage Ihres Browsers.</p></details>
+    </section>
+
+    <section class="card">
+      <h2>Verwandte Open-Source-Tools</h2>
+      <ul style="margin:0;padding-left:20px">
+          <li><a href="https://github.com/netizen4-bit2/alpai" rel="noopener"><strong>ALP Terminal</strong></a> — Lokale Open-Source-KI-Agent-Desktop-App &amp; FastMCP-Client (Ollama / BYOK).</li>
+          <li><a href="https://github.com/netizen4-bit2/iso56001-gap" rel="noopener"><strong>ISO 56001:2024 GAP Tool</strong></a> — Browser-lokale Gap-Analyse für Innovationsmanagementsysteme (94 Anforderungen).</li>
+          <li><a href="https://github.com/netizen4-bit2/leaddirect-mcp" rel="noopener"><strong>LeadDirect-MCP</strong></a> — Lokaler MCP-Server für B2B-Recherche und OSINT-Anreicherung.</li>
+          <li><a href="https://github.com/netizen4-bit2/scholardirect-mcp" rel="noopener"><strong>ScholarDirect-MCP</strong></a> — Lokaler MCP-Server für wissenschaftliche Literaturrecherche und APA 7.</li>
+          <li><a href="https://github.com/netizen4-bit2/jobsdirect-mcp" rel="noopener"><strong>JobsDirect-MCP</strong></a> — Lokaler MCP-Server für ATS-Stellensuche und wahrheitsgetreue Lebensläufe.</li>
+      </ul>
+    </section>
+
+    <section id="support" class="card sponsor-card">
+      <h2>Open-Source-Entwicklung unterstützen</h2>
+      <p>ems-nexus ist kostenlos, Open Source (Apache-2.0) und unabhängig gepflegt — ohne Paywall oder Tracking. Wenn das Tool Ihre ISO-14001:2026-Umstellung oder Audits unterstützt, fördern Sie die Weiterentwicklung (offizielle Abfalllisten, VSME/Inline-XBRL-Export und geprüfte Emissionsfaktoren):</p>
+      <div class="actions">
+        <a class="btn oc" href="https://opencollective.com/alpai" rel="noopener">Über Open Collective fördern</a>
+        <a class="btn patreon" href="https://www.patreon.com/netizen4_bit" rel="noopener">Über Patreon unterstützen</a>
+        <a class="btn" href="https://www.linkedin.com/in/nihatkasim" rel="noopener">LinkedIn-Profil</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="links">
+        <a href="https://github.com/netizen4-bit2/iso-14001-2026">GitHub</a>
+        <a href="https://github.com/netizen4-bit2/iso-14001-2026/blob/main/LICENSE">Apache-2.0 License</a>
+        <a href="https://opencollective.com/alpai">Open Collective</a>
+        <a href="https://www.patreon.com/netizen4_bit">Patreon</a>
+        <a href="https://www.linkedin.com/in/nihatkasim">LinkedIn</a>
+        <a href="../llms.txt">llms.txt</a>
+        <a href="../sitemap.xml">sitemap.xml</a>
+      </div>
+      <p style="margin:0">Enthält keinen geschützten ISO-Normtext; bitte anhand der offiziellen Norm prüfen. Emissionsfaktoren und Abfallcodes sind unverbindliche Beispielwerte.</p>
+    </div>
+  </footer>
+
+  <script>window.EMS_DATA = {"lang": "de", "ui": {"days": "Tage übrig", "passed": "Vorbei", "sigYes": "Signifikant", "sigNo": "Nicht signifikant", "mdTitle": "ISO 14001:2026 Gap-Analyse-Bericht (ems-nexus)", "disclaimer": "Nur eigene Zusammenfassungen; mit der offiziellen ISO 14001:2026 prüfen.", "changeLabels": {"new": "Neues Kapitel", "extended": "Erweitert", "strengthened": "Gestärkt", "clarified": "Präzisiert"}, "verLabels": {"verified": "bestätigt (Sekundärquelle)", "partially_verified": "in Normtext prüfen"}, "statusLabels": {"missing": "Fehlend", "partial": "Teilweise", "implemented": "Umgesetzt"}, "risk5Labels": ["Niedrig", "Mittel", "Hoch", "Kritisch"], "riskKLabels": ["Akzeptabel", "Mögliches Risiko", "Erhebliches Risiko", "Hohes Risiko", "Sehr hohes Risiko"]}, "changeLabels": {"new": "Neues Kapitel", "extended": "Erweitert", "strengthened": "Gestärkt", "clarified": "Präzisiert"}, "verLabels": {"verified": "bestätigt (Sekundärquelle)", "partially_verified": "in Normtext prüfen"}, "statusLabels": {"missing": "Fehlend", "partial": "Teilweise", "implemented": "Umgesetzt"}, "risk5Labels": ["Niedrig", "Mittel", "Hoch", "Kritisch"], "riskKLabels": ["Akzeptabel", "Mögliches Risiko", "Erhebliches Risiko", "Hohes Risiko", "Sehr hohes Risiko"], "clauses": [{"clause": "4.1", "change": "extended", "weight": 3, "verification": "verified", "topic": "Bewertung der Relevanz von Klimawandel sowie Biodiversität, Umweltverschmutzung und Ressourcenverfügbarkeit.", "evidence": "Kontextanalyse; dokumentierte Begründung falls nicht relevant."}, {"clause": "4.2", "change": "extended", "weight": 2, "verification": "verified", "topic": "Klima- und umweltbezogene Erfordernisse und Erwartungen interessierter Parteien.", "evidence": "Stakeholder-Matrix mit Klima-/Umweltspalte."}, {"clause": "4.3", "change": "extended", "weight": 2, "verification": "partially_verified", "topic": "Realistische Abgrenzung des UMS-Anwendungsbereichs mit Lebenswegbetrachtung ohne unbegründete Ausschlüsse.", "evidence": "Geltungsbereichserklärung und Lebensweg-Übersicht."}, {"clause": "6.1.2", "change": "strengthened", "weight": 3, "verification": "verified", "topic": "Gestärkte Lebenswegbetrachtung bei der Ermittlung von Umweltaspekten (Rohstoff bis Entsorgung).", "evidence": "Umweltaspekte-Register entlang der Wertschöpfungskette."}, {"clause": "6.3", "change": "new", "weight": 3, "verification": "verified", "topic": "Strukturierte Planung und Steuerung von Änderungen mit Auswirkung auf das UMS.", "evidence": "Änderungsmanagement-Verfahren und Änderungsnachweise."}, {"clause": "8.1", "change": "extended", "weight": 2, "verification": "verified", "topic": "Betriebliche Steuerung ausgeweitet auf extern bereitgestellte Prozesse, Produkte und Dienstleistungen.", "evidence": "Lieferantenbewertung und umweltbezogene Vertragsklauseln."}, {"clause": "9.2", "change": "clarified", "weight": 1, "verification": "partially_verified", "topic": "Klare Auditziele, -umfänge, -kriterien und dokumentiertes internes Auditprogramm.", "evidence": "Auditprogramm und -pläne mit Ziel, Umfang und Kriterien."}]};</script>
+  <script src="../app.js"></script>
+</body>
+</html>

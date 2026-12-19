@@ -17,19 +17,20 @@ import httpx
 
 UA = "ems-nexus-bot/0.1 (+open-source research; respects robots.txt)"
 
-# Özellik -> eşleşme desenleri (TR + EN)
+# Özellik -> eşleşme desenleri (TR + EN + FR + DE)
 FEATURES = {
-    "iso14001": r"iso\s*14001",
-    "risk_matrix": r"risk matri|5\s*[x×]\s*5|kinney",
-    "waste_tracking": r"atık|waste",
+    "iso14001": r"iso\s*14001|umweltmanagement|système de management environnemental|\bsme\b|\bums\b",
+    "climate_lifecycle": r"iklim değişik|climate change|changement climatique|klimawandel|yaşam döngüsü|life[- ]cycle|cycle de vie|lebensweg",
+    "risk_matrix": r"risk matri|5\s*[x×]\s*5|kinney|risikomatrix|matrice des risques",
+    "waste_tracking": r"atık|waste|déchet|abfall",
     "ecbs_motat": r"e[çc]bs|motat|sıfır atık",
-    "ghg_scope": r"scope\s*[123]|kapsam\s*[123]|ghg|sera gaz",
-    "cbam_skdm": r"cbam|skdm|sınırda karbon",
+    "ghg_scope": r"scope\s*[123]|kapsam\s*[123]|ghg|sera gaz|ges\b|treibhausgas",
+    "cbam_skdm": r"cbam|skdm|macf|sınırda karbon|ajustement carbone",
     "csrd_esrs": r"csrd|esrs",
     "vsme": r"vsme",
     "tsrs": r"tsrs|tfrs|s1\b|s2\b",
     "xbrl": r"xbrl",
-    "capa": r"capa|d[öo]f|düzeltici",
+    "capa": r"capa|d[öo]f|düzeltici|action corrective|korrekturmaßnahme",
     "api_mcp": r"\bapi\b|\bmcp\b|webhook",
     "open_source": r"open[- ]source|açık kaynak|github",
 }
