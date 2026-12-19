@@ -31,6 +31,7 @@
   <link rel="stylesheet" href="../style.css">
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js" defer></script>
 </head>
 <body>
 
@@ -39,11 +40,11 @@
     <a href="#top" class="brand"><span class="brand-dot"></span>ISO 14001 · GAP</a>
     <nav class="nav">
       <a href="#guide">Guide</a>
-      <a href="#company">Entreprise</a>
-      <a href="#assessment">Évaluation</a>
+      <a href="#assessment">GAP</a>
       <a href="#summary">Synthèse</a>
-      <a href="#action-plan">Plan d&#x27;action</a>
-      <a href="#tools-sec">Risques/GES</a>
+      <a href="#action-plan">Plan</a>
+      <a href="#cb-dossier">Dossier</a>
+      <a href="#tools-sec">Risques</a>
       <a href="#mcp-sec">MCP</a>
     </nav>
     <div class="mode-switch" role="group">
@@ -84,6 +85,7 @@
     </div>
     <div class="hero-actions">
       <a href="#company" class="btn primary">Démarrer l&#x27;évaluation →</a>
+      <a href="#cb-dossier" class="btn ghost">📦 CB Submission Pack</a>
       <a href="#guide" class="btn ghost">Mode d&#x27;emploi</a>
       <div class="mode-switch">
         <button class="mbtn" data-mode="firm">🏢 Mode Entreprise</button>
@@ -183,6 +185,50 @@
     <label class="btn">📂 Charger JSON<input type="file" id="fileJson" accept=".json" hidden></label>
     <button class="btn" id="btnMail">✉ Résumé par e-mail</button>
     <button class="btn danger" id="btnReset">🗑 Réinitialiser</button>
+  </div>
+</section>
+
+
+<section id="cb-dossier" class="wrap section">
+  <div class="card" style="border:2px solid var(--brand)">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div>
+        <span class="tag rev">STAGE-1 / TRANSITION AUTOMATION</span>
+        <h2 style="margin-top:6px">Certification Body (CB) Submission Dossier Builder</h2>
+      </div>
+      <span id="cbGateBadge" class="status st-kritik">NO-GO — 0/16 ready</span>
+    </div>
+    <p class="muted">Generate a complete, ready-to-review ISO 14001:2026 Stage-1 / Transition submission archive (<code>.zip</code>) for <b>TÜV SÜD, DNV, SGS, DQS, LRQA, BSI, Bureau Veritas, TSE, or QSI</b>: 6 Word-compatible deliverables (Cover Letter, Scope/Climate 4.1–4.3, Policy/Roles 5.2–5.3, Change Mgmt SOP 6.3, Ops/Emergency 8.1–8.2, Internal Audit/Mgmt Review 9.2–9.3) + 10-sheet <code>04_Master_EMS_Registers.xlsx</code> + SHA-256 <code>08_Submission_Manifest.json</code> + <code>cb_intake.json</code> (feed into <code>ems-dossier</code> CLI or <code>ems-mcp</code> for native <code>.docx</code> files).</p>
+    <div class="form-grid" style="margin-top:14px">
+      <div class="field"><label for="cbName">Certification Body / Agency</label>
+        <select id="cbName"><option>TÜV SÜD</option><option>DNV</option><option>SGS</option><option>DQS</option><option>LRQA</option><option>BSI</option><option>Bureau Veritas</option><option>TÜV Rheinland</option><option>TÜV NORD</option><option>TSE (Türkiye)</option><option>QSI (Türkiye)</option><option>Intertek</option><option>Other / Custom</option></select>
+      </div>
+      <div class="field"><label for="cbEmail">CB Application Email</label><input id="cbEmail" type="email" placeholder="applications@registrar.example"></div>
+      <div class="field"><label for="cbAuditType">Audit Type</label>
+        <select id="cbAuditType"><option>Transition Audit (ISO 14001:2015 → ISO 14001:2026)</option><option>Initial Certification (ISO 14001:2026)</option><option>Recertification (ISO 14001:2026)</option></select>
+      </div>
+      <div class="field"><label for="cbCertNo">Existing ISO 14001:2015 Cert No.</label><input id="cbCertNo" placeholder="N/A or existing cert no."></div>
+      <div class="field"><label for="cbCertExp">Existing Cert Expiry</label><input id="cbCertExp" type="date"></div>
+      <div class="field"><label for="cbTargetDate">Target Audit Date</label><input id="cbTargetDate" type="date"></div>
+      <div class="field"><label for="cbSites">Site Address(es) &amp; NACE / Sector</label><input id="cbSites" placeholder="Full site address(es) & sector"></div>
+      <div class="field"><label for="cbSignatory">Authorized Signatory Name</label><input id="cbSignatory" placeholder="Top Management Representative"></div>
+      <div class="field"><label for="cbSigTitle">Signatory Title</label><input id="cbSigTitle" placeholder="General Manager / EMS Lead"></div>
+      <div class="field"><label for="cbAuditor">Impartial Internal Auditor (9.2)</label><input id="cbAuditor" placeholder="Name & qualification"></div>
+      <div class="field"><label for="cbAuditDate">Internal Transition Audit Date (9.2)</label><input id="cbAuditDate" type="date"></div>
+      <div class="field"><label for="cbMrDate">Management Review Date (9.3)</label><input id="cbMrDate" type="date"></div>
+      <div class="field full-row"><label for="cbScope">EMS Scope Statement (Clause 4.3 — incl. life-cycle boundaries)</label><textarea id="cbScope" placeholder="Products, services, physical sites, and life-cycle considerations..."></textarea></div>
+      <div class="field full-row"><label for="cbClimate">Climate Change &amp; Biodiversity Determination (Clause 4.1)</label><textarea id="cbClimate" placeholder="Relevant physical/transition climate risks, biodiversity & resource constraints — or documented justification if not relevant."></textarea></div>
+      <div class="field full-row"><label for="cbPolicy">Environmental Policy Statement (Clause 5.2)</label><textarea id="cbPolicy" placeholder="Optional override — defaults to tailored ISO 14001:2026 draft policy ready for signature."></textarea></div>
+    </div>
+    <h3>16 Mandatory ISO 14001:2026 Documented Information Items (Stage-1 GO / NO-GO Gate)</h3>
+    <div class="table-wrap"><table class="tbl"><thead><tr><th>Ready</th><th>ID</th><th>Kind</th><th>Clause</th><th>Required Document / Evidence Record</th></tr></thead><tbody id="cbGateBody"></tbody></table></div>
+    <div class="notice-warn"><b>Important honesty notice:</b> Automated drafts accelerate dossier assembly, but accredited Certification Bodies require <b>real verified evidence</b> (permits, meter calibrations, waste manifests/MoTAT, signed policy, internal audit results, management review minutes). Replace all <code>[TO BE COMPLETED]</code> markers and sign before sending.</div>
+    <div class="actions-row" style="margin-top:14px">
+      <button class="btn primary" id="btnCbZip">📦 Download CB Submission Dossier (.zip)</button>
+      <button class="btn" id="btnCbMail">✉ Draft Email to Certification Body</button>
+      <button class="btn" id="btnCbIntake">💾 Export Intake JSON (native .docx via CLI / MCP)</button>
+    </div>
+    <p class="small muted" style="margin-top:10px">Native Microsoft Word <code>.docx</code> CLI automation: <code>pip install -e .[dossier]</code> &amp; <code>ems-dossier cb_intake.json -o out/</code> (or MCP tool <code>generate_cb_submission_dossier</code>).</p>
   </div>
 </section>
 
@@ -316,5 +362,6 @@ ems-web    # local Starlette dashboard at http://127.0.0.1:8000</pre>
 <script>window.EMS_UI = {"locale": "fr-FR", "firmMode": "Mode Entreprise", "consMode": "Mode Consultant", "records": "Dossiers", "unnamed": "Entreprise sans nom", "active": "Actif", "openBtn": "Ouvrir", "dupBtn": "Dupliquer", "delBtn": "Supprimer", "choose": "Choisir...", "days": "jours restants", "passed": "Dépassé", "badge": "ISO 14001:2026 · APACHE-2.0", "heroEyebrow": "Système de Management Environnemental (SME) Open Source · Auto-évaluation, Audit & MCP local", "heroH1": "ISO 14001:2026", "heroSub": "Application d'analyse d'écart & Serveur MCP local", "heroLead": "Évaluez votre organisme sur les clauses 4 à 10 (36 exigences auditables, 12 évolutions clés 2026), générez vos radars de maturité et plans d'action Excel 100 % dans le navigateur, ou connectez le serveur MCP Python local à ALP Terminal, Antigravity, Claude Desktop ou Cursor.", "statLabels": ["exigences", "clauses (4–10)", "points clés 2026", "échelle de conformité"], "ctaStart": "Démarrer l'évaluation →", "ctaGuide": "Mode d'emploi", "tlH2": "Calendrier de transition ISO 14001:2015 → 2026", "guideH2": "Avant de commencer", "guideSub": "Notation de 0 à 4, priorités et confidentialité locale dans le navigateur.", "scale": [{"v": 0, "name": "ABSENT", "short": "Absent", "text": "Aucune pratique ni documentation existante.", "firmShort": "Non", "firmText": "Non mis en place."}, {"v": 1, "name": "INITIAL", "short": "Initial", "text": "Initiatives isolées sans processus systématique.", "firmShort": "Initial", "firmText": "Quelques essais non structurés."}, {"v": 2, "name": "PARTIEL", "short": "Partiel", "text": "Pratiques existantes mais incomplètes ou non documentées.", "firmShort": "Partiel", "firmText": "En partie fait, incomplet ou non écrit."}, {"v": 3, "name": "MAJORITAIRE", "short": "Majoritaire", "text": "Approche systématique ; ajustements mineurs requis.", "firmShort": "Majoritaire", "firmText": "Appliqué régulièrement et presque tout écrit."}, {"v": 4, "name": "CONFORME", "short": "Conforme", "text": "Mature, documenté, auditable et prêt pour la certification.", "firmShort": "Complet", "firmText": "Totalement appliqué, écrit et prouvable."}], "priorities": ["ÉLEVÉ", "MOYEN", "FAIBLE"], "privacyNote": "🔒 Confidentialité 100 % locale : tout reste dans localStorage, sans serveur ni traceur. Exportez le JSON vers ems-mcp (ALP Terminal / Antigravity / Claude Desktop).", "companyH2": "Informations Entreprise et Analyse", "companySub": "Affichées dans l'en-tête du rapport et l'onglet Excel.", "firmGuidance": "Choisissez l'option la plus proche de votre situation. Utilisez '?' si vous hésitez (compté comme 0 et signalé).", "fieldsFirma": [["firma", "Entreprise"], ["sektor", "Secteur"], ["calisan", "Effectif", "select", ["1–9 (Micro)", "10–49 (Petite)", "50–249 (PME)", "250–999", "1 000+"]], ["iletisim", "Contact"], ["eposta", "E-mail", "email"], ["hedefTarih", "Date cible certification", "date"], ["sistemler", "Systèmes existants", "text", "ex. ISO 9001, ISO 45001, EMAS"]], "fieldsAnaliz": [["danisman", "Auditeur / Consultant"], ["analizTarihi", "Date d'analyse", "date"], ["revizyon", "Révision", "text", "v1.0"], ["yontem", "Méthode", "text", "Revue documentaire, entretiens, observations", "wide"]], "defaultMethod": "Revue documentaire, entretiens, observations", "evalH2": "Évaluation Clauses 4–10", "firmEvalSub": "Mode Entreprise : questions simplifiées et exemples. Utilisez '?' en cas de doute.", "consEvalSub": "Mode Consultant : exigences d'audit, preuves, écarts, priorités et échéances.", "tglDetails": "Tout déplier", "onlyEmpty": "Non répondus seulement", "only2026": "Évolutions 2026 seulement (12)", "clauseShort": "Clause", "assessedLbl": "Évalués", "avgLbl": "Moy.", "noneMatch": "Aucune exigence pour ce filtre.", "hintLbl": "Indice / Exemple", "auditLbl": "Questions d'audit", "hideNote": "▲ Masquer note", "addNote": "▼ Ajouter note (optionnel)", "hideDetails": "▲ Masquer détails", "showDetails": "▼ Preuves, écart et action", "noteLbl": "Note / Document", "notePh": "Brève note ou référence...", "evLbl": "État actuel / Preuve", "evPh": "Document, enregistrement ou entretien justificatif...", "gapLbl": "Écart identifié", "gapPh": "Différence entre l'exigence et l'existant", "priLbl": "Priorité", "ownLbl": "Responsable", "actLbl": "Action recommandée", "dueLbl": "Échéance", "evWarn": "Preuve recommandée pour un score 3–4", "clearScore": "Effacer", "unsure": "Incertain", "prevClause": "← Clause précédente", "nextClause": "Clause suivante →", "goSummary": "Aller à la synthèse →", "summaryH2": "Synthèse exécutive — Préparation ISO 14001:2026", "summarySub": "Calculée automatiquement. Seuils : ≥85% Prêt · ≥60% Proche · ≥30% À travailler · <30% Critique.", "kpis": ["Conformité globale", "Score moyen (0–4)", "Évalués", "Statut global", "Confiance preuves"], "evConfHint": "Part des scores 3–4 avec preuve", "status": {"ready": "Prêt", "close": "Proche", "work": "À travailler", "critical": "Critique"}, "radarH3": "Conformité % par clause", "distH3": "Distribution des scores", "sumTblH3": "Résumé par clause", "sumHead": ["Clause", "Total", "Évalués", "Moy. (0–4)", "Score %", "", "Statut"], "totalRow": "TOTAL GÉNÉRAL", "chartCur": "Actuel %", "chartTarget": "Seuil prêt (85%)", "chartCount": "Exigences", "top3H3": "3 actions prioritaires", "top3Empty": "Aucun élément noté 0–2 pour l'instant.", "interpH3": "Interprétation de maturité", "interpNone": "Notez les exigences pour afficher votre synthèse.", "interp": {"st-hazir": "Votre SME semble prêt pour la transition/certification.", "st-yakin": "Base solide. Clôturez les écarts restants de façon planifiée.", "st-calisma": "Pratiques partielles. Structurez la documentation et les preuves.", "st-kritik": "Écarts majeurs. Priorisez les clauses 4, 6.1, 6.3 et 8.1."}, "unscoredLeft": "exigences non évaluées (résultat préliminaire).", "allScored": "Les 36 exigences sont évaluées.", "apH2": "Plan d'action — Feuille de route", "apSub": "Les éléments notés 0–2 ou avec un écart saisi apparaissent automatiquement ici.", "apKpis": ["Actions totales", "Terminées", "Avancement", "Charge (j/h)", "Coût estimé"], "apHead": ["N°", "Clause", "Score", "Priorité", "Écart", "Action recommandée", "Type", "Pilote", "Échéance", "%", "Statut", "Charge", "Coût"], "apEmpty": "Aucune action pour l'instant.", "actionTypes": ["Documentation", "Processus", "Formation", "Outil/Système", "Audit fournisseur", "Audit interne", "Autre"], "actionStatus": ["Ouvert", "En cours", "Terminé", "Annulé"], "exportH2": "Enregistrer, exporter et partager", "btnXlsx": "⬇ Télécharger Excel (.xlsx)", "btnPrint": "🖨 Imprimer / PDF", "btnJson": "💾 Sauver JSON (MCP)", "btnLoad": "📂 Charger JSON", "btnMail": "✉ Résumé par e-mail", "btnReset": "🗑 Réinitialiser", "xlsxMissing": "Impossible de charger SheetJS. Vérifiez votre connexion.", "badJson": "Fichier invalide. Sélectionnez un .json exporté par cet outil.", "delConfirm": "Supprimer définitivement ce dossier ?", "resetConfirm": "Effacer toutes les réponses de ce dossier ?", "toolsH2": "Risques environnementaux (5×5 / Kinney) & Estimateur Scope 1–3 CO₂e", "riskH3": "Matrice de risques L5×5 et Kinney (W.T. Fine)", "ghgH3": "Estimateur rapide Scope 1–3 CO₂e (indicatif)", "ghgWarn": "Facteurs indicatifs (électricité 0,45 kg/kWh, déchets 0,50 kg/kg). Ne pas utiliser pour une déclaration officielle MACF/CSRD/TSRS.", "risk5": ["Faible", "Moyen", "Élevé", "Critique"], "riskK": ["Acceptable", "Risque possible", "Risque important", "Risque élevé", "Risque très élevé"], "sigYes": "Significatif", "sigNo": "Non significatif", "mcpH2": "Serveur MCP Python local (ALP Terminal, Antigravity, Claude Desktop, Cursor)", "spH2": "Soutenir le développement open source", "spP": "ems-nexus est gratuit, open source (Apache-2.0) et indépendant. Soutenez le projet via Open Collective ou Patreon :", "modalTitle": "Dossiers enregistrés", "modalSub": "Stockés uniquement dans le localStorage du navigateur.", "newFirm": "+ Nouveau dossier Entreprise", "newCons": "+ Nouveau dossier Consultant", "close": "Fermer", "summaryTitle": "Préparation ISO 14001:2026", "apTitle": "Plan d'action ISO 14001:2026", "disclaimer": "Aucun texte protégé ISO inclus ; vérifiez avec la norme officielle. Facteurs d'émission indicatifs.", "lang": "fr"};</script>
 <script src="../data/clauses-fr.js"></script>
 <script src="../app.js"></script>
+<script src="../cb-dossier.js"></script>
 </body>
 </html>

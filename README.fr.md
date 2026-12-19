@@ -32,7 +32,7 @@ Publiée le **15 avril 2026**, la norme **ISO 14001:2026** prévoit une transiti
 
 ## 📊 Benchmark GitHub & Marché (vérifié via Crawl4AI)
 
-16/18 dépôts GitHub, logiciels SaaS, cabinets et certificateurs analysés via **Crawl4AI 0.9.5** ([`data/competitor_benchmark.json`](data/competitor_benchmark.json)) : **ems-nexus** est la seule solution open source **Apache-2.0** combinant une application web 4 langues (36 exigences Clauses 4–10, radar Chart.js, export Excel `.xlsx`, risques 5×5 & Kinney, estimation Scope 1–3) et un serveur **MCP stdio local de 13 outils** compatible **ALP Terminal (`alpai`)**, **Antigravity**, **Claude Desktop** et **Cursor**.
+16/18 dépôts GitHub, logiciels SaaS, cabinets et certificateurs analysés via **Crawl4AI 0.9.5** ([`data/competitor_benchmark.json`](data/competitor_benchmark.json)) : **ems-nexus** est la seule solution open source **Apache-2.0** combinant une application web 4 langues (36 exigences Clauses 4–10, radar Chart.js, export Excel `.xlsx`, risques 5×5 & Kinney, estimation Scope 1–3) et un serveur **MCP stdio local de 15 outils** (incluant `check_mandatory_documented_info` et `generate_cb_submission_dossier` : `.docx` + `.xlsx` 10 onglets + `.zip` pour l'organisme certificateur) compatible **ALP Terminal (`alpai`)**, **Antigravity**, **Claude Desktop** et **Cursor**.
 
 ---
 

@@ -73,9 +73,11 @@ flowchart LR
 
 ---
 
-## 🧰 13 Yerel MCP Aracı (`ems-mcp`)
+## 🧰 15 Yerel MCP Aracı (`ems-mcp`) ve Belgelendirme Dosyası Otomasyonu (`ems-dossier`)
 
-`get_full_clause_checklist`, `score_full_gap_assessment`, `check_iso_2026_gap`, `set_clause_status`, `get_transition_timeline`, `assess_risk`, `calculate_waste_and_emissions`, `add_waste_record`, `add_capa`, `generate_audit_evidence_pack`, `scan_public_competitors`, `list_benchmark_targets`, `get_competitor_benchmark`.
+`check_mandatory_documented_info`, `generate_cb_submission_dossier` (gerçek `.docx` Word + 10 sekmeli `.xlsx` Ana Kayıt + SHA-256 manifest + `.zip`), `get_full_clause_checklist`, `score_full_gap_assessment`, `check_iso_2026_gap`, `set_clause_status`, `get_transition_timeline`, `assess_risk`, `calculate_waste_and_emissions`, `add_waste_record`, `add_capa`, `generate_audit_evidence_pack`, `scan_public_competitors`, `list_benchmark_targets`, `get_competitor_benchmark`.
+
+CLI: `pip install -e .[dossier]` → `ems-dossier cb_intake.json -o out/`
 
 ---
 

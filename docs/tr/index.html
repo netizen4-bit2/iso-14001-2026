@@ -31,6 +31,7 @@
   <link rel="stylesheet" href="../style.css">
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js" defer></script>
 </head>
 <body>
 
@@ -39,11 +40,11 @@
     <a href="#top" class="brand"><span class="brand-dot"></span>ISO 14001 · GAP</a>
     <nav class="nav">
       <a href="#guide">Rehber</a>
-      <a href="#company">Firma</a>
-      <a href="#assessment">Değerlendirme</a>
+      <a href="#assessment">GAP</a>
       <a href="#summary">Özet</a>
-      <a href="#action-plan">Aksiyon</a>
-      <a href="#tools-sec">Risk/CO₂e</a>
+      <a href="#action-plan">Plan</a>
+      <a href="#cb-dossier">CB Paketi</a>
+      <a href="#tools-sec">Risk</a>
       <a href="#mcp-sec">MCP</a>
     </nav>
     <div class="mode-switch" role="group">
@@ -84,6 +85,7 @@
     </div>
     <div class="hero-actions">
       <a href="#company" class="btn primary">Değerlendirmeye başla →</a>
+      <a href="#cb-dossier" class="btn ghost">📦 CB Submission Pack</a>
       <a href="#guide" class="btn ghost">Nasıl kullanılır?</a>
       <div class="mode-switch">
         <button class="mbtn" data-mode="firm">🏢 Firma Modu</button>
@@ -183,6 +185,50 @@
     <label class="btn">📂 JSON Yükle<input type="file" id="fileJson" accept=".json" hidden></label>
     <button class="btn" id="btnMail">✉ E-posta Özeti</button>
     <button class="btn danger" id="btnReset">🗑 Kaydı Sıfırla</button>
+  </div>
+</section>
+
+
+<section id="cb-dossier" class="wrap section">
+  <div class="card" style="border:2px solid var(--brand)">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div>
+        <span class="tag rev">STAGE-1 / TRANSITION AUTOMATION</span>
+        <h2 style="margin-top:6px">Certification Body (CB) Submission Dossier Builder</h2>
+      </div>
+      <span id="cbGateBadge" class="status st-kritik">NO-GO — 0/16 ready</span>
+    </div>
+    <p class="muted">Generate a complete, ready-to-review ISO 14001:2026 Stage-1 / Transition submission archive (<code>.zip</code>) for <b>TÜV SÜD, DNV, SGS, DQS, LRQA, BSI, Bureau Veritas, TSE, or QSI</b>: 6 Word-compatible deliverables (Cover Letter, Scope/Climate 4.1–4.3, Policy/Roles 5.2–5.3, Change Mgmt SOP 6.3, Ops/Emergency 8.1–8.2, Internal Audit/Mgmt Review 9.2–9.3) + 10-sheet <code>04_Master_EMS_Registers.xlsx</code> + SHA-256 <code>08_Submission_Manifest.json</code> + <code>cb_intake.json</code> (feed into <code>ems-dossier</code> CLI or <code>ems-mcp</code> for native <code>.docx</code> files).</p>
+    <div class="form-grid" style="margin-top:14px">
+      <div class="field"><label for="cbName">Certification Body / Agency</label>
+        <select id="cbName"><option>TÜV SÜD</option><option>DNV</option><option>SGS</option><option>DQS</option><option>LRQA</option><option>BSI</option><option>Bureau Veritas</option><option>TÜV Rheinland</option><option>TÜV NORD</option><option>TSE (Türkiye)</option><option>QSI (Türkiye)</option><option>Intertek</option><option>Other / Custom</option></select>
+      </div>
+      <div class="field"><label for="cbEmail">CB Application Email</label><input id="cbEmail" type="email" placeholder="applications@registrar.example"></div>
+      <div class="field"><label for="cbAuditType">Audit Type</label>
+        <select id="cbAuditType"><option>Transition Audit (ISO 14001:2015 → ISO 14001:2026)</option><option>Initial Certification (ISO 14001:2026)</option><option>Recertification (ISO 14001:2026)</option></select>
+      </div>
+      <div class="field"><label for="cbCertNo">Existing ISO 14001:2015 Cert No.</label><input id="cbCertNo" placeholder="N/A or existing cert no."></div>
+      <div class="field"><label for="cbCertExp">Existing Cert Expiry</label><input id="cbCertExp" type="date"></div>
+      <div class="field"><label for="cbTargetDate">Target Audit Date</label><input id="cbTargetDate" type="date"></div>
+      <div class="field"><label for="cbSites">Site Address(es) &amp; NACE / Sector</label><input id="cbSites" placeholder="Full site address(es) & sector"></div>
+      <div class="field"><label for="cbSignatory">Authorized Signatory Name</label><input id="cbSignatory" placeholder="Top Management Representative"></div>
+      <div class="field"><label for="cbSigTitle">Signatory Title</label><input id="cbSigTitle" placeholder="General Manager / EMS Lead"></div>
+      <div class="field"><label for="cbAuditor">Impartial Internal Auditor (9.2)</label><input id="cbAuditor" placeholder="Name & qualification"></div>
+      <div class="field"><label for="cbAuditDate">Internal Transition Audit Date (9.2)</label><input id="cbAuditDate" type="date"></div>
+      <div class="field"><label for="cbMrDate">Management Review Date (9.3)</label><input id="cbMrDate" type="date"></div>
+      <div class="field full-row"><label for="cbScope">EMS Scope Statement (Clause 4.3 — incl. life-cycle boundaries)</label><textarea id="cbScope" placeholder="Products, services, physical sites, and life-cycle considerations..."></textarea></div>
+      <div class="field full-row"><label for="cbClimate">Climate Change &amp; Biodiversity Determination (Clause 4.1)</label><textarea id="cbClimate" placeholder="Relevant physical/transition climate risks, biodiversity & resource constraints — or documented justification if not relevant."></textarea></div>
+      <div class="field full-row"><label for="cbPolicy">Environmental Policy Statement (Clause 5.2)</label><textarea id="cbPolicy" placeholder="Optional override — defaults to tailored ISO 14001:2026 draft policy ready for signature."></textarea></div>
+    </div>
+    <h3>16 Mandatory ISO 14001:2026 Documented Information Items (Stage-1 GO / NO-GO Gate)</h3>
+    <div class="table-wrap"><table class="tbl"><thead><tr><th>Ready</th><th>ID</th><th>Kind</th><th>Clause</th><th>Required Document / Evidence Record</th></tr></thead><tbody id="cbGateBody"></tbody></table></div>
+    <div class="notice-warn"><b>Important honesty notice:</b> Automated drafts accelerate dossier assembly, but accredited Certification Bodies require <b>real verified evidence</b> (permits, meter calibrations, waste manifests/MoTAT, signed policy, internal audit results, management review minutes). Replace all <code>[TO BE COMPLETED]</code> markers and sign before sending.</div>
+    <div class="actions-row" style="margin-top:14px">
+      <button class="btn primary" id="btnCbZip">📦 Download CB Submission Dossier (.zip)</button>
+      <button class="btn" id="btnCbMail">✉ Draft Email to Certification Body</button>
+      <button class="btn" id="btnCbIntake">💾 Export Intake JSON (native .docx via CLI / MCP)</button>
+    </div>
+    <p class="small muted" style="margin-top:10px">Native Microsoft Word <code>.docx</code> CLI automation: <code>pip install -e .[dossier]</code> &amp; <code>ems-dossier cb_intake.json -o out/</code> (or MCP tool <code>generate_cb_submission_dossier</code>).</p>
   </div>
 </section>
 
@@ -316,5 +362,6 @@ ems-web    # local Starlette dashboard at http://127.0.0.1:8000</pre>
 <script>window.EMS_UI = {"locale": "tr-TR", "firmMode": "Firma Modu", "consMode": "Danışman Modu", "records": "Kayıtlar", "unnamed": "Adsız firma", "active": "Aktif", "openBtn": "Aç", "dupBtn": "Kopyala", "delBtn": "Sil", "choose": "Seçiniz", "days": "gün kaldı", "passed": "Geçti", "badge": "ISO 14001:2026 · APACHE-2.0", "heroEyebrow": "Açık Kaynak Çevre Yönetim Sistemi (ÇYS/EYS) · Öz Değerlendirme, Denetim ve Yerel MCP Aracı", "heroH1": "ISO 14001:2026", "heroSub": "GAP Analizi Web Uygulaması ve Yerel MCP Sunucusu", "heroLead": "Kuruluşunuzu Madde 4–10 (36 denetlenebilir gereklilik, 12 adet 2026 revizyon kontrol noktası) kapsamında değerlendirin; %100 tarayıcı içinde radar grafik ve Excel (.xlsx) aksiyon planı oluşturun ya da yerel Python MCP sunucusunu ALP Terminal, Antigravity, Claude Desktop veya Cursor'a bağlayın.", "statLabels": ["gereklilik", "madde (4–10)", "2026 kontrol noktası", "uyum puanı"], "ctaStart": "Değerlendirmeye başla →", "ctaGuide": "Nasıl kullanılır?", "tlH2": "ISO 14001:2015 → 2026 Geçiş Takvimi", "guideH2": "Başlamadan önce", "guideSub": "0–4 uyum puanlama ölçeği, öncelik seviyeleri ve %100 tarayıcı içi gizlilik.", "scale": [{"v": 0, "name": "MEVCUT DEĞİL", "short": "Yok", "text": "Uygulama, doküman veya farkındalık yok. Sıfırdan başlanmalı.", "firmShort": "Yok", "firmText": "Böyle bir uygulamamız henüz yok."}, {"v": 1, "name": "BAŞLANGIÇ", "short": "Başlangıç", "text": "Bireysel/dağınık çabalar var ancak sistematik süreç yok.", "firmShort": "Başlangıç", "firmText": "Dağınık çabalar var, sistematik değil."}, {"v": 2, "name": "KISMİ UYUM", "short": "Kısmen", "text": "Bazı uygulamalar var ancak eksik veya dokümante edilmemiş.", "firmShort": "Kısmen", "firmText": "Bazı uygulamalar var ama eksik/yazılı değil."}, {"v": 3, "name": "BÜYÜK ÖLÇÜDE", "short": "Büyük ölçüde", "text": "Sistematik yaklaşım ve tutarlı uygulama mevcut; küçük revizyonlar kaldı.", "firmShort": "Büyük ölçüde", "firmText": "Düzenli uygulanıyor, büyük ölçüde yazılı."}, {"v": 4, "name": "TAM UYUM", "short": "Tam", "text": "Olgun, dokümante, denetlenebilir ve belgelendirmeye hazır.", "firmShort": "Tam", "firmText": "Tamamen uygulanıyor, yazılı ve kanıtlanabilir."}], "priorities": ["YÜKSEK", "ORTA", "DÜŞÜK"], "privacyNote": "🔒 %100 tarayıcı içi gizlilik: tüm yanıtlar yalnızca localStorage'da saklanır; sunucuya gönderilmez, izleme yoktur. İndirilen JSON dosyasını doğrudan ems-mcp'ye (ALP Terminal / Antigravity / Claude Desktop) verebilirsiniz.", "companyH2": "Firma ve Analiz Bilgileri", "companySub": "Rapor başlığında ve Excel (.xlsx) kapak sayfasında kullanılır.", "firmGuidance": "Bugünkü durumunuza en yakın seçeneği işaretleyin. Emin olmadığınız sorularda '?' (Emin değilim) seçebilirsiniz; puana 0 olarak katılır ve raporda işaretlenir.", "fieldsFirma": [["firma", "Firma Adı"], ["sektor", "Sektör"], ["calisan", "Çalışan Sayısı", "select", ["1–9 (Mikro)", "10–49 (Küçük)", "50–249 (Orta)", "250–999", "1.000+"]], ["iletisim", "İletişim Kişisi"], ["eposta", "E-posta", "email"], ["hedefTarih", "Hedef Belgelendirme Tarihi", "date"], ["sistemler", "Mevcut Sistemler", "text", "ör. ISO 9001, ISO 45001, EMAS"]], "fieldsAnaliz": [["danisman", "Danışman / Tetkikçi"], ["analizTarihi", "Analiz Tarihi", "date"], ["revizyon", "Revizyon", "text", "v1.0"], ["yontem", "Yöntem", "text", "Belge incelemesi, mülakat, gözlem", "wide"]], "defaultMethod": "Belge incelemesi, mülakat, gözlem", "evalH2": "Madde 4–10 Değerlendirmesi", "firmEvalSub": "Firma Modu: Sade dilde sorular ve ipuçları. Emin olmadığınız maddeleri '?' ile işaretleyebilirsiniz.", "consEvalSub": "Danışman Modu: Denetlenebilir gereklilikler, tetkik soruları, kanıt kaydı, boşluk, öncelik ve termin.", "tglDetails": "Tüm ayrıntıları aç", "onlyEmpty": "Sadece yanıtsızlar", "only2026": "Yalnızca 2026 revizyonları (12)", "clauseShort": "Madde", "assessedLbl": "Değerlendirilen", "avgLbl": "Ort.", "noneMatch": "Seçili filtreye uygun madde yok.", "hintLbl": "İpucu / Örnek", "auditLbl": "Denetim soruları", "hideNote": "▲ Notu gizle", "addNote": "▼ Not ekle (isteğe bağlı)", "hideDetails": "▲ Ayrıntıları gizle", "showDetails": "▼ Kanıt, boşluk ve aksiyon", "noteLbl": "Not / Belge (isteğe bağlı)", "notePh": "Kısa not veya belge adı...", "evLbl": "Mevcut Durum / Kanıt", "evPh": "Hangi belge, kayıt, görüşme veya gözlem bu puanı destekliyor?", "gapLbl": "Tespit Edilen Boşluk", "gapPh": "Gereklilik ile mevcut durum arasındaki fark", "priLbl": "Öncelik", "ownLbl": "Sorumlu", "actLbl": "Önerilen Aksiyon", "dueLbl": "Hedef Tarih", "evWarn": "3–4 puan için kanıt önerilir", "clearScore": "Puanı temizle", "unsure": "Emin değilim", "prevClause": "← Önceki madde", "nextClause": "Sonraki madde →", "goSummary": "Yönetici Özeti'ne git →", "summaryH2": "Yönetici Özeti — ISO 14001:2026 Hazırlık", "summarySub": "Madde puanlarından otomatik hesaplanır. Eşikler: ≥%85 Hazır · ≥%60 Yakın · ≥%30 Çalışma Gerekli · <%30 Kritik.", "kpis": ["Genel Uyum", "Ortalama (0–4)", "Değerlendirilen", "Genel Durum", "Kanıt Güveni"], "evConfHint": "3–4 puanlarda kanıt girilme oranı", "status": {"ready": "Hazır", "close": "Yakın", "work": "Çalışma Gerekli", "critical": "Kritik"}, "radarH3": "Madde Bazında Uyum %", "distH3": "Puan Dağılımı", "sumTblH3": "Madde Özeti", "sumHead": ["Madde", "Toplam", "Yanıt", "Ort. (0–4)", "Uyum %", "", "Durum"], "totalRow": "GENEL TOPLAM", "chartCur": "Mevcut %", "chartTarget": "Hazır eşiği (%85)", "chartCount": "Gereklilik", "top3H3": "Öncelikli 3 Adım", "top3Empty": "Henüz 0–2 puanlı gereklilik yok.", "interpH3": "Olgunluk Yorumu", "interpNone": "Özet görmek için maddeleri puanlayın.", "interp": {"st-hazir": "ÇYS geçiş/belgelendirme için hazır görünüyor. Kalan maddeler sürekli iyileştirmede ele alınabilir.", "st-yakin": "Güçlü bir temel mevcut. Denetim öncesi kalan boşlukları planlı kapatın.", "st-calisma": "Kısmi uygulamalar var. Dokümantasyon ve kanıt toplamayı yapılandırın.", "st-kritik": "Temel boşluklar bulunuyor. Madde 4, 6.1, 6.3 ve 8.1 ile başlayın."}, "unscoredLeft": "gereklilik henüz puanlanmadı (ön sonuç).", "allScored": "36 gerekliliğin tamamı değerlendirildi.", "apH2": "Aksiyon Planı — Belgelendirme Yol Haritası", "apSub": "0–2 puan verilen veya boşluk yazılan maddeler otomatik buraya gelir. Durum, çaba (G/A) ve maliyeti izleyin.", "apKpis": ["Toplam Aksiyon", "Tamamlanan", "İlerleme", "Toplam Çaba (G/A)", "Toplam Maliyet"], "apHead": ["No", "Madde", "Puan", "Öncelik", "Tespit Edilen Boşluk", "Önerilen Aksiyon", "Tür", "Sorumlu", "Hedef Tarih", "%", "Durum", "Çaba", "Maliyet"], "apEmpty": "Henüz aksiyon yok. 0–2 puan verin veya boşluk girin.", "actionTypes": ["Doküman", "Süreç Tasarımı", "Eğitim", "Sistem Kurulumu", "Tedarikçi Denetimi", "İç Tetkik", "Diğer"], "actionStatus": ["Açık", "Devam Ediyor", "Tamamlandı", "İptal"], "exportH2": "Kaydet, Dışa Aktar, Paylaş", "btnXlsx": "⬇ Excel İndir (.xlsx)", "btnPrint": "🖨 Rapor Yazdır / PDF", "btnJson": "💾 JSON Kaydet (MCP uyumlu)", "btnLoad": "📂 JSON Yükle", "btnMail": "✉ E-posta Özeti", "btnReset": "🗑 Kaydı Sıfırla", "xlsxMissing": "Excel kütüphanesi (SheetJS) yüklenemedi. İnternet bağlantınızı kontrol edin.", "badJson": "Dosya okunamadı. Bu araçtan indirilen geçerli bir .json dosyası seçin.", "delConfirm": "Bu firma kaydı kalıcı olarak silinecek. Emin misiniz?", "resetConfirm": "Aktif kayıttaki tüm yanıtlar silinecek. Emin misiniz?", "toolsH2": "Çevre Riski (5×5 / Kinney) ve Hızlı Kapsam 1–3 CO₂e Hesaplayıcı", "riskH3": "L Tipi 5×5 ve Kinney (W.T. Fine) Risk Matrisi", "ghgH3": "Hızlı Kapsam 1–3 CO₂e Tahmini (Örnek Faktörler)", "ghgWarn": "Yer tutucu emisyon faktörleri (elektrik 0,45 kg/kWh, karma atık 0,50 kg/kg). Doğrulanmış faktör girmeden resmî SKDM/CSRD/TSRS beyanı olarak kullanmayın.", "risk5": ["Düşük", "Orta", "Yüksek", "Kritik"], "riskK": ["Kabul edilebilir", "Olası risk", "Önemli risk", "Yüksek risk", "Çok yüksek risk"], "sigYes": "Önemli boyut", "sigNo": "Önemli değil", "mcpH2": "Yerel Python MCP Sunucusu (ALP Terminal, Antigravity, Claude Desktop, Cursor)", "spH2": "Açık Kaynak Geliştirmeyi Destekleyin", "spP": "ems-nexus ücretsiz, açık kaynaklı (Apache-2.0) ve bağımsız olarak geliştirilmektedir. Open Collective veya Patreon üzerinden destek olabilirsiniz:", "modalTitle": "Kayıtlı Firma Değerlendirmeleri", "modalSub": "Tüm kayıtlar yalnızca bu tarayıcının localStorage alanında saklanır.", "newFirm": "+ Yeni Firma Kaydı", "newCons": "+ Yeni Danışman Kaydı", "close": "Kapat", "summaryTitle": "ISO 14001:2026 Hazırlık", "apTitle": "ISO 14001:2026 Aksiyon Planı", "disclaimer": "Telifli ISO standart metni içermez; resmî metinle doğrulayın. Emisyon faktörleri ve atık kodları örnek yer tutuculardır.", "lang": "tr"};</script>
 <script src="../data/clauses-tr.js"></script>
 <script src="../app.js"></script>
+<script src="../cb-dossier.js"></script>
 </body>
 </html>

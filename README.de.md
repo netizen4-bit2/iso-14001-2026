@@ -32,7 +32,7 @@ Veröffentlicht am **15. April 2026** — Übergangsfrist 36 Monate (**14. April
 
 ## 📊 GitHub- & Markt-Vergleich (Crawl4AI-geprüft)
 
-16/18 öffentliche GitHub-Repos, SaaS-Plattformen, Beratungen und Zertifizierer wurden mit **Crawl4AI 0.9.5** analysiert ([`data/competitor_benchmark.json`](data/competitor_benchmark.json)): **ems-nexus** vereint als einziges **Apache-2.0**-Toolkit eine mehrsprachige Browser-Web-App (36 Anforderungen Kapitel 4–10, Radardiagramm, Excel `.xlsx`, 5×5 & Kinney, Scope 1–3) mit einem **lokalen 13-Tool-stdio-MCP-Server** für **ALP Terminal (`alpai`)**, **Antigravity**, **Claude Desktop** und **Cursor**.
+16/18 öffentliche GitHub-Repos, SaaS-Plattformen, Beratungen und Zertifizierer wurden mit **Crawl4AI 0.9.5** analysiert ([`data/competitor_benchmark.json`](data/competitor_benchmark.json)): **ems-nexus** vereint als einziges **Apache-2.0**-Toolkit eine mehrsprachige Browser-Web-App (36 Anforderungen Kapitel 4–10, Radardiagramm, Excel `.xlsx`, 5×5 & Kinney, Scope 1–3) mit einem **lokalen 15-Tool-stdio-MCP-Server** (inkl. `check_mandatory_documented_info` und `generate_cb_submission_dossier` für echte `.docx` + 10-Blatt-`.xlsx` + `.zip` Zertifizierungspakete) für **ALP Terminal (`alpai`)**, **Antigravity**, **Claude Desktop** und **Cursor**.
 
 ---
 

@@ -1,7 +1,7 @@
 # ems-nexus — ISO 14001:2026 GAP Analysis Web App & Local MCP Server
 
 <p align="center">
-  <strong>Free, Open-Source (Apache-2.0) Environmental Management System (EMS) Transition Workstation — Clauses 4–10 Browser Web App (36 Requirements, Dual Firm/Consultant Modes, Radar Charts, Action Plan, Excel .xlsx Export) + 13-Tool Local Python MCP Server for ALP Terminal, Antigravity, Claude Desktop &amp; Cursor.</strong>
+  <strong>Free, Open-Source (Apache-2.0) Environmental Management System (EMS) Transition Workstation — Clauses 4–10 Browser Web App (36 Requirements, Dual Firm/Consultant Modes, Radar Charts, Action Plan, Excel .xlsx Export) + 15-Tool Local Python MCP Server for ALP Terminal, Antigravity, Claude Desktop &amp; Cursor + Stage-1 Certification Body Submission Dossier Generator (`.docx` + 10-sheet `.xlsx` + `.zip`).</strong>
 </p>
 
 <p align="center">
@@ -131,10 +131,12 @@ flowchart LR
 
 ---
 
-## 🧰 13 Local MCP Tools (`ems-mcp`)
+## 🧰 15 Local MCP Tools (`ems-mcp`)
 
 | Tool | Purpose |
 | :--- | :--- |
+| `generate_cb_submission_dossier` | **Stage-1 / Transition CB Dossier Generator:** native `.docx` Word docs + 10-sheet `.xlsx` Master Registers + SHA-256 manifest + `.zip` ready to review, sign & send to TÜV SÜD / DNV / SGS / DQS / LRQA / TSE / QSI. |
+| `check_mandatory_documented_info` | **Stage-1 GO / NO-GO Gate:** checks all 16 mandatory ISO 14001:2026 documented information items (9 documents + 7 evidence records). |
 | `get_full_clause_checklist` | Fetch full Clauses 4–10 checklist (`clause="all"\|"4".."10"`, `lang="en"\|"tr"\|"fr"\|"de"`, `revision_only=True`). |
 | `score_full_gap_assessment` | Score a `.json` export from the browser web app (overall %, clause maturity, Evidence Confidence, Top 3 gaps). |
 | `check_iso_2026_gap` | Weighted readiness check against critical 2026 transition focus clauses. |
@@ -176,6 +178,7 @@ pytest      # run automated test suite
   }
 }
 ```
+* **Native Certification Body Dossier CLI:** `pip install -e .[dossier]` → `ems-dossier cb_intake.json -o out/` (produces native `.docx` + 10-sheet `.xlsx` + SHA-256 manifest `.zip`).
 * **Optional local web dashboard:** `ems-web` → `http://127.0.0.1:8000` (or `docker compose up`).
 * **Optional Crawl4AI SEO audit:** `pip install -e .[crawl]` → `python scripts/crawl4ai_seo_audit.py`.
 

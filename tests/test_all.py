@@ -103,4 +103,36 @@ def test_mcp_tools():
     assert sc["answered"] == 2 and sc["evidence_confidence_pct"] == 100.0 and sc["top_3_priority_gaps"][0]["code"] == "6.3.1"
     bm = json.loads(server.get_competitor_benchmark())
     assert bm["sources_ok"] >= 10
+    gate = json.loads(server.check_mandatory_documented_info(json.dumps({"firma": "Acme"})))
+    assert gate["total_mandatory"] == 16 and gate["stage_gate"].startswith("NO-GO")
+
+
+def test_cb_dossier_generation(tmp_path):
+    import zipfile
+    from openpyxl import load_workbook
+    from ems_core import cb_dossier
+
+    payload = {
+        "firma": "Acme Green Manufacturing",
+        "certification_body": "TÜV SÜD",
+        "cb_email": "audit@example.com",
+        "scope_statement": "Design and manufacturing of industrial pumps at Izmir site (cradle-to-gate).",
+        "authorized_signatory": "Ada Demir",
+        "evidence_status": {d["id"]: "ready" for d in cb_dossier.MANDATORY_DOCS},
+        "answers": {"4.1.2": {"s": 4, "ev": "climate_memo.pdf"}},
+    }
+    res = cb_dossier.generate_dossier(payload, tmp_path, make_zip=True)
+    assert res["ok"] and res["stage_gate"].startswith("GO") and res["file_count"] == 8
+    zp = tmp_path / res["zip_path"].split("\\")[-1].split("/")[-1]
+    assert zp.exists()
+    with zipfile.ZipFile(zp) as zf:
+        names = zf.namelist()
+        assert any(n.endswith("00_Transmittal_Cover_Letter.docx") for n in names)
+        assert any(n.endswith("04_Master_EMS_Registers.xlsx") for n in names)
+        assert any(n.endswith("08_Submission_Manifest.json") for n in names)
+        manifest = json.loads(zf.read([n for n in names if n.endswith("08_Submission_Manifest.json")][0]))
+        assert len(manifest["files"]) == 7
+    wb = load_workbook(tmp_path / res["dossier_dir"].split("\\")[-1].split("/")[-1] / "04_Master_EMS_Registers.xlsx")
+    assert len(wb.sheetnames) == 10
+
 

@@ -33,6 +33,8 @@ ems-nexus combines:
 11. `scan_public_competitors(query="", region="both", urls=None)`
 12. `list_benchmark_targets(region="both")`
 13. `get_competitor_benchmark()`
+14. `check_mandatory_documented_info(dossier_json)` — 16-item Stage-1 GO/NO-GO gate.
+15. `generate_cb_submission_dossier(dossier_json, output_dir="cb_dossier_out")` — builds native `.docx` + 10-sheet `.xlsx` + SHA-256 manifest + `.zip` for accredited Certification Bodies.
 
 ## ISO 14001:2026 Transition Dates
 - Published: 15 April 2026.

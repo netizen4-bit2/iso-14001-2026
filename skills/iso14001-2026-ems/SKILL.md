@@ -15,6 +15,7 @@ Use this skill whenever the user asks about **ISO 14001:2026**, **TS EN ISO 1400
 3. **Environmental Risk Scoring:** Call `assess_risk` with `method="L5x5"` (1–5 × 1–5) or `method="kinney"` (P × E × C).
 4. **Waste & Emissions Estimates:** Call `calculate_waste_and_emissions`. **Mandatory caveat:** remind users that built-in emission factors (`electricity_kwh`, `waste_landfill_kg`) are approximate placeholders — never present them as official CBAM/SKDM, CSRD, or TSRS filings unless replaced via `factor_override`.
 5. **CAPA & Evidence Pack:** Log findings with `add_capa` and export structured reports with `generate_audit_evidence_pack(format="markdown"|"json")`.
+6. **Certification Body Stage-1 / Transition Submission Dossier:** Run `check_mandatory_documented_info(dossier_json)` first for the 16-item GO/NO-GO gate, then `generate_cb_submission_dossier(dossier_json, output_dir)` to build native `.docx` deliverables + 10-sheet `.xlsx` Master EMS Registers + SHA-256 manifest `.zip`. Remind the user to replace every `[TO BE COMPLETED]` placeholder, attach verified operational/permit evidence, and obtain Top Management signature before emailing any registrar.
 
 ## Copyright & Accuracy Rules
 - Never quote or fabricate verbatim copyrighted ISO 14001:2026 standard text; use original summaries only.

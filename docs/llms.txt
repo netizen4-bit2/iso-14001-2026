@@ -8,6 +8,10 @@
 - [Français](https://netizen4-bit2.github.io/iso-14001-2026/fr/): Analyse d'écart ISO 14001:2026 pour SME, CSRD/VSME/MACF.
 - [Deutsch](https://netizen4-bit2.github.io/iso-14001-2026/de/): DIN EN ISO 14001:2026 Gap-Analyse für UMS, Übergangsfrist bis April 2029.
 
+## Certification Body (CB) Submission Dossier Automation
+- Browser Builder (`.zip` with 6 Word-compatible `.doc` deliverables + 10-sheet `.xlsx` Master Registers + SHA-256 manifest + `cb_intake.json` + CB email draft) on all 4 language pages (`#cb-dossier`).
+- Native `.docx` Python automation: `pip install -e .[dossier]` → `ems-dossier cb_intake.json -o out/` (or MCP tools `check_mandatory_documented_info` & `generate_cb_submission_dossier` — 15 MCP tools total).
+
 ## Key Files & Support
 - [GitHub Repo](https://github.com/netizen4-bit2/iso-14001-2026)
 - [Full Technical Context (llms-full.txt)](https://netizen4-bit2.github.io/iso-14001-2026/llms-full.txt)

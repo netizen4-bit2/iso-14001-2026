@@ -9,7 +9,7 @@ try:  # mcp >= 2: FastMCP, MCPServer adını aldı
 except ImportError:  # mcp 1.x
     from mcp.server.fastmcp import FastMCP
 
-from ems_core import clauses_full, db, evidence, ghg, iso2026, risk, scan
+from ems_core import cb_dossier, clauses_full, db, evidence, ghg, iso2026, risk, scan
 
 mcp = FastMCP("ems-nexus")
 _con = None
@@ -157,6 +157,27 @@ def score_full_gap_assessment(assessment_json: str, lang: str = "en") -> str:
 def get_competitor_benchmark() -> str:
     """Returns the Crawl4AI-collected GitHub & Google competitor matrix and EN/TR/FR/DE SEO keywords."""
     return _j(clauses_full.load_benchmark())
+
+
+@mcp.tool()
+def check_mandatory_documented_info(dossier_json: str) -> str:
+    """Stage-1 / Transition GO/NO-GO gate checking all 16 mandatory ISO 14001:2026 documented information items."""
+    try:
+        data = json.loads(dossier_json)
+    except Exception as e:
+        return _j({"error": f"Invalid JSON: {e}"})
+    return _j(cb_dossier.check_mandatory_readiness(data))
+
+
+@mcp.tool()
+def generate_cb_submission_dossier(dossier_json: str, output_dir: str = "cb_dossier_out") -> str:
+    """Generates a real Certification Body Stage-1 / Transition submission dossier:
+    native .docx Word docs + 10-sheet .xlsx Master EMS Registers + SHA-256 manifest + .zip archive."""
+    try:
+        data = json.loads(dossier_json)
+        return _j(cb_dossier.generate_dossier(data, output_dir, make_zip=True))
+    except Exception as e:
+        return _j({"error": f"{type(e).__name__}: {e}"})
 
 
 def main():
