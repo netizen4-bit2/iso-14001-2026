@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><title>ems-nexus · ISO 14001:2026</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+ body{font-family:system-ui,sans-serif;margin:0;background:#f4f6f5;color:#1b2b24}
+ header{background:#1f5c45;color:#fff;padding:14px 24px} main{max-width:1100px;margin:auto;padding:20px}
+ .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+ .card{background:#fff;border-radius:10px;padding:16px;box-shadow:0 1px 3px #0002;margin-bottom:16px}
+ .bar{background:#dde5e1;border-radius:6px;height:18px;overflow:hidden} .bar>div{height:100%;background:#2f9e6f}
+ .bar.t>div{background:#d9822b} table{width:100%;border-collapse:collapse;font-size:14px}
+ td,th{padding:6px;border-bottom:1px solid #e3e8e5;text-align:left;vertical-align:top}
+ .implemented{color:#1b7a4f}.partial{color:#b7791f}.missing{color:#c0392b}
+ .tag{font-size:11px;background:#eee;border-radius:4px;padding:1px 5px}
+ select,input,button{padding:4px;font:inherit} a{color:#1f5c45}
+ @media print{header form,.noprint{display:none}body{background:#fff}}
+</style></head><body>
+<header><b>ems-nexus</b> · ISO 14001:2026 geçiş paneli</header>
+<main>
+<div class="grid">
+ <div class="card"><h3>Geçiş hazırlığı</h3>
+  <div style="font-size:34px;font-weight:700">%{{ gap.readiness_pct }}</div>
+  <div class="bar"><div style="width:{{ gap.readiness_pct }}%"></div></div>
+  <p class="noprint"><a href="/export/evidence.md">Kanıt paketi (MD)</a> · <a href="/export/evidence.json">JSON</a> ·
+  <a href="/api/gap">API</a> · <a href="javascript:print()">PDF (yazdır)</a></p></div>
+ <div class="card"><h3>Geçiş takvimi</h3>
+  {% set t = gap.timeline %}
+  <div class="bar t"><div style="width:{{ t.transition_elapsed_pct }}%"></div></div>
+  <p>Süre dolumu: %{{ t.transition_elapsed_pct }}</p>
+  <p>İlk belgelendirmede yalnızca 2026: <b>{{ t.initial_cert_cutoff }}</b> ({{ t.days_to_initial_cutoff }} gün)<br>
+  2015 belgeleri geçersiz: <b>{{ t.transition_end }}</b> ({{ t.days_to_transition_end }} gün)</p></div>
+ <div class="card"><h3>Emisyon (kg CO₂e)</h3>
+  {% for e in emissions %}<div>Kapsam {{ e.scope }}: {{ '%.1f'|format(e.kg) }}</div>{% else %}<p>Kayıt yok.</p>{% endfor %}</div>
+</div>
+
+<div class="card"><h3>Madde durumu</h3>
+<table><tr><th>Madde</th><th>Konu</th><th>Kanıt ipucu</th><th>Durum</th></tr>
+{% for i in gap["items"] %}<tr><td><b>{{ i.clause }}</b><br><span class="tag">{{ i.change }}</span></td>
+<td>{{ i.topic }}{% if i.verification != 'verified' %}<br><span class="tag">{{ i.verification }}</span>{% endif %}</td>
+<td>{{ i.evidence_hint }}</td>
+<td><form method="post" action="/clause"><input type="hidden" name="clause" value="{{ i.clause }}">
+<select name="status" onchange="this.form.submit()" class="{{ i.status }}">
+{% for s in ['implemented','partial','missing'] %}<option {{ 'selected' if s==i.status }}>{{ s }}</option>{% endfor %}
+</select></form></td></tr>{% endfor %}</table></div>
+
+<div class="grid">
+<div class="card"><h3>Çevre boyutu riskleri</h3>
+<table>{% for a in aspects %}<tr><td>{{ a.aspect }}</td><td>{{ a.method }} {{ a.score }}</td><td>{{ a.level }}</td></tr>
+{% else %}<tr><td>Kayıt yok</td></tr>{% endfor %}</table>
+<form method="post" action="/risk" class="noprint" style="margin-top:10px">
+<input name="aspect" placeholder="Boyut" required>
+<select name="method"><option value="l5x5">L5x5</option><option value="kinney">Kinney</option></select>
+<input name="a" size="3" placeholder="O/P" required><input name="b" size="3" placeholder="Ş/E" required>
+<input name="c" size="3" placeholder="Sonuç (Kinney)" value="1"><button>Ekle</button></form></div>
+<div class="card"><h3>Açık DÖF</h3>
+<ul>{% for c in capa %}<li>[{{ c.clause }}] {{ c.finding }}</li>{% else %}<li>Yok</li>{% endfor %}</ul></div>
+</div>
+<p style="font-size:12px;color:#667">{{ gap.disclaimer }}</p>
+</main></body></html>

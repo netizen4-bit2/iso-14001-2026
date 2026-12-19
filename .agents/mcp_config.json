@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "ems-nexus": {
+      "command": "python",
+      "args": ["-m", "ems_mcp.server"],
+      "env": {
+        "PYTHONPATH": "core;mcp-server",
+        "EMS_DB": ":memory:"
+      }
+    }
+  }
+}
