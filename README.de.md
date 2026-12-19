@@ -30,9 +30,9 @@ Veröffentlicht am **15. April 2026** — Übergangsfrist 36 Monate (**14. April
 
 ---
 
-## 📊 GitHub- & Markt-Vergleich (Crawl4AI-geprüft)
+## 📊 GitHub- & Markt-Vergleich
 
-16/18 öffentliche GitHub-Repos, SaaS-Plattformen, Beratungen und Zertifizierer wurden mit **Crawl4AI 0.9.5** analysiert ([`data/competitor_benchmark.json`](data/competitor_benchmark.json)): **ems-nexus** vereint als einziges **Apache-2.0**-Toolkit eine mehrsprachige Browser-Web-App (36 Anforderungen Kapitel 4–10, Radardiagramm, Excel `.xlsx`, 5×5 & Kinney, Scope 1–3) mit einem **lokalen 15-Tool-stdio-MCP-Server** (inkl. `check_mandatory_documented_info` und `generate_cb_submission_dossier` für echte `.docx` + 10-Blatt-`.xlsx` + `.zip` Zertifizierungspakete) für **ALP Terminal (`alpai`)**, **Antigravity**, **Claude Desktop** und **Cursor**.
+16/18 öffentliche GitHub-Repos, SaaS-Plattformen, Beratungen und Zertifizierer wurden auf Basis öffentlicher Seiten analysiert ([`data/competitor_benchmark.json`](data/competitor_benchmark.json)): **ems-nexus** vereint als einziges **Apache-2.0**-Toolkit eine mehrsprachige Browser-Web-App (36 Anforderungen Kapitel 4–10, Radardiagramm, Excel `.xlsx`, 5×5 & Kinney, Scope 1–3) mit einem **lokalen 15-Tool-stdio-MCP-Server** (inkl. `check_mandatory_documented_info` und `generate_cb_submission_dossier` für echte `.docx` + 10-Blatt-`.xlsx` + `.zip` Zertifizierungspakete) für **ALP Terminal (`alpai`)**, **Antigravity**, **Claude Desktop** und **Cursor**.
 
 ---
 
@@ -58,7 +58,6 @@ pytest
 
 * Agent-Skill enthalten: [`skills/iso14001-2026-ems/SKILL.md`](skills/iso14001-2026-ems/SKILL.md).
 * Web-Dashboard: `ems-web` (`http://127.0.0.1:8000`) oder `docker compose up`.
-* Optionaler Crawl4AI-SEO-Check: `pip install -e .[crawl]` → `python scripts/crawl4ai_seo_audit.py`.
 
 ---
 

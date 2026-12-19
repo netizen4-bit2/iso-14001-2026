@@ -41,7 +41,7 @@ ems-nexus combines:
 - Initial certification cutoff: 31 October 2027 (cited by QSI Türkiye).
 - Transition deadline: April 2029 (14 April 2029 per TÜV SÜD / IHK Lippe; 30 April 2029 per QSI Türkiye). Confirm with accredited certification body.
 
-## Crawl4AI Competitor Benchmark Summary (16/18 public sources verified)
+## Competitor Benchmark Summary (16/18 public sources reviewed)
 Covers GitHub repos (`elevate-qcs/iso-14001-2026-requirements`, `Rmilburn1980/ehs-dashboard`, `FilipposChemEng/ISO-Navigator-platform`, `edpauce/iso-agents`, `SafetyMP/Autonomous-EHS-Management`), Türkiye (`CevreApp`, `Orange Leaves Academy`), France (`TDC Sécurité`, `BlueKanGo`), Germany/EU (`Quentic`, `DQS Global`, `Manglai`), and Global (`LRQA`, `Glocal Insight`).
 
 ## Copyright & Limitations

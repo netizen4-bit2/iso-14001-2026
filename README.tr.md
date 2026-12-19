@@ -38,9 +38,9 @@ Tüm yanıtlar yalnızca tarayıcının `localStorage` alanında saklanır; sunu
 
 ---
 
-## 📊 Crawl4AI Doğrulamalı GitHub ve Pazar Kıyaslaması
+## 📊 GitHub ve Pazar Kıyaslaması
 
-18 halka açık GitHub deposu, SaaS platformu, danışmanlık ve belgelendirme kuruluşunun **16'sı Crawl4AI 0.9.5** ile taranmıştır ([`data/competitor_benchmark.json`](data/competitor_benchmark.json)):
+18 halka açık GitHub deposu, SaaS platformu, danışmanlık ve belgelendirme kuruluşunun **16'sı** halka açık sayfalar üzerinden incelenmiştir ([`data/competitor_benchmark.json`](data/competitor_benchmark.json)):
 
 | Platform / Depo | Bölge | Tür | Öne Çıkan Odak | ems-nexus Farkı |
 | :--- | :--- | :--- | :--- | :--- |
@@ -103,7 +103,6 @@ pytest
 
 * **ALP Terminal ([`alpai`](https://github.com/netizen4-bit2/alpai)):** *Ayarlar → Active MCP Servers* bölümüne depo URL'sini yapıştırın. [`skills/iso14001-2026-ems/SKILL.md`](skills/iso14001-2026-ems/SKILL.md) dosyası otomatik keşfedilir.
 * **Web paneli:** `ems-web` (`http://127.0.0.1:8000`) veya `docker compose up`.
-* **Crawl4AI SEO denetimi:** `pip install -e .[crawl]` → `python scripts/crawl4ai_seo_audit.py`.
 
 ---
 

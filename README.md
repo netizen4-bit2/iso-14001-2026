@@ -19,7 +19,7 @@
 <p align="center">
   <a href="#-live-multilingual-web-application">Live Web App</a> •
   <a href="#-why-ems-nexus">Why ems-nexus?</a> •
-  <a href="#-github--market-competitor-comparison-crawl4ai-verified">Competitor Matrix</a> •
+  <a href="#-github--market-competitor-comparison">Competitor Matrix</a> •
   <a href="#-architecture">Architecture</a> •
   <a href="#-13-local-mcp-tools-ems-mcp">MCP Tools</a> •
   <a href="#-desktop-ai-integration-alp-terminal-antigravity-claude-desktop-cursor">Desktop Setup</a> •
@@ -52,9 +52,9 @@ Most organizations are forced to choose between brittle Excel spreadsheets or co
 
 ---
 
-## 📊 GitHub & Market Competitor Comparison (Crawl4AI Verified)
+## 📊 GitHub & Market Competitor Comparison
 
-16 of 18 public GitHub repositories, SaaS platforms, consulting firms, and certification bodies were crawled live using **Crawl4AI 0.9.5** (`CacheMode.BYPASS`, public pages only; see [`data/competitor_benchmark.json`](data/competitor_benchmark.json)):
+16 of 18 public GitHub repositories, SaaS platforms, consulting firms, and certification bodies were reviewed from public pages (see [`data/competitor_benchmark.json`](data/competitor_benchmark.json)):
 
 | Platform / Repository | Region | Type | Public Focus | Key Gap vs. ems-nexus |
 | :--- | :--- | :--- | :--- | :--- |
@@ -111,7 +111,7 @@ flowchart LR
 ```
 
 * **Single Source of Truth:** [`data/clauses_4_10.json`](data/clauses_4_10.json) feeds both the Python core (`ems_core` / `ems-mcp`) and the 4 browser JS bundles (`docs/data/clauses-{en,tr,fr,de}.js`).
-* **SSD-Friendly Default:** SQLite runs in `:memory:` by default; set `EMS_DB=data/ems.db` to persist records. Crawl4AI audit uses `CacheMode.BYPASS`.
+* **SSD-Friendly Default:** SQLite runs in `:memory:` by default; set `EMS_DB=data/ems.db` to persist records.
 
 ---
 
@@ -149,7 +149,7 @@ flowchart LR
 | `generate_audit_evidence_pack` | Generate internal audit / management review pack (`markdown` \| `json`). |
 | `scan_public_competitors` | `robots.txt`-compliant public feature scanner (in-memory cache; optional Google CSE). |
 | `list_benchmark_targets` | Return TR, EU, and GitHub benchmark targets. |
-| `get_competitor_benchmark` | Return the Crawl4AI-collected competitor matrix & EN/TR/FR/DE SEO keywords. |
+| `get_competitor_benchmark` | Return the public competitor matrix & EN/TR/FR/DE SEO keywords. |
 
 ---
 
@@ -180,7 +180,6 @@ pytest      # run automated test suite
 ```
 * **Native Certification Body Dossier CLI:** `pip install -e .[dossier]` → `ems-dossier cb_intake.json -o out/` (produces native `.docx` + 10-sheet `.xlsx` + SHA-256 manifest `.zip`).
 * **Optional local web dashboard:** `ems-web` → `http://127.0.0.1:8000` (or `docker compose up`).
-* **Optional Crawl4AI SEO audit:** `pip install -e .[crawl]` → `python scripts/crawl4ai_seo_audit.py`.
 
 ---
 

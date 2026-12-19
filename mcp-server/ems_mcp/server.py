@@ -155,7 +155,7 @@ def score_full_gap_assessment(assessment_json: str, lang: str = "en") -> str:
 
 @mcp.tool()
 def get_competitor_benchmark() -> str:
-    """Returns the Crawl4AI-collected GitHub & Google competitor matrix and EN/TR/FR/DE SEO keywords."""
+    """Returns the public GitHub & web competitor matrix and EN/TR/FR/DE SEO keywords."""
     return _j(clauses_full.load_benchmark())
 
 
