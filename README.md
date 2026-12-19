@@ -48,7 +48,7 @@ Launch directly in your browser — **no installation, no account, no Docker, ze
 * **Initial certification cutoff:** **31 October 2027** (cited in QSI Türkiye transition notice).
 * **Transition deadline:** **April 2029** — public certification body summaries note **30 April 2029** (QSI Türkiye) or **14 April 2029** (TÜV SÜD / IHK Lippe, 36 months from 15 April 2026). Confirm your exact audit window with your accredited certification body.
 
-Most organizations are forced to choose between brittle Excel spreadsheets or costly closed-source EHS/ESG suites. **ems-nexus** combines the full browser-local usability of **[iso56001-gap](https://github.com/netizen4-bit2/iso56001-gap)** with a **local-first Python FastMCP / MCPServer engine** designed for **ALP Terminal (`alpai`)**, **Antigravity**, **Claude Desktop**, and **Cursor** — bridging **Türkiye (EÇBS, MoTAT 2.0, SAY, TSRS, SKDM)** and **EU (CSRD/ESRS, VSME, CBAM/MACF)** sustainability frameworks under one **Apache-2.0** license.
+Most organizations are forced to choose between brittle Excel spreadsheets or costly closed-source EHS/ESG suites. **ems-nexus** combines a **full browser-local GAP analysis &amp; certification-readiness web app** with a **local-first Python FastMCP / MCPServer engine** designed for **ALP Terminal (`alpai`)**, **Antigravity**, **Claude Desktop**, and **Cursor** — bridging **Türkiye (EÇBS, MoTAT 2.0, SAY, TSRS, SKDM)** and **EU (CSRD/ESRS, VSME, CBAM/MACF)** sustainability frameworks under one **Apache-2.0** license.
 
 ---
 
@@ -117,7 +117,7 @@ flowchart LR
 
 ## ✨ Key Features
 
-### 1. Full Browser Web App (`docs/` — same UX standard as `iso56001-gap`)
+### 1. Full Browser Web App (`docs/` — zero-server, 100% browser-local)
 * **Complete Clauses 4–10 Coverage:** 36 auditable requirements across all 7 clauses (27 subclauses), including **12 explicit 2026 revision checkpoints** (`4.1.2`, `4.1.3`, `4.2.2`, `4.3.1`, `6.1.2.1`, `6.1.4.1`, `6.3.1`, `6.3.2`, `8.1.2`, `8.1.3`, `9.2.1`, `9.2.2`).
 * **Dual Mode UX:** **Firm Mode** (plain language, hints, `? Not Sure`) & **Consultant Mode** (auditor requirements, audit prompts, evidence logging, gaps, priorities, owners, target dates).
 * **Executive Summary & Charts:** 5 KPIs (**Overall Compliance %, Average 0–4, Assessed X/36, Status, Evidence Confidence %**), **Chart.js Radar & Score Distribution charts**, **Top 3 Priority Actions**, and **Maturity Interpretation**.
@@ -209,7 +209,6 @@ Public certification body notices differ slightly: TÜV SÜD & IHK Lippe cite **
 | Project | Description |
 | :--- | :--- |
 | **[ALP Terminal (`alpai`)](https://github.com/netizen4-bit2/alpai)** | Open-source local AI agent desktop app & FastMCP client (Ollama / BYOK). |
-| **[ISO 56001:2024 GAP Tool](https://github.com/netizen4-bit2/iso56001-gap)** | Browser-local Innovation Management System gap analysis (94 requirements). |
 | **[LeadDirect-MCP](https://github.com/netizen4-bit2/leaddirect-mcp)** | Local MCP server for B2B lead discovery & OSINT enrichment. |
 | **[ScholarDirect-MCP](https://github.com/netizen4-bit2/scholardirect-mcp)** | Local MCP server for verified academic literature & APA-7 workflows. |
 | **[JobsDirect-MCP](https://github.com/netizen4-bit2/jobsdirect-mcp)** | Local MCP server for ATS job discovery & truthful resume tailoring. |

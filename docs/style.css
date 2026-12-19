@@ -1,4 +1,4 @@
-/* ems-nexus ISO 14001:2026 GAP Analysis Web App — inspired by iso56001-gap UX, emerald EMS palette */
+/* ems-nexus ISO 14001:2026 GAP Analysis Web App — emerald EMS palette */
 :root {
   --bg: #f3f7f5; --card: #ffffff; --ink: #162620; --muted: #50665c; --line: #d8e4de;
   --surface: #edf4f0; --topbar: rgba(255,255,255,.94); --tbl-total: #e9f2ed;

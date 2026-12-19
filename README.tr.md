@@ -34,7 +34,7 @@ Tüm yanıtlar yalnızca tarayıcının `localStorage` alanında saklanır; sunu
 
 **ISO 14001:2026**, **15 Nisan 2026**'da yayımlanarak 36 aylık geçiş sürecini başlattı (**31 Ekim 2027** ilk belgelendirme sınırı — QSI Türkiye; **Nisan 2029** geçiş sonu: QSI **30 Nisan 2029**, TÜV SÜD / IHK Lippe **14 Nisan 2029**).
 
-`ems-nexus`, **[iso56001-gap](https://github.com/netizen4-bit2/iso56001-gap)** deneyimini **ISO 14001:2026**'ya taşır ve **Türkiye (EÇBS, MoTAT 2.0, Sıfır Atık/SAY, TSRS, SKDM)** ile **AB (CSRD/ESRS, VSME, CBAM/MACF)** mevzuat farkındalığını tek Python çekirdeğinde + yerel MCP sunucusunda birleştirir.
+`ems-nexus`, tarayıcı tabanlı tam kapsamlı **ISO 14001:2026 GAP analizi ve belgelendirme hazırlık deneyimini** **Türkiye (EÇBS, MoTAT 2.0, Sıfır Atık/SAY, TSRS, SKDM)** ve **AB (CSRD/ESRS, VSME, CBAM/MACF)** mevzuat farkındalığıyla tek Python çekirdeğinde + yerel MCP sunucusunda birleştirir.
 
 ---
 

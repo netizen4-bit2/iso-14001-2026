@@ -16,5 +16,5 @@
 - [GitHub Repo](https://github.com/netizen4-bit2/iso-14001-2026)
 - [Full Technical Context (llms-full.txt)](https://netizen4-bit2.github.io/iso-14001-2026/llms-full.txt)
 - [Competitor Benchmark JSON (Crawl4AI)](https://github.com/netizen4-bit2/iso-14001-2026/blob/main/data/competitor_benchmark.json)
-- [ALP Terminal (`alpai`)](https://github.com/netizen4-bit2/alpai) · [ISO 56001 GAP](https://github.com/netizen4-bit2/iso56001-gap)
+- [ALP Terminal (`alpai`)](https://github.com/netizen4-bit2/alpai)
 - Sponsor: [Open Collective](https://opencollective.com/alpai) · [Patreon](https://www.patreon.com/netizen4_bit)
