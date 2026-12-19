@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ems-nexus · ISO 14001:2026 geçiş aracı</title>
+<style>
+ body{font-family:system-ui,sans-serif;margin:0;background:#f4f6f5;color:#1b2b24;line-height:1.5}
+ header{background:#1f5c45;color:#fff;padding:28px 24px} main{max-width:900px;margin:auto;padding:20px}
+ .card{background:#fff;border-radius:10px;padding:16px;box-shadow:0 1px 3px #0002;margin-bottom:16px}
+ .bar{background:#dde5e1;border-radius:6px;height:18px;overflow:hidden}.bar>div{height:100%;background:#2f9e6f}
+ table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:6px;border-bottom:1px solid #e3e8e5;text-align:left}
+ code,pre{background:#eef2f0;border-radius:4px;padding:2px 5px} pre{padding:10px;overflow:auto} a{color:#1f5c45}
+ .tag{font-size:11px;background:#eee;border-radius:4px;padding:1px 5px}
+</style></head><body>
+<header><h1 style="margin:0">ems-nexus</h1>
+<div>ISO 14001:2026 geçişi için yerel MCP sunucusu + web raporlama · Apache-2.0 ·
+<a style="color:#cfe" href="https://github.com/netizen4-bit2/iso-14001-2026">GitHub</a></div></header>
+<main>
+<div class="card"><h3>Geçiş takvimi</h3>
+<div class="bar"><div id="tl"></div></div>
+<p id="tltxt"></p></div>
+
+<div class="card"><h3>Tarayıcıda gap analizi (demo)</h3>
+<p>Verileriniz tarayıcıdan çıkmaz. Tam sürüm (risk, emisyon, DÖF, kanıt paketi) için depoyu kurun.</p>
+<table id="t"><tr><th>Madde</th><th>Konu</th><th>Durum</th></tr></table>
+<h2 id="score" style="margin-bottom:4px"></h2><div class="bar"><div id="sc"></div></div></div>
+
+<div class="card"><h3>Kurulum</h3>
+<pre>git clone https://github.com/netizen4-bit2/iso-14001-2026
+cd iso-14001-2026
+pip install -e .[dev]
+ems-web    # http://127.0.0.1:8000
+ems-mcp    # stdio MCP sunucusu</pre>
+<p style="font-size:13px;color:#566">Standart tam metni içermez; resmî metinle doğrulayın. Emisyon faktörleri ve atık tablosu yaklaşıktır/örnektir.
+<code>unverified</code> ve <code>partially_verified</code> maddeler bağımsız kaynakla tam teyit edilmemiştir.</p></div>
+</main>
+<script>
+const C=[
+ ["4.1","İklim değişikliğinin ilgili husus olup olmadığı; diğer çevresel koşullar",3,"verified"],
+ ["4.2","İlgili tarafların iklim/çevresel beklentileri",2,"verified"],
+ ["4.3","Kapsamda yaşam döngüsü bakış açısı",2,"partially_verified"],
+ ["6.1.2","Çevresel boyutlarda güçlendirilmiş yaşam döngüsü yaklaşımı",3,"verified"],
+ ["6.3","Değişikliklerin planlı yönetimi (yeni)",3,"verified"],
+ ["8.1","Dışarıdan sağlanan süreç/ürün/hizmetlerin kontrolü",2,"verified"],
+ ["9.2","İç tetkikte amaç, kapsam, kriter",1,"unverified"]];
+const S={implemented:1,partial:.5,missing:0},st={};
+const t=document.getElementById("t");
+C.forEach(c=>{st[c[0]]="missing";const r=t.insertRow();
+ r.innerHTML=`<td><b>${c[0]}</b></td><td>${c[1]}${c[3]!="verified"?` <span class="tag">${c[3]}</span>`:""}</td>
+ <td><select data-c="${c[0]}"><option>missing</option><option>partial</option><option>implemented</option></select></td>`});
+t.addEventListener("change",e=>{st[e.target.dataset.c]=e.target.value;calc()});
+function calc(){let g=0,w=0;C.forEach(c=>{g+=S[st[c[0]]]*c[2];w+=c[2]});
+ const p=(100*g/w).toFixed(1);score.textContent="Hazırlık: %"+p;sc.style.width=p+"%"}
+calc();
+const a=new Date("2026-04-15"),b=new Date("2029-04-30"),n=new Date(),d=86400000;
+const pc=Math.max(0,Math.min(100,100*(n-a)/(b-a)));tl.style.width=pc.toFixed(1)+"%";
+tltxt.textContent=`Süre dolumu %${pc.toFixed(1)} · 31.10.2027 sonrası ilk belgelendirme yalnızca 2026 (${Math.ceil((new Date("2027-10-31")-n)/d)} gün) · 2015 belgeleri 30.04.2029'da geçersiz (${Math.ceil((b-n)/d)} gün)`;
+</script></body></html>
