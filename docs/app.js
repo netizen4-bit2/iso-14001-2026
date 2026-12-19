@@ -499,7 +499,7 @@
       const el = Math.max(0, Number($("#gElec").value) || 0) * 0.45;
       const ws = Math.max(0, Number($("#gWaste").value) || 0) * 0.50;
       const totT = (ng + dl + el + ws) / 1000;
-      ghgOut.textContent = `Scope 1: ${(ng + dl).toFixed(1)} kg · Scope 2: ${el.toFixed(1)} kg · Scope 3: ${ws.toFixed(1)} kg · Total ≈ ${totT.toFixed(3)} t CO₂e`;
+      ghgOut.textContent = `${UI.scopeLbl || "Scope"} 1: ${(ng + dl).toFixed(1)} kg · ${UI.scopeLbl || "Scope"} 2: ${el.toFixed(1)} kg · ${UI.scopeLbl || "Scope"} 3: ${ws.toFixed(1)} kg · ${UI.ghgTotalLbl || "Total"} ≈ ${totT.toFixed(3)} t CO₂e`;
     }
     ["gGas", "gDiesel", "gElec", "gWaste"].forEach(id => { const el = document.getElementById(id); if (el) el.addEventListener("input", calcGhg); });
     calcGhg();
@@ -532,7 +532,7 @@
     $("#recordsList").addEventListener("click", e => {
       const row = e.target.closest(".rec-row"); if (!row) return; const id = row.dataset.id;
       if (e.target.classList.contains("rec-open")) { state = store.records.find(r => r.id === id); store.activeId = id; saveNow(); renderModeUI(); renderForms(); refreshAll(true); $("#recordsModal").hidden = true; }
-      else if (e.target.classList.contains("rec-dup")) { const src = store.records.find(r => r.id === id); const cp = normalizeRec(JSON.parse(JSON.stringify(src))); cp.id = uid(); cp.info.firma = (cp.info.firma || UI.unnamed) + " (Copy)"; store.records.unshift(cp); store.activeId = cp.id; state = cp; saveNow(); renderModeUI(); renderForms(); refreshAll(true); renderRecordsList(); }
+      else if (e.target.classList.contains("rec-dup")) { const src = store.records.find(r => r.id === id); const cp = normalizeRec(JSON.parse(JSON.stringify(src))); cp.id = uid(); cp.info.firma = (cp.info.firma || UI.unnamed) + " " + (UI.copySuffix || "(Copy)"); store.records.unshift(cp); store.activeId = cp.id; state = cp; saveNow(); renderModeUI(); renderForms(); refreshAll(true); renderRecordsList(); }
       else if (e.target.classList.contains("rec-del")) { if (store.records.length > 1 && confirm(UI.delConfirm)) { store.records = store.records.filter(r => r.id !== id); if (state.id === id) { state = store.records[0]; store.activeId = state.id; } saveNow(); renderModeUI(); renderForms(); refreshAll(true); renderRecordsList(); } }
     });
     $("#clauseTabs").addEventListener("click", e => { const t = e.target.closest(".tab"); if (!t) return; state.ui.clause = t.dataset.c; save(); renderTabs(); renderClause(); });

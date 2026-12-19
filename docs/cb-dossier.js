@@ -1,40 +1,45 @@
 /* ems-nexus ISO 14001:2026 Certification Body (CB) Stage-1 / Transition Dossier Builder
-   100% browser-local: generates Word-compatible .doc deliverables + 10-sheet .xlsx Master Registers
-   + SHA-256 08_Submission_Manifest.json + cb_intake.json inside one downloadable .zip archive.
-   For native .docx output, feed cb_intake.json to `ems-dossier` CLI or `ems-mcp`. */
+   Localized via window.EMS_CB_I18N (EN / TR / FR / DE). 100% browser-local. */
 (function () {
   "use strict";
 
   const CB_KEY = "ems-nexus-cb-dossier-v1";
-  const MANDATORY = [
-    ["DOC-01", "document", "4.3", "EMS Scope Statement (boundaries & life-cycle)", true],
-    ["DOC-02", "document", "5.2", "Environmental Policy (signed by Top Management)", false],
-    ["DOC-03", "document", "6.1.1 / 6.1.4", "Risks & Opportunities Register (incl. climate)", true],
-    ["DOC-04", "document", "6.1.2", "Significant Aspects & Life-Cycle Register", true],
-    ["DOC-05", "document", "6.1.3", "Compliance Obligations / Legal Register", false],
-    ["DOC-06", "document", "6.2", "Environmental Objectives, KPIs & Plans", false],
-    ["DOC-07", "document", "6.3", "Planning of Changes / MoC Procedure", true],
-    ["DOC-08", "document", "8.1", "Operational Controls (incl. external providers)", true],
-    ["DOC-09", "document", "8.2", "Emergency Preparedness & Response Plan", false],
-    ["REC-01", "evidence", "7.2", "Competence & Training Evidence", false],
-    ["REC-02", "evidence", "7.4", "Internal & External Communication Evidence", false],
-    ["REC-03", "evidence", "9.1.1", "Monitoring, Measurement & Calibration Records", false],
-    ["REC-04", "evidence", "9.1.2", "Legal Compliance Evaluation Records", false],
-    ["REC-05", "evidence", "9.2", "Internal Audit Program (objectives/criteria) & Results", true],
-    ["REC-06", "evidence", "9.3", "Management Review Minutes & Sign-Off", false],
-    ["REC-07", "evidence", "10.2", "Nonconformity, Root-Cause & CAPA Records", false],
-  ];
+  const T = window.EMS_CB_I18N || {
+    docKind: "document",
+    evKind: "evidence",
+    goLabel: "GO",
+    nogoLabel: "NO-GO",
+    readyWord: "ready",
+    readyUpper: "READY",
+    fillHint: "(+ fill required fields)",
+    libError: "Required export libraries (JSZip / SheetJS) failed to load. Check internet connection.",
+    mandatory: [
+      ["DOC-01", "document", "4.3", "EMS Scope Statement (boundaries & life-cycle)", true],
+      ["DOC-02", "document", "5.2", "Environmental Policy (signed by Top Management)", false],
+      ["DOC-03", "document", "6.1.1 / 6.1.4", "Risks & Opportunities Register (incl. climate)", true],
+      ["DOC-04", "document", "6.1.2", "Significant Aspects & Life-Cycle Register", true],
+      ["DOC-05", "document", "6.1.3", "Compliance Obligations / Legal Register", false],
+      ["DOC-06", "document", "6.2", "Environmental Objectives, KPIs & Plans", false],
+      ["DOC-07", "document", "6.3", "Planning of Changes / MoC Procedure", true],
+      ["DOC-08", "document", "8.1", "Operational Controls (incl. external providers)", true],
+      ["DOC-09", "document", "8.2", "Emergency Preparedness & Response Plan", false],
+      ["REC-01", "evidence", "7.2", "Competence & Training Evidence", false],
+      ["REC-02", "evidence", "7.4", "Internal & External Communication Evidence", false],
+      ["REC-03", "evidence", "9.1.1", "Monitoring, Measurement & Calibration Records", false],
+      ["REC-04", "evidence", "9.1.2", "Legal Compliance Evaluation Records", false],
+      ["REC-05", "evidence", "9.2", "Internal Audit Program (objectives/criteria) & Results", true],
+      ["REC-06", "evidence", "9.3", "Management Review Minutes & Sign-Off", false],
+      ["REC-07", "evidence", "10.2", "Nonconformity, Root-Cause & CAPA Records", false],
+    ],
+  };
 
+  const MANDATORY = T.mandatory;
   const $ = id => document.getElementById(id);
   const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
   const today = () => new Date().toISOString().slice(0, 10);
 
-  function load() {
-    try { return JSON.parse(localStorage.getItem(CB_KEY)) || {}; } catch (_) { return {}; }
-  }
-  function save(d) {
-    try { localStorage.setItem(CB_KEY, JSON.stringify(d)); } catch (_) {}
-  }
+  function load() { try { return JSON.parse(localStorage.getItem(CB_KEY)) || {}; } catch (_) { return {}; } }
+  function save(d) { try { localStorage.setItem(CB_KEY, JSON.stringify(d)); } catch (_) {} }
 
   let data = load();
   if (!data.evidence_status) data.evidence_status = {};
@@ -92,10 +97,11 @@
     body.innerHTML = MANDATORY.map(([id, kind, clause, title, rev]) => {
       const checked = data.evidence_status[id] === "ready";
       if (checked) ready++;
+      const kindTxt = kind === "document" ? T.docKind : T.evKind;
       return `<tr>
         <td><input type="checkbox" data-cbdoc="${id}" ${checked ? "checked" : ""}></td>
         <td><b>${id}</b></td>
-        <td><span class="tag chip">${kind}</span></td>
+        <td><span class="tag chip">${esc(kindTxt)}</span></td>
         <td>${esc(clause)}${rev ? ' <span class="tag rev">2026</span>' : ""}</td>
         <td>${esc(title)}</td>
       </tr>`;
@@ -106,8 +112,8 @@
     const go = ready === MANDATORY.length && companyOk && scopeOk && sigOk;
     badge.className = "status " + (go ? "st-hazir" : ready >= 10 ? "st-calisma" : "st-kritik");
     badge.textContent = go
-      ? `GO — ${ready}/${MANDATORY.length} READY`
-      : `NO-GO — ${ready}/${MANDATORY.length} ready${(!companyOk || !scopeOk || !sigOk) ? " (+ fill required fields)" : ""}`;
+      ? `${T.goLabel} — ${ready}/${MANDATORY.length} ${T.readyUpper}`
+      : `${T.nogoLabel} — ${ready}/${MANDATORY.length} ${T.readyWord}${(!companyOk || !scopeOk || !sigOk) ? " " + T.fillHint : ""}`;
   }
 
   function wordHtml(title, docId, p, bodyHtml) {
@@ -131,7 +137,7 @@ ${bodyHtml}
 </body></html>`;
   }
 
-  function buildXlsxBytes(p, readyCount, gateText) {
+  function buildXlsxBytes(p, gateText) {
     const wb = XLSX.utils.book_new();
     const add = (name, aoa, widths) => {
       const ws = XLSX.utils.aoa_to_sheet(aoa);
@@ -209,7 +215,7 @@ ${bodyHtml}
   }
 
   async function downloadZip() {
-    if (!window.JSZip || !window.XLSX) { alert("Required export libraries (JSZip / SheetJS) failed to load. Check internet connection."); return; }
+    if (!window.JSZip || !window.XLSX) { alert(T.libError); return; }
     const p = readPayload();
     const readyCount = MANDATORY.filter(([id]) => data.evidence_status[id] === "ready").length;
     const gateText = $("cbGateBadge") ? $("cbGateBadge").textContent : `${readyCount}/${MANDATORY.length}`;
@@ -257,16 +263,15 @@ ${bodyHtml}
       root.file(name, bytes);
       manifestFiles.push({ name, bytes: bytes.length, sha256: await sha256Hex(bytes) });
     }
-    const xlsxBytes = buildXlsxBytes(p, readyCount, gateText);
+    const xlsxBytes = buildXlsxBytes(p, gateText);
     root.file("04_Master_EMS_Registers.xlsx", xlsxBytes);
     manifestFiles.push({ name: "04_Master_EMS_Registers.xlsx", bytes: xlsxBytes.length, sha256: await sha256Hex(xlsxBytes) });
 
-    const intakeJson = JSON.stringify(p, null, 2);
-    const intakeBytes = enc.encode(intakeJson);
+    const intakeBytes = enc.encode(JSON.stringify(p, null, 2));
     root.file("cb_intake.json", intakeBytes);
     manifestFiles.push({ name: "cb_intake.json", bytes: intakeBytes.length, sha256: await sha256Hex(intakeBytes) });
 
-    const manifest = {
+    root.file("08_Submission_Manifest.json", JSON.stringify({
       schema: "ems-nexus-cb-submission-manifest/1.0",
       standard: "ISO 14001:2026",
       generated_at: new Date().toISOString(),
@@ -275,8 +280,7 @@ ${bodyHtml}
       stage_gate: gateText,
       files: manifestFiles,
       native_docx_tip: "Run `ems-dossier cb_intake.json` or MCP tool `generate_cb_submission_dossier` to convert into native Microsoft Word .docx files.",
-    };
-    root.file("08_Submission_Manifest.json", JSON.stringify(manifest, null, 2));
+    }, null, 2));
 
     const blob = await zip.generateAsync({ type: "blob" });
     const a = document.createElement("a");
@@ -310,7 +314,7 @@ ${bodyHtml}
       `Preferred Target Audit Date: ${p.target_audit_date}`,
       `Mandatory Docs Gate: ${gate}`,
       ``,
-      `Please find the signed ISO 14001:2026 Stage-1 Readiness Dossier (.zip) attached to this email before sending.`,
+      `Please find the signed ISO 14001:2026 Stage-1 Readiness Dossier (.zip) attached before sending.`,
       ``,
       `Regards,`,
       `${p.authorized_signatory} — ${p.signatory_title}`,
