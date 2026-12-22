@@ -8,6 +8,12 @@
 - [Français](https://netizen4-bit2.github.io/iso-14001-2026/fr/): Analyse d'écart ISO 14001:2026 pour SME, CSRD/VSME/MACF.
 - [Deutsch](https://netizen4-bit2.github.io/iso-14001-2026/de/): DIN EN ISO 14001:2026 Gap-Analyse für UMS, Übergangsfrist bis April 2029.
 
+## ISO 14001:2026 Transition Pillar Guides (Blog)
+- [English Guide](https://netizen4-bit2.github.io/iso-14001-2026/blog/): What changed (6.3, 6.1.4, 4.1, 8.1, 9.2), April 2029 deadline, 16 mandatory Stage-1 docs, CSRD/CBAM/TSRS/EcoVadis bridge.
+- [Türkçe Rehber](https://netizen4-bit2.github.io/iso-14001-2026/tr/blog/): Değişiklikler, 2029 takvimi, 16 zorunlu belge, SKDM/TSRS/EÇBS/MoTAT 2.0.
+- [Guide Français](https://netizen4-bit2.github.io/iso-14001-2026/fr/blog/): Changements, échéance 2029, 16 documents Étape 1, CSRD/VSME/MACF.
+- [Deutscher Leitfaden](https://netizen4-bit2.github.io/iso-14001-2026/de/blog/): Änderungen, Übergangsfrist 2029, 16 Pflichtdokumente, CSRD/VSME/CBAM.
+
 ## Certification Body (CB) Submission Dossier Automation
 - Browser Builder (`.zip` with 6 Word-compatible `.doc` deliverables + 10-sheet `.xlsx` Master Registers + SHA-256 manifest + `cb_intake.json` + CB email draft) on all 4 language pages (`#cb-dossier`).
 - Native `.docx` Python automation: `pip install -e .[dossier]` → `ems-dossier cb_intake.json -o out/` (or MCP tools `check_mandatory_documented_info` & `generate_cb_submission_dossier` — 15 MCP tools total).
