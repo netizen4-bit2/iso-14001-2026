@@ -48,8 +48,8 @@
   <url>
     <loc>https://netizen4-bit2.github.io/iso-14001-2026/blog/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://netizen4-bit2.github.io/iso-14001-2026/blog/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://netizen4-bit2.github.io/iso-14001-2026/tr/blog/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://netizen4-bit2.github.io/iso-14001-2026/fr/blog/"/>
@@ -59,8 +59,8 @@
   <url>
     <loc>https://netizen4-bit2.github.io/iso-14001-2026/tr/blog/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://netizen4-bit2.github.io/iso-14001-2026/blog/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://netizen4-bit2.github.io/iso-14001-2026/tr/blog/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://netizen4-bit2.github.io/iso-14001-2026/fr/blog/"/>
@@ -70,8 +70,8 @@
   <url>
     <loc>https://netizen4-bit2.github.io/iso-14001-2026/fr/blog/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://netizen4-bit2.github.io/iso-14001-2026/blog/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://netizen4-bit2.github.io/iso-14001-2026/tr/blog/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://netizen4-bit2.github.io/iso-14001-2026/fr/blog/"/>
@@ -81,13 +81,57 @@
   <url>
     <loc>https://netizen4-bit2.github.io/iso-14001-2026/de/blog/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://netizen4-bit2.github.io/iso-14001-2026/blog/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://netizen4-bit2.github.io/iso-14001-2026/tr/blog/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://netizen4-bit2.github.io/iso-14001-2026/fr/blog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://netizen4-bit2.github.io/iso-14001-2026/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://netizen4-bit2.github.io/iso-14001-2026/blog/"/>
+  </url>
+  <url>
+    <loc>https://netizen4-bit2.github.io/iso-14001-2026/blog/iso-14001-2026-transition-guide.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://netizen4-bit2.github.io/iso-14001-2026/blog/iso-14001-2026-transition-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://netizen4-bit2.github.io/iso-14001-2026/tr/blog/iso-14001-2026-gecis-rehberi.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://netizen4-bit2.github.io/iso-14001-2026/fr/blog/guide-transition-iso-14001-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://netizen4-bit2.github.io/iso-14001-2026/de/blog/iso-14001-2026-leitfaden-uebergang.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://netizen4-bit2.github.io/iso-14001-2026/blog/iso-14001-2026-transition-guide.html"/>
+  </url>
+  <url>
+    <loc>https://netizen4-bit2.github.io/iso-14001-2026/tr/blog/iso-14001-2026-gecis-rehberi.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://netizen4-bit2.github.io/iso-14001-2026/blog/iso-14001-2026-transition-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://netizen4-bit2.github.io/iso-14001-2026/tr/blog/iso-14001-2026-gecis-rehberi.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://netizen4-bit2.github.io/iso-14001-2026/fr/blog/guide-transition-iso-14001-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://netizen4-bit2.github.io/iso-14001-2026/de/blog/iso-14001-2026-leitfaden-uebergang.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://netizen4-bit2.github.io/iso-14001-2026/blog/iso-14001-2026-transition-guide.html"/>
+  </url>
+  <url>
+    <loc>https://netizen4-bit2.github.io/iso-14001-2026/fr/blog/guide-transition-iso-14001-2026.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://netizen4-bit2.github.io/iso-14001-2026/blog/iso-14001-2026-transition-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://netizen4-bit2.github.io/iso-14001-2026/tr/blog/iso-14001-2026-gecis-rehberi.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://netizen4-bit2.github.io/iso-14001-2026/fr/blog/guide-transition-iso-14001-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://netizen4-bit2.github.io/iso-14001-2026/de/blog/iso-14001-2026-leitfaden-uebergang.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://netizen4-bit2.github.io/iso-14001-2026/blog/iso-14001-2026-transition-guide.html"/>
+  </url>
+  <url>
+    <loc>https://netizen4-bit2.github.io/iso-14001-2026/de/blog/iso-14001-2026-leitfaden-uebergang.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://netizen4-bit2.github.io/iso-14001-2026/blog/iso-14001-2026-transition-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://netizen4-bit2.github.io/iso-14001-2026/tr/blog/iso-14001-2026-gecis-rehberi.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://netizen4-bit2.github.io/iso-14001-2026/fr/blog/guide-transition-iso-14001-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://netizen4-bit2.github.io/iso-14001-2026/de/blog/iso-14001-2026-leitfaden-uebergang.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://netizen4-bit2.github.io/iso-14001-2026/blog/iso-14001-2026-transition-guide.html"/>
   </url>
   <url>
     <loc>https://netizen4-bit2.github.io/iso-14001-2026/llms.txt</loc>

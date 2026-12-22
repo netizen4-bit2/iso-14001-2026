@@ -1,6 +1,6 @@
 # ems-nexus — ISO 14001:2026 GAP Analysis Web App & Local MCP Server
 
-> Free, open-source (Apache-2.0) Environmental Management System (EMS) toolkit for the ISO 14001:2015 → ISO 14001:2026 transition. Includes a browser-local Clauses 4–10 web application (36 requirements, 12 explicit 2026 revision checkpoints, dual Firm/Consultant modes, Chart.js radar & distribution charts, multi-company localStorage records, automated Action Plan, Excel .xlsx/PDF/JSON export, L-Type 5×5 & Kinney risk calculator, Scope 1–3 CO2e estimator) AND a 13-tool local Python stdio MCP server (`ems-mcp`) compatible with ALP Terminal (`alpai`), Antigravity, Claude Desktop, and Cursor.
+> Free, open-source (Apache-2.0) Environmental Management System (EMS) toolkit for the ISO 14001:2015 → ISO 14001:2026 transition. Includes a browser-local Clauses 4–10 web application (36 requirements, 12 explicit 2026 revision checkpoints, dual Firm/Consultant modes, Chart.js radar & distribution charts, multi-company localStorage records, automated Action Plan, Excel .xlsx/PDF/JSON export, L-Type 5×5 & Kinney risk calculator, Scope 1–3 CO2e estimator) AND a 15-tool local Python stdio MCP server (`ems-mcp`) compatible with ALP Terminal (`alpai`), Antigravity, Claude Desktop, and Cursor.
 
 ## Multilingual Live Web Application
 - [English](https://netizen4-bit2.github.io/iso-14001-2026/): ISO 14001:2026 GAP Analysis & Self-Assessment Tool (Clauses 4–10, 36 requirements).
@@ -8,11 +8,12 @@
 - [Français](https://netizen4-bit2.github.io/iso-14001-2026/fr/): Analyse d'écart ISO 14001:2026 pour SME, CSRD/VSME/MACF.
 - [Deutsch](https://netizen4-bit2.github.io/iso-14001-2026/de/): DIN EN ISO 14001:2026 Gap-Analyse für UMS, Übergangsfrist bis April 2029.
 
-## ISO 14001:2026 Transition Pillar Guides (Blog)
-- [English Guide](https://netizen4-bit2.github.io/iso-14001-2026/blog/): What changed (6.3, 6.1.4, 4.1, 8.1, 9.2), April 2029 deadline, 16 mandatory Stage-1 docs, CSRD/CBAM/TSRS/EcoVadis bridge.
-- [Türkçe Rehber](https://netizen4-bit2.github.io/iso-14001-2026/tr/blog/): Değişiklikler, 2029 takvimi, 16 zorunlu belge, SKDM/TSRS/EÇBS/MoTAT 2.0.
-- [Guide Français](https://netizen4-bit2.github.io/iso-14001-2026/fr/blog/): Changements, échéance 2029, 16 documents Étape 1, CSRD/VSME/MACF.
-- [Deutscher Leitfaden](https://netizen4-bit2.github.io/iso-14001-2026/de/blog/): Änderungen, Übergangsfrist 2029, 16 Pflichtdokumente, CSRD/VSME/CBAM.
+## Blog Hubs & ISO 14001:2026 Transition Guides
+- Blog Hubs: [EN](https://netizen4-bit2.github.io/iso-14001-2026/blog/) · [TR](https://netizen4-bit2.github.io/iso-14001-2026/tr/blog/) · [FR](https://netizen4-bit2.github.io/iso-14001-2026/fr/blog/) · [DE](https://netizen4-bit2.github.io/iso-14001-2026/de/blog/)
+- [English Guide](https://netizen4-bit2.github.io/iso-14001-2026/blog/iso-14001-2026-transition-guide.html): What changed (6.3, 6.1.4, 4.1, 8.1, 9.2), April 2029 deadline, 16 mandatory Stage-1 docs, CSRD/CBAM/TSRS/EcoVadis bridge.
+- [Türkçe Rehber](https://netizen4-bit2.github.io/iso-14001-2026/tr/blog/iso-14001-2026-gecis-rehberi.html): Değişiklikler, 2029 takvimi, 16 zorunlu belge, SKDM/TSRS/EÇBS/MoTAT 2.0.
+- [Guide Français](https://netizen4-bit2.github.io/iso-14001-2026/fr/blog/guide-transition-iso-14001-2026.html): Changements, échéance 2029, 16 documents Étape 1, CSRD/VSME/MACF.
+- [Deutscher Leitfaden](https://netizen4-bit2.github.io/iso-14001-2026/de/blog/iso-14001-2026-leitfaden-uebergang.html): Änderungen, Übergangsfrist 2029, 16 Pflichtdokumente, CSRD/VSME/CBAM.
 
 ## Certification Body (CB) Submission Dossier Automation
 - Browser Builder (`.zip` with 6 Word-compatible `.doc` deliverables + 10-sheet `.xlsx` Master Registers + SHA-256 manifest + `cb_intake.json` + CB email draft) on all 4 language pages (`#cb-dossier`).
