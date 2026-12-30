@@ -505,14 +505,13 @@
     calcGhg();
   }
 
-  // ---- Theme ----
-  function applyTheme(t) {
-    document.documentElement.setAttribute("data-theme", t);
-    try { localStorage.setItem(THEME_KEY, t); } catch (_) {}
-    const btn = $("#btnTheme"); if (btn) btn.textContent = t === "dark" ? "☀️" : "🌙";
+  // ---- Theme (single clean light theme) ----
+  function applyTheme() {
+    document.documentElement.setAttribute("data-theme", "light");
+    try { localStorage.setItem(THEME_KEY, "light"); } catch (_) {}
     if (window.Chart) {
-      const ink = t === "dark" ? "#b7d3c6" : "#50665c";
-      const grid = t === "dark" ? "rgba(255,255,255,.12)" : "rgba(0,0,0,.08)";
+      const ink = "#4b5563";
+      const grid = "rgba(0,0,0,.07)";
       if (radar) { radar.options.scales.r.grid.color = grid; radar.options.scales.r.angleLines.color = grid; radar.options.scales.r.pointLabels.color = ink; radar.options.scales.r.ticks.color = ink; radar.options.scales.r.ticks.backdropColor = "transparent"; radar.options.plugins.legend.labels.color = ink; radar.update(); }
       if (dist) { dist.options.scales.x.ticks.color = ink; dist.options.scales.y.ticks.color = ink; dist.options.scales.y.grid.color = grid; dist.update(); }
     }
@@ -523,7 +522,8 @@
     $("#kpiDone").textContent = `0 / ${TOTAL}`;
     renderTimeline(); renderModeUI(); renderForms(); bindPanel(); bindActionPlan(); initCalculators();
     document.querySelectorAll(".mbtn[data-mode]").forEach(b => b.addEventListener("click", () => { state.ui.mode = b.dataset.mode; save(); renderModeUI(); renderClause(); renderActionPlan(); }));
-    $("#btnTheme").addEventListener("click", () => applyTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark"));
+    const themeBtn = $("#btnTheme");
+    if (themeBtn) themeBtn.remove();
     $("#btnRecords").addEventListener("click", () => { renderRecordsList(); $("#recordsModal").hidden = false; });
     $("#closeRecords").addEventListener("click", () => { $("#recordsModal").hidden = true; });
     $("#recordsModal").addEventListener("click", e => { if (e.target.id === "recordsModal") $("#recordsModal").hidden = true; });
@@ -547,7 +547,7 @@
     $("#btnMail").addEventListener("click", mailSummary);
     $("#btnReset").addEventListener("click", () => { if (confirm(UI.resetConfirm)) { const id = state.id; const fresh = blank(state.ui.mode); fresh.id = id; store.records[store.records.findIndex(r => r.id === id)] = fresh; state = fresh; saveNow(); renderModeUI(); renderForms(); refreshAll(true); } });
     refreshAll(true);
-    applyTheme((() => { try { return localStorage.getItem(THEME_KEY) || "light"; } catch (_) { return "light"; } })());
+    applyTheme();
   }
   document.addEventListener("DOMContentLoaded", init);
 })();
